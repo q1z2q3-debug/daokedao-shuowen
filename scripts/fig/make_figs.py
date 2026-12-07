@@ -805,6 +805,56 @@ def s056(im):
     caption(im, ["直言曰言"])
 
 
+
+def _yan(d, cx, cy, sc=1.0):
+    """简「言」形：口加三横一竖，供誩、音等课共用。"""
+    w_, h_ = 26 * sc, 22 * sc
+    ink(d, [(cx - w_, cy + h_), (cx + w_, cy + h_), (cx + w_, cy + h_ * 2.1),
+            (cx - w_, cy + h_ * 2.1), (cx - w_, cy + h_)], w=3.0 * sc, head=False)
+    ink(d, [(cx, cy + h_), (cx, cy - h_)], w=2.8 * sc, head=False)
+    for i, hw in enumerate((16, 22, 30)):
+        ink(d, [(cx - hw * sc, (cy + h_ - (i + 1) * 16 * sc)),
+                (cx + hw * sc, (cy + h_ - (i + 1) * 16 * sc))], w=2.6 * sc, head=False)
+
+
+def s057(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _yan(d, 342, 214, 0.92)
+    _yan(d, 418, 214, 0.92)
+    caption(im, ["競言也"])
+
+
+def s058(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _yan(d, 380, 208, 1.25)
+    ink(d, [(358, 251), (402, 251)], w=2.4, alpha=200, head=False)
+    caption(im, ["聲也"])
+
+
+def s059(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 上：古文「上」之二横（短），与下之干相属
+    ink(d, [(356, 112), (404, 112)], w=3.0, head=False)
+    ink(d, [(348, 140), (412, 140)], w=3.2, head=False)
+    # 下：干——一横在上，一竖贯之，一横在下
+    ink(d, [(312, 182), (448, 182)], w=4.2, head=False)
+    ink(d, [(380, 182), (380, 284)], w=4.2, head=False)
+    ink(d, [(328, 226), (432, 226)], w=3.6, head=False)
+    caption(im, ["辠也"])
+
+
+def s060(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    rnd = random.Random(6060)
+    for cx in (300, 336, 372, 408, 444, 476):
+        for j in range(4):
+            hh = rnd.randint(56, 88)
+            blade(d, cx + rnd.randint(-9, 9), 286 - rnd.randint(0, 3), hh,
+                  rnd.randint(-11, 11), w=rnd.uniform(2.6, 3.2))
+    ink(d, [(276, 288), (500, 288)], w=1.3, alpha=55, head=False)
+    caption(im, ["叢生艸也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -817,7 +867,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           41: s041, 42: s042, 43: s043, 44: s044,
           45: s045, 46: s046, 47: s047, 48: s048,
           49: s049, 50: s050, 51: s051, 52: s052,
-          53: s053, 54: s054, 55: s055, 56: s056}
+          53: s053, 54: s054, 55: s055, 56: s056,
+          57: s057, 58: s058, 59: s059, 60: s060}
 CN = "〇一二三四五六七八九"
 
 
@@ -892,6 +943,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    57: dict(key="誩", py="jìng", xiang="两言并列", jie="競",
+            tong="競 · 譱", note="两言并立，必有一校；校不是吵，是让两说各照见自处",
+            concl="競者，非爭之謂，乃兩言相校之謂"),
+    58: dict(key="音", py="yīn", xiang="言中含一", jie="聲成文",
+            tong="響 · 韶（一说）", note="声只是响，音是响之有序；言中这一横，就是那根定准",
+            concl="音者，非聲之謂，乃聲而有節之謂"),
+    59: dict(key="䇂", py="qiān", xiang="干上加二", jie="辠",
+            tong="辠 · 妾 · 童（一说）", note="干是自下犯上，上加二者，犯到无可再上；罪之名自此立",
+            concl="䇂者，非罪之謂，乃犯而受制之謂"),
+    60: dict(key="丵", py="zhuó", xiang="群草并出", jie="叢",
+            tong="叢 · 菐 · 業 · 對", note="丛生不是多，是同一处并出而各有其位",
+            concl="丵者，非多之謂，乃並出之謂"),
     53: dict(key="古", py="gǔ", xiang="十口相传", jie="故",
             tong="嘏 · 故 · 詁 · 苦 · 固", note="识前言者，不等于时间久；话有人接，才叫古",
             concl="古者，非遠之謂，乃傳之謂"),

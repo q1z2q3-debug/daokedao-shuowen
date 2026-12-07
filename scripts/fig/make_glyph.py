@@ -29,6 +29,7 @@ def build():
     os.makedirs(OUT, exist_ok=True)
     build_kuo()
     build_sa()
+    build_qian()
 
 
 def build_kuo():
@@ -62,6 +63,22 @@ def build_sa():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "sa.png"), optimize=True)
     print("glyph sa.png saved")
+
+
+def build_qian():
+    """䇂：上为古文「上」之二横，下为干（一横一竖一横）。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    w = int(11 * k)
+    d.line([(128 * k, 76 * k), (272 * k, 76 * k)], fill=INK, width=w)
+    d.line([(112 * k, 116 * k), (288 * k, 116 * k)], fill=INK, width=w)
+    d.line([(62 * k, 186 * k), (338 * k, 186 * k)], fill=INK, width=int(13 * k))
+    d.line([(200 * k, 186 * k), (200 * k, 336 * k)], fill=INK, width=int(13 * k))
+    d.line([(96 * k, 254 * k), (304 * k, 254 * k)], fill=INK, width=int(12 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "qian.png"), optimize=True)
+    print("glyph qian.png saved")
 
 
 if __name__ == "__main__":

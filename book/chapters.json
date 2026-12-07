@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 3,
- "count": 56,
+ "count": 60,
  "chapters": [
   {
    "no": 1,
@@ -450,6 +450,38 @@
    "pian": 3,
    "title": "言",
    "file": "k/056.md"
+  },
+  {
+   "no": 57,
+   "key": "誩",
+   "py": "jìng",
+   "pian": 3,
+   "title": "誩",
+   "file": "k/057.md"
+  },
+  {
+   "no": 58,
+   "key": "音",
+   "py": "yīn",
+   "pian": 3,
+   "title": "音",
+   "file": "k/058.md"
+  },
+  {
+   "no": 59,
+   "key": "䇂",
+   "py": "qiān",
+   "pian": 3,
+   "title": "䇂",
+   "file": "k/059.md"
+  },
+  {
+   "no": 60,
+   "key": "丵",
+   "py": "zhuó",
+   "pian": 3,
+   "title": "丵",
+   "file": "k/060.md"
   }
  ]
 }
