@@ -443,11 +443,63 @@ def s024(im):
     caption(im, ["驚呼也"])
 
 
+
+def s025(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for k in (-1, 1):
+        cx = 380 + k * 40
+        ink(d, [(cx - 28, 200), (cx + 28, 200), (cx + 28, 258), (cx - 28, 258), (cx - 28, 200)], w=4.0, head=False)
+        for i in range(3):
+            ink(d, bez((cx - 10 + i * 10, 196), (cx - 12 + i * 10, 172), (cx - 18 + i * 10, 146)),
+                w=1.4, alpha=110 - i * 12, head=False)
+    caption(im, ["哀聲也"])
+
+
+def s026(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((456, 168), (410, 214), (378, 258)), w=5.2, head=False)
+    ink(d, [(378, 258), (318, 250)], w=3.2, head=False)
+    ink(d, [(378, 258), (420, 296)], w=3.2, head=False)
+    ink(d, [(430, 186), (470, 214)], w=2.4, alpha=160, head=False)
+    ink(d, [(318, 292), (446, 292)], w=4.0, head=False)
+    for i, x in enumerate((330, 380, 432)):
+        ln = 32 if i == 1 else 26
+        dx = 8 if i == 0 else (-8 if i == 2 else 0)
+        ink(d, [(x, 290), (x + dx, 290 - ln)], w=2.6, head=False)
+    caption(im, ["趨也"])
+
+
+def s027(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(306, 300), (454, 300)], w=5.0, head=False)
+    for i, x in enumerate((320, 372, 424)):
+        ln = 52 if i == 1 else 44
+        ink(d, [(x, 296), (x + (12 if i == 0 else (-12 if i == 2 else 0)), 300 - ln)], w=3.4, head=False)
+        ink(d, [(x + (12 if i == 0 else (-12 if i == 2 else 0)), 300 - ln),
+                (x + (22 if i == 0 else (-22 if i == 2 else 0)), 300 - ln - 10)], w=1.8, head=False)
+    ink(d, [(280, 312), (480, 312)], w=1.3, alpha=80, head=False)
+    caption(im, ["下基也"])
+
+
+def s028(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for k in (-1, 1):
+        cx = 380 + k * 52
+        ink(d, [(cx - 30, 292), (cx + 30, 292)], w=4.2, head=False)
+        for i, dx in enumerate((-18, 0, 18)):
+            tx = cx + dx + (k * 10 if dx != 0 else 0)
+            ink(d, [(cx + dx, 290), (tx, 244 - (10 if i == 1 else 0))], w=3.2, head=False)
+            ink(d, [(tx, 244 - (10 if i == 1 else 0)), (tx + k * 8, 234 - (10 if i == 1 else 0))], w=1.6, head=False)
+        ink(d, [(cx - 40, 306), (cx + 40, 306)], w=1.3, alpha=80, head=False)
+    caption(im, ["足剌癶"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
           17: s017, 18: s018, 19: s019, 20: s020,
-          21: s021, 22: s022, 23: s023, 24: s024}
+          21: s021, 22: s022, 23: s023, 24: s024,
+          25: s025, 26: s026, 27: s027, 28: s028}
 CN = "〇一二三四五六七八九"
 
 
@@ -522,6 +574,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    25: dict(key="哭", py="kū", xiang="二口出聲", jie="哀",
+            tong="（单文部，无属文）", note="一口是惊，两口以上才是哀；声自狱来",
+            concl="哭者，非一声之谓，乃众口同哀之谓"),
+    26: dict(key="走", py="zǒu", xiang="屈身疾趋", jie="趋",
+            tong="趨 · 赴 · 超 · 越", note="身不屈则走不起来；快在腰，不在腿",
+            concl="走者，非行之谓，乃屈身以赴之谓"),
+    27: dict(key="止", py="zhǐ", xiang="三趾立地", jie="基",
+            tong="歱 · 歭 · 疌", note="凡停都以能立为前提；无基停不住",
+            concl="止者，非停之谓，乃立之谓"),
+    28: dict(key="癶", py="bō", xiang="两足相背", jie="起",
+            tong="登 · 發", note="静时两足并，起步时两足张",
+            concl="行者，起于两足之分"),
     21: dict(key="告", py="gào", xiang="角间横木", jie="示",
             tong="（单文部，无属文）", note="横木是人所加，非牛本形；告即摆出一个样子",
             concl="告者，非言之谓，乃使之自见之谓"),
