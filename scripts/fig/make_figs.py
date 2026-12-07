@@ -855,6 +855,52 @@ def s060(im):
     caption(im, ["叢生艸也"])
 
 
+
+def _hand(d, x, y, s=1.0, flip=1):
+    """一手之形：腕在下，掌弧向上，三指自掌端张开。flip=1 右掌，-1 左掌。"""
+    P = (x + flip * 8 * s, y - 54 * s)
+    ink(d, bez((x, y), (x + flip * 14 * s, y - 30 * s), P), w=3.4 * s, head=False)
+    for i in range(3):
+        bx = P[0] + flip * (i - 1) * 7 * s
+        tip = (P[0] + flip * (i - 1) * 9 * s + flip * 4 * s, y - 96 * s)
+        ink(d, bez((bx, P[1] + 2 * s), ((bx + tip[0]) / 2 + flip * 2 * s, (P[1] + tip[1]) / 2), tip),
+            w=2.6 * s, head=True)
+
+
+def s061(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    rnd = random.Random(610)
+    for i, x in enumerate((302, 334, 366, 398, 430, 458)):
+        blade(d, x, 196, rnd.randint(54, 84), rnd.randint(-10, 10), w=2.8)
+    _hand(d, 330, 344, 1.5, 1)
+    _hand(d, 430, 344, 1.5, -1)
+    caption(im, ["瀆菐也"])
+
+
+def s062(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand(d, 330, 336, 1.72, 1)
+    _hand(d, 430, 336, 1.72, -1)
+    caption(im, ["竦手也"])
+
+
+def s063(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand(d, 348, 336, 1.72, -1)
+    _hand(d, 412, 336, 1.72, 1)
+    caption(im, ["引也"])
+
+
+def s064(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(320, 172), (440, 172)], w=4.0, head=False)
+    ink(d, [(350, 128), (350, 172)], w=3.6, head=False)
+    ink(d, [(410, 128), (410, 172)], w=3.6, head=False)
+    _hand(d, 336, 344, 1.5, 1)
+    _hand(d, 424, 344, 1.5, -1)
+    caption(im, ["同也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -868,7 +914,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           45: s045, 46: s046, 47: s047, 48: s048,
           49: s049, 50: s050, 51: s051, 52: s052,
           53: s053, 54: s054, 55: s055, 56: s056,
-          57: s057, 58: s058, 59: s059, 60: s060}
+          57: s057, 58: s058, 59: s059, 60: s060,
+          61: s061, 62: s062, 63: s063, 64: s064}
 CN = "〇一二三四五六七八九"
 
 
@@ -943,6 +990,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    61: dict(key="菐", py="pú", xiang="草盛手理", jie="理",
+            tong="僕", note="杂，不是错，是手还没到；凡乱处都备着一双能理的手",
+            concl="菐者，非雜之謂，乃手理其叢之謂"),
+    62: dict(key="𠬞", py="gǒng", xiang="两手并举", jie="共持",
+            tong="弄 · 戒 · 兵 · 具 · 攀", note="一只手只能执，两只手才能持；执者掌握，持者承托",
+            concl="廾者，非手之謂，乃兩手共持之謂"),
+    63: dict(key="𠬜", py="pān", xiang="两掌外翻", jie="引",
+            tong="（本部阙）攀 · 樊", note="手不向内取，而向外推；推至极处，物反就之",
+            concl="攀者，非上之謂，乃引而向上之謂"),
+    64: dict(key="共", py="gòng", xiang="廿下承两手", jie="同",
+            tong="龔", note="同是质之合，共是量之分；共恰恰以不同为前提",
+            concl="共者，非同之謂，乃共持一物之謂"),
     57: dict(key="誩", py="jìng", xiang="两言并列", jie="競",
             tong="競 · 譱", note="两言并立，必有一校；校不是吵，是让两说各照见自处",
             concl="競者，非爭之謂，乃兩言相校之謂"),

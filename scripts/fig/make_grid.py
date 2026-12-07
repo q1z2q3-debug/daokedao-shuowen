@@ -42,7 +42,8 @@ def build(no, ch, py=""):
     dash_line(d, (m, cy), (S - m, cy))
     dash_line(d, (cx, m), (cx, S - m))
     ch0 = ZHENG.get(ch, ch)
-    GLYPH = {"𧮫": "kuo.png", "𠦃": "sa.png", "䇂": "qian.png"}
+    GLYPH = {"𧮫": "kuo.png", "𠦃": "sa.png", "䇂": "qian.png",
+             "菐": "bo.png", "𠬞": "gong.png", "𠬜": "pan.png"}
     if ch in GLYPH:
         g = Image.open(os.path.join(ROOT, "docs/assets/glyph", GLYPH[ch]).replace("tian", "glyph"))
         g = g.convert("RGBA").resize((int(S * 0.66), int(S * 0.66)), Image.LANCZOS)

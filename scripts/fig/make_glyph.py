@@ -30,6 +30,9 @@ def build():
     build_kuo()
     build_sa()
     build_qian()
+    build_bo()
+    build_gong()
+    build_pan()
 
 
 def build_kuo():
@@ -79,6 +82,89 @@ def build_qian():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "qian.png"), optimize=True)
     print("glyph qian.png saved")
+
+
+
+def _leaf(d, x, ybase, h, lean, w):
+    pts = []
+    for i in range(9):
+        t = i / 8.0
+        pts.append(((x + lean * (t ** 1.5)) * S4 / 400.0, (ybase - h * t) * S4 / 400.0))
+    for a, b in zip(pts, pts[1:]):
+        d.line([a, b], fill=INK, width=w)
+
+
+def bezpts(p0, p1, p2, n=24):
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        pts.append(((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0],
+                    (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]))
+    return pts
+
+
+def stroke(d, pts, w0, w1, k):
+    """一笔带锋：宽度自 w0 递减至 w1，关节补圆，端收。"""
+    n = len(pts) - 1
+    for i in range(n):
+        a, b = pts[i], pts[i + 1]
+        ww = (w0 + (w1 - w0) * (i / float(n))) * k
+        d.line([(a[0] * k, a[1] * k), (b[0] * k, b[1] * k)], fill=INK, width=max(1, int(ww)))
+        r = ww / 2.0
+        d.ellipse([a[0] * k - r, a[1] * k - r, a[0] * k + r, a[1] * k + r], fill=INK)
+    b = pts[-1]
+    r = w1 * k / 2.0
+    d.ellipse([b[0] * k - r, b[1] * k - r, b[0] * k + r, b[1] * k + r], fill=INK)
+
+
+def hand(d, x, y, s=1.0, flip=1, k=1.0):
+    """一手：腕在上，掌弧向下向外，三指自掌端张开上伸。x,y 为腕点。"""
+    P = (x + flip * 8 * s, y - 54 * s)
+    stroke(d, bezpts((x, y), (x + flip * 14 * s, y - 30 * s), P), 9 * s, 7 * s, k)
+    for i in range(3):
+        bx = P[0] + flip * (i - 1) * 7 * s
+        tip = (P[0] + flip * (i - 1) * 9 * s + flip * 4 * s, y - 96 * s)
+        stroke(d, bezpts((bx, P[1] + 2 * s), ((bx + tip[0]) / 2 + flip * 2 * s, (P[1] + tip[1]) / 2), tip),
+               7 * s, 2.6 * s, k)
+
+
+def build_bo():
+    """菐：上为丵（众草并出），下为廾（两手承之）。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    for i, x in enumerate((152, 176, 200, 224, 248)):
+        h = 92 + (i % 3) * 12
+        stroke(d, bezpts((x, 252), (x + (i - 2) * 4, 200), (x + (i - 2) * 13, 252 - h)), 7.6, 2.2, k)
+    hand(d, 136, 372, 1.22, 1, k)
+    hand(d, 264, 372, 1.22, -1, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "bo.png"), optimize=True)
+    print("glyph bo.png saved")
+
+
+def build_gong():
+    """𠬞（廾）：竦手——两手相拱，掌向内，指端相向而上。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    hand(d, 116, 348, 1.62, 1, k)
+    hand(d, 284, 348, 1.62, -1, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "gong.png"), optimize=True)
+    print("glyph gong.png saved")
+
+
+def build_pan():
+    """𠬜（攀）：从反廾——两掌反张向外，作引而上之势。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    hand(d, 172, 348, 1.62, -1, k)
+    hand(d, 228, 348, 1.62, 1, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "pan.png"), optimize=True)
+    print("glyph pan.png saved")
 
 
 if __name__ == "__main__":
