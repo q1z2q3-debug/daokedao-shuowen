@@ -27,6 +27,11 @@ def curve(d, p0, p1, p2, w, n=40, col=INK):
 
 def build():
     os.makedirs(OUT, exist_ok=True)
+    build_kuo()
+    build_sa()
+
+
+def build_kuo():
     im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     k = S4 / 400.0
@@ -43,6 +48,20 @@ def build():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "kuo.png"), optimize=True)
     print("glyph kuo.png saved")
+
+
+def build_sa():
+    """𠦃（三十并也）：一横贯之，三竖下垂，即楷书「卅」之形。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    w = int(11 * k)
+    d.line([(58 * k, 172 * k), (342 * k, 172 * k)], fill=INK, width=w)
+    for x in (120, 200, 280):
+        d.line([(x * k, 92 * k), (x * k, 316 * k)], fill=INK, width=w)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "sa.png"), optimize=True)
+    print("glyph sa.png saved")
 
 
 if __name__ == "__main__":
