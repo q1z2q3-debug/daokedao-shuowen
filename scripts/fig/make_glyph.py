@@ -61,6 +61,7 @@ def build():
     build_xiang()
     build_guo()
     build_pin()
+    build_mao2()
 
 
 def build_kuo():
@@ -610,6 +611,20 @@ def build_pin():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "pin.png"), optimize=True)
     print("glyph pin.png saved")
+
+
+def build_mao2():
+    """𠔼：重覆——外冂在上，内一横，覆而又覆。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(76 * k, 116 * k), (324 * k, 116 * k)], fill=INK, width=int(13 * k))
+    d.line([(76 * k, 116 * k), (76 * k, 306 * k)], fill=INK, width=int(11 * k))
+    d.line([(324 * k, 116 * k), (324 * k, 306 * k)], fill=INK, width=int(11 * k))
+    d.line([(120 * k, 212 * k), (280 * k, 212 * k)], fill=INK, width=int(11 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "mao2.png"), optimize=True)
+    print("glyph mao2.png saved")
 
 
 if __name__ == "__main__":

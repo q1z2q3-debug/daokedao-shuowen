@@ -7,6 +7,24 @@ BOOK = os.path.join(ROOT, "book")
 DOCS = os.path.join(ROOT, "docs")
 K = os.path.join(DOCS, "k")
 SITE = "https://q1z2q3-debug.github.io/daokedao-shuowen"
+CN = "〇一二三四五六七八九十"
+CNF = {1:"一",2:"二",3:"三",4:"四",5:"五",6:"六",7:"七",8:"八"}
+
+
+def cn_num(n):
+    if n < 10:
+        return CN[n]
+    if n < 20:
+        return "十" + (CN[n % 10] if n % 10 else "")
+    if n < 100:
+        return CN[n // 10] + "十" + (CN[n % 10] if n % 10 else "")
+    h, r = divmod(n, 100)
+    out = CN[h] + "百"
+    if r == 0:
+        return out
+    if r < 10:
+        return out + "零" + CN[r]
+    return out + cn_num(r)
 VER = open(os.path.join(ROOT, "VERSION")).read().strip()
 
 CSS = """
@@ -135,6 +153,7 @@ def main():
             "𨛜": "../assets/glyph/xiang.png",
             "𩫏": "../assets/glyph/guo.png",
             "𣎳": "../assets/glyph/pin.png",
+            "𠔼": "../assets/glyph/mao2.png",
         }
         for k_, v_ in GLYPH_INLINE.items():
             body = body.replace(k_, '<img src="%s" alt="%s" '
@@ -151,7 +170,7 @@ def main():
             title="第%03d课 %s · 润泽说 道可道之说文解字" % (n, c["key"]),
             desc="《说文》第五百四十部首之第%d部" % n,
             canonical="%s/k/%03d.html" % (SITE, n), css=CSS, body=body,
-            foot="润泽说 道可道之说文解字 · 弟%d篇第%d部 · v%s" % (c["pian"], n, VER))
+            foot="润泽说 道可道之说文解字 · 弟%s篇第%s部 · v%s" % (CNF.get(c["pian"], str(c["pian"])) if c["pian"] < 10 else cn_num(c["pian"]), cn_num(n), VER))
         open(os.path.join(K, "%03d.html" % n), "w", encoding="utf-8").write(page)
         built += 1
 

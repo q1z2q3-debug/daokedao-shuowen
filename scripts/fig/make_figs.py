@@ -2878,7 +2878,186 @@ def s267(im):
     caption(im, ["㼌也"])
 
 
+def s268(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((300, 214), (344, 226), (380, 206)), w=2.2, head=False)
+    ink(d, bez((380, 208), (394, 226), (392, 246)), w=2.0, alpha=185, head=False)
+    ell(d, 392, 222, 15, 19, w=2.0, alpha=192)
+    ink(d, [(383, 244), (401, 244)], w=1.6, alpha=175, head=False)
+    ink(d, bez((380, 244), (356, 272), (352, 306)), w=2.4, head=False)
+    ink(d, bez((404, 244), (428, 272), (432, 306)), w=2.4, head=False)
+    ink(d, bez((352, 302), (388, 336), (432, 302)), w=2.3, alpha=198, head=False)
+    for x in (378, 392, 406):
+        ink(d, bez((x, 272), (x - 3, 300), (x, 322)), w=1.2, alpha=145, head=False)
+    caption(im, ["匏也"])
+
+
+def s269(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 176), (386, 192)], w=2.2, head=False)
+    ink(d, [(320, 208), (446, 208)], w=2.6, head=False)
+    ink(d, bez((321, 212), (308, 258), (298, 296)), w=2.2, head=False)
+    ink(d, bez((445, 212), (458, 258), (468, 296)), w=2.2, head=False)
+    ink(d, [(298, 296), (308, 286)], w=1.7, alpha=170, head=False)
+    ink(d, [(468, 296), (458, 286)], w=1.7, alpha=170, head=False)
+    caption(im, ["交覆深屋"])
+
+
+def s270(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 168), (386, 184)], w=2.2, head=False)
+    ink(d, [(322, 200), (444, 200)], w=2.4, head=False)
+    ink(d, bez((323, 204), (312, 244), (304, 276)), w=2.1, head=False)
+    ink(d, bez((443, 204), (454, 244), (462, 276)), w=2.1, head=False)
+    ink(d, [(340, 224), (340, 316), (390, 316), (390, 224), (340, 224)], w=2.0, head=False)
+    ink(d, [(396, 224), (396, 316), (446, 316), (446, 224), (396, 224)], w=2.0, head=False)
+    caption(im, ["室也"])
+
+
+def s271(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(356, 196), (356, 262), (416, 262), (416, 196), (356, 196)], w=2.3, head=False)
+    ink(d, [(356, 262), (356, 330), (416, 330), (416, 262)], w=2.3, head=False)
+    ink(d, [(368, 228), (404, 228)], w=1.5, alpha=160, head=False)
+    ink(d, [(368, 296), (404, 296)], w=1.5, alpha=160, head=False)
+    ink(d, [(386, 266), (386, 286)], w=1.6, alpha=175, head=False)
+    caption(im, ["脊骨也"])
+
+
+def s272(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 168), (386, 184)], w=2.2, head=False)
+    ink(d, [(324, 200), (442, 200)], w=2.4, head=False)
+    ink(d, bez((325, 204), (314, 244), (306, 278)), w=2.1, head=False)
+    ink(d, bez((441, 204), (452, 244), (460, 278)), w=2.1, head=False)
+    ink(d, bez((383, 216), (368, 268), (358, 314)), w=2.2, alpha=196, head=False)
+    ink(d, bez((383, 216), (398, 268), (408, 314)), w=2.2, alpha=196, head=False)
+    caption(im, ["土室也"])
+
+
+def s273(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 174), (386, 190)], w=2.2, head=False)
+    ink(d, [(318, 206), (446, 206)], w=2.4, head=False)
+    ink(d, bez((318, 210), (332, 250), (342, 280)), w=2.1, head=False)
+    ink(d, bez((446, 210), (432, 250), (422, 280)), w=2.1, head=False)
+    ink(d, [(340, 306), (446, 306)], w=2.2, head=False)
+    ink(d, bez((410, 306), (394, 302), (384, 296)), w=2.1, alpha=195, head=False)
+    ink(d, bez((384, 296), (376, 292), (370, 288)), w=1.9, alpha=185, head=False)
+    ell(d, 366, 284, 9, 9, w=1.8, alpha=185)
+    caption(im, ["寐而有覺"])
+
+
+def s274(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(324, 286), (446, 286)], w=2.3, head=False)
+    ink(d, bez((346, 286), (382, 236), (416, 196)), w=2.3, alpha=198, head=False)
+    ink(d, [(428, 218), (434, 206)], w=2.0, alpha=185, head=False)
+    caption(im, ["倚也"])
+
+
+def s275(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(326, 226), (444, 226)], w=2.6, head=False)
+    ink(d, [(326, 226), (326, 262)], w=2.4, head=False)
+    ink(d, [(444, 226), (444, 262)], w=2.4, head=False)
+    caption(im, ["覆也"])
+
+
+def s276(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 210), (440, 210)], w=2.5, head=False)
+    ink(d, [(330, 210), (330, 300)], w=2.3, head=False)
+    ink(d, [(440, 210), (440, 300)], w=2.3, head=False)
+    ink(d, [(352, 252), (418, 252)], w=2.0, alpha=180, head=False)
+    caption(im, ["重覆也"])
+
+
+def s277(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(334, 206), (436, 206)], w=2.5, head=False)
+    ink(d, [(334, 206), (334, 300)], w=2.3, head=False)
+    ink(d, [(436, 206), (436, 300)], w=2.3, head=False)
+    for y in (240, 268):
+        ink(d, [(354, y), (416, y)], w=1.8, alpha=178, head=False)
+    caption(im, ["頭衣"])
+
+
+def s278(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 202), (440, 202)], w=2.4, head=False)
+    ink(d, [(330, 202), (330, 268)], w=2.2, head=False)
+    ink(d, [(440, 202), (440, 268)], w=2.2, head=False)
+    for x in (372, 400):
+        ell(d, x, 292, 8, 8, w=1.7, alpha=185)
+        ink(d, bez((x, 302), (x + 1, 318), (x, 330)), w=1.8, alpha=185, head=False)
+        ink(d, bez((x, 330), (x - 6, 344), (x - 8, 352)), w=1.6, alpha=165, head=False)
+        ink(d, bez((x, 330), (x + 6, 344), (x + 8, 352)), w=1.6, alpha=165, head=False)
+    caption(im, ["再也"])
+
+
+def s279(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 198), (438, 198)], w=2.4, head=False)
+    ink(d, [(330, 198), (330, 246)], w=2.1, head=False)
+    ink(d, [(438, 198), (438, 246)], w=2.1, head=False)
+    ink(d, [(334, 286), (434, 286)], w=1.4, alpha=160, head=False)
+    for k in range(4):
+        x = 338 + k * 32
+        ink(d, [(x, 248), (x + 26, 320)], w=1.6, alpha=180, head=False)
+        ink(d, [(x + 26, 248), (x, 320)], w=1.6, alpha=180, head=False)
+    caption(im, ["結繩以漁"])
+
+
+def s280(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 190), (424, 190)], w=2.4, head=False)
+    ink(d, [(340, 190), (340, 216)], w=2.2, head=False)
+    ink(d, [(424, 190), (424, 216)], w=2.2, head=False)
+    ink(d, [(340, 300), (424, 300)], w=2.4, head=False)
+    ink(d, [(340, 300), (340, 274)], w=2.2, head=False)
+    ink(d, [(424, 300), (424, 274)], w=2.2, head=False)
+    caption(im, ["上下覆之"])
+
+
+def s281(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(334, 202), (438, 202)], w=2.5, head=False)
+    ink(d, [(334, 202), (334, 292)], w=2.3, head=False)
+    ink(d, [(438, 202), (438, 292)], w=2.3, head=False)
+    ink(d, [(386, 206), (386, 330)], w=2.2, alpha=195, head=False)
+    caption(im, ["佩也"])
+
+
+def s282(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 204), (440, 204)], w=2.4, head=False)
+    ink(d, bez((352, 208), (342, 266), (338, 318)), w=2.1, alpha=190, head=False)
+    ink(d, bez((418, 208), (428, 266), (432, 318)), w=2.1, alpha=190, head=False)
+    ink(d, [(338, 318), (432, 318)], w=2.0, alpha=185, head=False)
+    caption(im, ["蔽前而已"])
+
+
+def s283(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 142), (392, 166)], w=2.2, head=False)
+    ink(d, [(356, 172), (356, 216), (414, 216), (414, 172), (356, 172)], w=2.1, head=False)
+    ink(d, [(364, 194), (406, 194)], w=1.6, alpha=172, head=False)
+    ink(d, [(352, 236), (352, 322), (416, 322), (416, 236), (352, 236)], w=2.2, head=False)
+    ink(d, [(384, 240), (384, 318)], w=1.9, alpha=188, head=False)
+    caption(im, ["繒也"])
+
+
+def s284(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((356, 168), (382, 194), (404, 206)), w=2.3, alpha=196, head=False)
+    ink(d, [(352, 234), (418, 234)], w=2.4, head=False)
+    ink(d, [(340, 280), (430, 280)], w=2.4, head=False)
+    caption(im, ["西方色"])
+
+
 SCENES = {
+
 1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -2917,9 +3096,12 @@ SCENES = {
           249: s249, 250: s250,
           251: s251, 252: s252, 253: s253, 254: s254, 255: s255, 256: s256,
           257: s257, 258: s258, 259: s259, 260: s260, 261: s261, 262: s262,
-          263: s263, 264: s264, 265: s265, 266: s266, 267: s267}
+          263: s263, 264: s264, 265: s265, 266: s266, 267: s267,
+          268: s268, 269: s269, 270: s270, 271: s271, 272: s272, 273: s273,
+          274: s274, 275: s275, 276: s276, 277: s277, 278: s278, 279: s279,
+          280: s280, 281: s281, 282: s282, 283: s283, 284: s284}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -3633,7 +3815,46 @@ FIG2.update({
 })
 
 
+FIG2.update({
+268: dict(key="瓠", py="hù", xiang="蔓上葫蘆", jie="器", tong="（不列屬字）",
+          note="同一物可食者可瓜、可用者曰瓠：實者一時之食，殼者長久之器", concl="瓠者，非瓜之謂，乃可剖而為器"),
+269: dict(key="宀", py="mián", xiang="兩坡交覆", jie="覆", tong="宇 · 宙 · 宗 · 室 · 官",
+          note="屋的本事是把天擋住：宀只畫頂不畫壁，深者賴訓釋補之", concl="宀者，非屋之謂，乃交覆而深"),
+270: dict(key="宫", py="gōng", xiang="宀下二室相連", jie="室", tong="（不列屬字）",
+          note="宮本義比殿樸素：一名之專，往往不是義之進，而是權之集", concl="宫者，非殿之謂，乃一宀之下眾室相連"),
+271: dict(key="呂", py="lǚ", xiang="二節相屬", jie="連", tong="（不列屬字）",
+          note="一身之力不在骨之堅，在節之相承；心呂之臣，不顯其力而承其重", concl="呂者，非骨之謂，乃脊之相連"),
+272: dict(key="穴", py="xué", xiang="宀下二分", jie="可居", tong="穿 · 空 · 窻 · 竊",
+          note="洞者偶然之空，穴者經營之室；空處不值錢，可居的空處才值錢", concl="穴者，非洞之謂，乃土室可居"),
+273: dict(key="㝱", py="mèng", xiang="宀下側臥", jie="覺", tong="夢 · 寤",
+          note="夢不是「無」，是身止而心行：宀為臥處，疒為倚不能動", concl="㝱者，非寐之謂，乃寐而有覺"),
+274: dict(key="疒", py="nè", xiang="人倚於橫", jie="倚", tong="疾 · 痛 · 瘧 · 癢",
+          note="病的第一個徵候不是疼，是「靠」；久倚者雖無病象，亦已入疒之形", concl="疒者，非病之謂，乃倚"),
+275: dict(key="冖", py="mì", xiang="一橫兩垂", jie="覆", tong="冠 · 冢",
+          note="覆的關鍵在兩垂不在中橫：凡覆不垂者，只是懸空一塊板", concl="冖者，非蓋之謂，乃覆而下垂"),
+276: dict(key="𠔼", py="mǎo", xiang="內外二覆", jie="重", tong="（不列屬字）",
+          note="多一層覆不只是多一層布，是多一層保；能久存者多半有兩層", concl="𠔼者，非覆之謂，乃重覆"),
+277: dict(key="冃", py="mào", xiang="冂內二飾", jie="頭衣", tong="冒",
+          note="帽的本義是覆首不是飾首；文盛而用亡，冠遂成為禮器", concl="冃者，非帽之謂，乃頭衣"),
+278: dict(key="㒳", py="liǎng", xiang="一覆下二人", jie="再", tong="兩",
+          note="「兩」不是任意的二，是配得上的二；數可孤，偶不可孤", concl="㒳者，非二之謂，乃再"),
+279: dict(key="网", py="wǎng", xiang="冂下交目", jie="結", tong="羅 · 罩 · 罟 · 罪",
+          note="网之能在有目不在有線：放過水，留住魚；凡立法者皆當學网", concl="网者，非繩之謂，乃結繩而取"),
+280: dict(key="襾", py="yà", xiang="上下俱覆", jie="俱", tong="覆 · 覈",
+          note="只覆其下猶通，上下俱覆則內外斷絕；考事必兩面俱到，方稱覈", concl="襾者，非覆之謂，乃上下俱覆"),
+281: dict(key="巾", py="jīn", xiang="一覆一系", jie="佩", tong="帥 · 帶 · 幕 · 席 · 幅",
+          note="布待裁，巾已系；一物之成不在其質，在有所屬", concl="巾者，非布之謂，乃佩"),
+282: dict(key="巿", py="fú", xiang="橫下垂幅", jie="蔽", tong="（韍 · 紱）",
+          note="衣之始不是為暖，是為遮；一蔽膝之微，可見文勝質之全程", concl="巿者，非衣之謂，乃蔽前"),
+283: dict(key="帛", py="bó", xiang="白下承巾", jie="繒", tong="錦",
+          note="帛之貴在素：須繭淨絲勻織密才見本色；文必以質為地", concl="帛者，非絲之謂，乃成幅之繒"),
+284: dict(key="白", py="bái", xiang="入合二", jie="陰", tong="皎 · 皙 · 皤",
+          note="白在古色系裏不是起點是收斂：萬物色退而歸素，是為白", concl="白者，非色之謂，乃入合二"),
+})
+
+
 def build(n):
+
 
 
     img = paper(n)
