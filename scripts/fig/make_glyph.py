@@ -34,6 +34,7 @@ def build():
     build_gong()
     build_pan()
     build_chen()
+    build_li2()
 
 
 def build_kuo():
@@ -183,6 +184,25 @@ def build_chen():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "chen.png"), optimize=True)
     print("glyph chen.png saved")
+
+
+def build_li2():
+    """䰜：上叉手，下鬲（三足器）。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    hand(d, 158, 160, 0.78, 1, k)
+    hand(d, 242, 160, 0.78, -1, k)
+    d.line([(64 * k, 196 * k), (336 * k, 196 * k)], fill=INK, width=int(12 * k))
+    stroke(d, bezpts((66, 196), (40, 256), (104, 296), n=40), 11, 11, k)
+    stroke(d, bezpts((334, 196), (360, 256), (296, 296), n=40), 11, 11, k)
+    d.line([(104 * k, 296 * k), (296 * k, 296 * k)], fill=INK, width=int(9 * k))
+    d.line([(112 * k, 298 * k), (96 * k, 352 * k)], fill=INK, width=int(9 * k))
+    d.line([(200 * k, 298 * k), (200 * k, 356 * k)], fill=INK, width=int(9 * k))
+    d.line([(288 * k, 298 * k), (304 * k, 352 * k)], fill=INK, width=int(9 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "li2.png"), optimize=True)
+    print("glyph li2.png saved")
 
 if __name__ == "__main__":
     build()

@@ -92,7 +92,7 @@ def main():
         # 田字格：字形段之前，一格一字
         gt = os.path.join(DOCS, "assets/tian/%03d.png" % n)
         if os.path.exists(gt):
-            zheng = {"丄": "上", "玨": "珏", "𧮫": "（篆意定形）", "𠦃": "（篆意定形）", "䇂": "（篆意定形）", "𠬞": "（篆意定形）", "𠬜": "（篆意定形）", "䢅": "（篆意定形）"}.get(c["key"], c["key"])
+            zheng = {"丄": "上", "玨": "珏", "𧮫": "（篆意定形）", "𠦃": "（篆意定形）", "䇂": "（篆意定形）", "𠬞": "（篆意定形）", "𠬜": "（篆意定形）", "䢅": "（篆意定形）", "䰜": "（篆意定形）"}.get(c["key"], c["key"])
             gfig = ('<figure style="margin:22px 0 26px"><img src="../assets/tian/%03d.png" alt="田字格" '
                     'style="width:180px;max-width:180px;border:0;background:none">'
                     '<figcaption>田字格　正字「%s」</figcaption></figure>') % (n, zheng)
@@ -108,6 +108,7 @@ def main():
             "𠬞": "../assets/glyph/gong.png",
             "𠬜": "../assets/glyph/pan.png",
             "䢅": "../assets/glyph/chen.png",
+            "䰜": "../assets/glyph/li2.png",
         }
         for k_, v_ in GLYPH_INLINE.items():
             body = body.replace(k_, '<img src="%s" alt="%s" '

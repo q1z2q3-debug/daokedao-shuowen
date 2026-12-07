@@ -867,6 +867,17 @@ def _hand(d, x, y, s=1.0, flip=1, spread=9.0):
             w=2.6 * s, head=True)
 
 
+def _hand_down(d, x, y, s=1.0, flip=1, spread=9.0):
+    """一手下按：腕在上，掌向下，三指下垂。"""
+    P = (x + flip * 8 * s, y + 54 * s)
+    ink(d, bez((x, y), (x + flip * 4 * s, y + 34 * s), P), w=3.4 * s, head=False)
+    for i in range(3):
+        bx = P[0] + flip * (i - 1) * spread * s
+        tip = (P[0] + flip * (i - 1) * spread * s + flip * 4 * s, y + 96 * s)
+        ink(d, bez((bx, P[1] + 2 * s), ((bx + tip[0]) / 2 + flip * 2 * s, (P[1] + tip[1]) / 2), tip),
+            w=2.6 * s, head=True)
+
+
 def s061(im):
     d = ImageDraw.Draw(im, "RGBA")
     rnd = random.Random(610)
@@ -944,6 +955,67 @@ def s068(im):
     caption(im, ["早昧爽也"])
 
 
+
+def s069(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 灶：口沿一横，两壁下收，下开灶门
+    ink(d, [(336, 226), (424, 226)], w=4.2, head=False)
+    ink(d, [(338, 226), (330, 278), (356, 292)], w=3.2, head=False)
+    ink(d, [(422, 226), (430, 278), (404, 292)], w=3.2, head=False)
+    ink(d, [(356, 292), (404, 292)], w=3.0, alpha=180, head=False)
+    # 火：自灶门出
+    for i, x in enumerate((366, 380, 396)):
+        ink(d, bez((x, 330), (x - 7, 300), (x + 5, 276)), w=2.0, alpha=150, head=True)
+    # 手：自上按下，治食
+    _hand_down(d, 350, 150, 1.05, 1, spread=5)
+    _hand_down(d, 410, 150, 1.05, -1, spread=5)
+    # 侧：薪木
+    ink(d, bez((462, 316), (492, 268), (486, 222)), w=2.6, alpha=140, head=False)
+    ink(d, [(476, 288), (500, 274)], w=1.8, alpha=110, head=False)
+    ink(d, [(470, 258), (498, 240)], w=1.8, alpha=110, head=False)
+    caption(im, ["炊爨也"])
+
+
+def s070(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 革：兽皮张而毛去——外框如张皮，上出毛三束已断
+    ink(d, [(322, 206), (342, 172), (418, 172), (438, 206)], w=3.0, head=False)
+    ink(d, [(322, 206), (336, 292)], w=3.2, head=False)
+    ink(d, [(438, 206), (424, 292)], w=3.2, head=False)
+    ink(d, [(336, 292), (424, 292)], w=3.2, head=False)
+    ink(d, [(350, 246), (410, 246)], w=3.0, head=False)
+    for i, x in enumerate((352, 380, 408)):
+        ink(d, bez((x, 172), (x - 2, 150), (x - 10, 138)), w=1.8, alpha=120, head=True)
+    caption(im, ["治去其毛"])
+
+
+def s071(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 鬲：口沿、鼓腹、三足
+    ink(d, [(322, 168), (438, 168)], w=4.0, head=False)
+    ink(d, bez((324, 168), (306, 226), (348, 268)), w=3.4, head=False)
+    ink(d, bez((436, 168), (454, 226), (412, 268)), w=3.4, head=False)
+    ink(d, [(348, 268), (412, 268)], w=2.8, alpha=170, head=False)
+    ink(d, [(346, 268), (336, 306), (326, 306)], w=2.6, head=False)
+    ink(d, [(380, 268), (380, 308)], w=2.6, head=False)
+    ink(d, [(414, 268), (424, 306), (434, 306)], w=2.6, head=False)
+    caption(im, ["鼎屬也"])
+
+
+def s072(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 214), (424, 214)], w=3.8, head=False)
+    ink(d, bez((338, 214), (322, 258), (356, 288)), w=3.2, head=False)
+    ink(d, bez((422, 214), (438, 258), (404, 288)), w=3.2, head=False)
+    ink(d, [(356, 288), (404, 288)], w=2.6, alpha=170, head=False)
+    ink(d, [(358, 288), (350, 318)], w=2.4, head=False)
+    ink(d, [(380, 288), (380, 320)], w=2.4, head=False)
+    ink(d, [(402, 288), (410, 318)], w=2.4, head=False)
+    _hand(d, 350, 210, 0.95, 1, spread=5)
+    _hand(d, 410, 210, 0.95, -1, spread=5)
+    caption(im, ["㽁也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -959,7 +1031,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           53: s053, 54: s054, 55: s055, 56: s056,
           57: s057, 58: s058, 59: s059, 60: s060,
           61: s061, 62: s062, 63: s063, 64: s064,
-          65: s065, 66: s066, 67: s067, 68: s068}
+          65: s065, 66: s066, 67: s067, 68: s068,
+          69: s069, 70: s070, 71: s071, 72: s072}
 CN = "〇一二三四五六七八九"
 
 
@@ -1034,6 +1107,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    69: dict(key="爨", py="cuàn", xiang="灶上手木火", jie="炊",
+            tong="（本部无属文）", note="火上无手，只是烧；火下有手，才叫炊",
+            concl="爨者，非火之謂，乃以火治食之謂"),
+    70: dict(key="革", py="gé", xiang="皮张毛去", jie="更",
+            tong="鞅 · 鞍 · 鞭（一说）", note="革不是皮的别名，是皮之已治者；去毛而后可用",
+            concl="革者，非改之謂，乃去其毛而更之謂"),
+    71: dict(key="鬲", py="lì", xiang="三足鼓腹", jie="鼎屬",
+            tong="（本部无属文）融 · 鬻（一说）", note="三足者，不倚而自定；一足则倾，四足则滞",
+            concl="鬲者，非器之謂，乃分足而立之谓"),
+    72: dict(key="䰜", py="lì", xiang="鬲上叉手", jie="㽁",
+            tong="（本部无属文）", note="器之与手，一受一授；无手之器，只是器",
+            concl="䰜者，非器之謂，乃器与手相接之謂"),
     65: dict(key="異", py="yì", xiang="畀物两手", jie="分",
             tong="（本部无属文）", note="分不是断，是予；予者必有受，故分中有接",
             concl="異者，非別之謂，乃分而有予之謂"),

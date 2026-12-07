@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 3,
- "count": 68,
+ "count": 72,
  "chapters": [
   {
    "no": 1,
@@ -546,6 +546,38 @@
    "pian": 3,
    "title": "䢅",
    "file": "k/068.md"
+  },
+  {
+   "no": 69,
+   "key": "爨",
+   "py": "cuàn",
+   "pian": 3,
+   "title": "爨",
+   "file": "k/069.md"
+  },
+  {
+   "no": 70,
+   "key": "革",
+   "py": "gé",
+   "pian": 3,
+   "title": "革",
+   "file": "k/070.md"
+  },
+  {
+   "no": 71,
+   "key": "鬲",
+   "py": "lì",
+   "pian": 3,
+   "title": "鬲",
+   "file": "k/071.md"
+  },
+  {
+   "no": 72,
+   "key": "䰜",
+   "py": "lì",
+   "pian": 3,
+   "title": "䰜",
+   "file": "k/072.md"
   }
  ]
 }

@@ -44,7 +44,7 @@ def build(no, ch, py=""):
     ch0 = ZHENG.get(ch, ch)
     GLYPH = {"𧮫": "kuo.png", "𠦃": "sa.png", "䇂": "qian.png",
              "菐": "bo.png", "𠬞": "gong.png", "𠬜": "pan.png",
-             "䢅": "chen.png"}
+             "䢅": "chen.png", "䰜": "li2.png"}
     if ch in GLYPH:
         g = Image.open(os.path.join(ROOT, "docs/assets/glyph", GLYPH[ch]).replace("tian", "glyph"))
         g = g.convert("RGBA").resize((int(S * 0.66), int(S * 0.66)), Image.LANCZOS)
