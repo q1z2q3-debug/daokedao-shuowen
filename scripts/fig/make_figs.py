@@ -5,6 +5,7 @@
 产物：docs/assets/fig1/NNNa-tu1.jpg (1328×699)
       docs/assets/fig2/NNN.svg
 """
+import math
 import os, sys, math, random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -334,9 +335,71 @@ def s016(im):
     caption(im, ["別也"])
 
 
+
+def s017(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    cx, cy, rx, ry = 392, 246, 34, 26
+    pts = [(cx + rx * math.cos(2 * math.pi * i / 26), cy + ry * math.sin(2 * math.pi * i / 26)) for i in range(27)]
+    ink(d, pts, w=3.8, head=False)
+    for ang, ln in ((-152, 54), (-118, 60), (-62, 60), (-28, 54)):
+        a = math.radians(ang)
+        bx, by = cx + rx * 0.9 * math.cos(a), cy + ry * 0.9 * math.sin(a)
+        ex, ey = bx + ln * math.cos(a), by + ln * math.sin(a)
+        ink(d, bez((bx, by), ((bx + ex) / 2 + 6 * math.cos(a + 1.6), (by + ey) / 2 + 6 * math.sin(a + 1.6)), (ex, ey)),
+            w=2.6, head=False)
+        ink(d, [(ex, ey), (ex + 10 * math.cos(a - 0.8), ey + 10 * math.sin(a - 0.8))], w=1.6, head=False)
+    caption(im, ["象獸指爪", "分別也"])
+
+
+def s018(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    y = 214
+    ink(d, [(120, y), (376, y)], w=7.2, head=False)
+    ink(d, [(384, y), (640, y)], w=7.2, head=False)
+    ink(d, [(380, y - 46), (380, y + 46)], w=1.6, alpha=120, jitter=0.4, head=False)
+    for k in (-1, 1):
+        ink(d, [(380 + k * 8, y - 30), (380 + k * 34, y - 22)], w=1.4, alpha=95, head=False)
+        ink(d, [(380 + k * 8, y + 30), (380 + k * 34, y + 22)], w=1.4, alpha=95, head=False)
+    caption(im, ["物中分也"])
+
+
+def s019(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    cx, top = 380, 138
+    ink(d, bez((cx - 12, top + 26), (cx - 62, top + 4), (cx - 96, top + 34)), w=4.6, head=False)
+    ink(d, bez((cx + 12, top + 26), (cx + 62, top + 4), (cx + 96, top + 34)), w=4.6, head=False)
+    ink(d, [(cx - 26, top + 34), (cx - 22, top + 62)], w=3.0, head=False)
+    ink(d, [(cx + 26, top + 34), (cx + 22, top + 62)], w=3.0, head=False)
+    ink(d, [(cx - 22, top + 62), (cx + 22, top + 62)], w=3.4, head=False)
+    ink(d, [(cx, top + 62), (cx, top + 178)], w=5.0, head=False)
+    ink(d, [(cx, top + 128), (cx - 58, top + 180)], w=3.2, head=False)
+    ink(d, [(cx, top + 128), (cx + 58, top + 180)], w=3.2, head=False)
+    ink(d, bez((cx + 6, top + 126), (cx + 40, top + 146), (cx + 38, top + 184)), w=2.2, alpha=150, head=False)
+    caption(im, ["大牲也"])
+
+
+def s020(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    cx = 380
+    ink(d, bez((cx - 10, 132), (cx - 44, 116), (cx - 66, 138)), w=4.0, head=False)
+    ink(d, bez((cx + 10, 132), (cx + 44, 116), (cx + 66, 138)), w=4.0, head=False)
+    ink(d, [(cx - 26, 140), (cx + 26, 140)], w=3.0, head=False)
+    ink(d, [(cx, 140), (cx, 168)], w=4.0, head=False)
+    import random as _r
+    rg = _r.Random(20)
+    for i in range(26):
+        x = cx - 88 + i * 7 + rg.randint(-2, 2)
+        y0 = 164 + abs(x - cx) * 0.28
+        h = 118 - abs(x - cx) * 0.55 + rg.randint(-16, 10)
+        ink(d, bez((x, y0), (x + rg.randint(-6, 6), y0 + h * 0.55), (x + rg.randint(-10, 10), y0 + h)),
+            w=1.5, alpha=rg.randint(140, 190), head=False)
+    caption(im, ["牛名"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
-          15: s015, 16: s016}
+          15: s015, 16: s016,
+          17: s017, 18: s018, 19: s019, 20: s020}
 CN = "〇一二三四五六七八九"
 
 
@@ -366,6 +429,10 @@ SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="76
 <g transform="translate(628,276)"><rect x="0" y="0" width="44" height="44" fill="none" stroke="#994433" stroke-width="1.4"/><text x="22" y="30" text-anchor="middle" font-family="KaiTi,serif" font-size="20" fill="#994433">润</text></g>
 </svg>
 """
+
+def rnd2(i):
+    return [0, 1, -1, 0, 1, 0, -1, 0][i % 8]
+
 
 FIG2 = {
     1: dict(key="一", py="yī", xiang="一道平画", jie="起",
@@ -407,6 +474,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    17: dict(key="釆", py="biàn", xiang="一爪四趾", jie="辨",
+            tong="番 · 悉 · 釋 · 審", note="辨不在物，在迹；有迹才有着力处",
+            concl="辨者，非心之能，乃迹之所示"),
+    18: dict(key="半", py="bàn", xiang="一物中断", jie="中分",
+            tong="胖 · 叛", note="分须有中，中不正则两半不均",
+            concl="半者，非任意之一截，乃中分而后得"),
+    19: dict(key="牛", py="niú", xiang="角头脊尾", jie="件",
+            tong="牡 · 牝 · 物 · 牲 · 犧", note="剖为数件，每件各成一事",
+            concl="牛之爲大，不在其身，在其可分"),
+    20: dict(key="犛", py="lí", xiang="毛长垂地", jie="异形",
+            tong="（单文部，无属文）", note="同类同用，只异其形，仍自为部",
+            concl="部者，形之别，非义之别"),
     15: dict(key="小", py="xiǎo", xiang="一竖两点分张", jie="微",
             tong="少 · 尐", note="先有界，才看得见大小；分在先，小在后",
             concl="小者，非少之谓，乃分而后见之谓"),

@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 2,
- "count": 16,
+ "count": 20,
  "chapters": [
   {
    "no": 1,
@@ -130,6 +130,38 @@
    "pian": 2,
    "title": "八",
    "file": "k/016.md"
+  },
+  {
+   "no": 17,
+   "key": "釆",
+   "py": "biàn",
+   "pian": 2,
+   "title": "釆",
+   "file": "k/017.md"
+  },
+  {
+   "no": 18,
+   "key": "半",
+   "py": "bàn",
+   "pian": 2,
+   "title": "半",
+   "file": "k/018.md"
+  },
+  {
+   "no": 19,
+   "key": "牛",
+   "py": "niú",
+   "pian": 2,
+   "title": "牛",
+   "file": "k/019.md"
+  },
+  {
+   "no": 20,
+   "key": "犛",
+   "py": "lí",
+   "pian": 2,
+   "title": "犛",
+   "file": "k/020.md"
   }
  ]
 }

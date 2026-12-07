@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+<rect x="0" y="0" width="760" height="400" fill="#F7F4EE"/>
+<rect x="26" y="22" width="708" height="356" fill="none" stroke="#DCD5C8" stroke-width="1.2"/>
+<rect x="32" y="28" width="696" height="344" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+<text x="380" y="66" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="22" fill="#25211D" letter-spacing="3">半　bàn</text>
+<line x1="120" y1="82" x2="640" y2="82" stroke="#994433" stroke-width="0.8" opacity="0.5"/>
+<text x="120" y="118" font-family="Noto Serif SC,serif" font-size="13" fill="#7C6D5C">所象</text>
+<text x="380" y="118" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" fill="#7C6D5C">所立之界</text>
+<text x="640" y="118" text-anchor="end" font-family="Noto Serif SC,serif" font-size="13" fill="#7C6D5C">所统</text>
+<text x="120" y="160" font-family="Noto Serif SC,serif" font-size="17" fill="#25211D">一物中断</text>
+<text x="380" y="152" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="30" fill="#25211D" letter-spacing="4">中分</text>
+<text x="640" y="160" text-anchor="end" font-family="Noto Serif SC,serif" font-size="17" fill="#25211D">胖 · 叛</text>
+<line x1="300" y1="188" x2="460" y2="188" stroke="#DCD5C8" stroke-width="1"/>
+<circle cx="380" cy="188" r="4" fill="#994433"/>
+<text x="380" y="232" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="14" fill="#3B352F">分须有中，中不正则两半不均</text>
+<line x1="90" y1="266" x2="670" y2="266" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="300" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="17" fill="#994433" letter-spacing="2">半者，非任意之一截，乃中分而后得</text>
+<text x="380" y="330" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="12" fill="#7C6D5C">润泽说　道可道之说文解字　·　第〇〇〇一八课</text>
+<g transform="translate(628,276)"><rect x="0" y="0" width="44" height="44" fill="none" stroke="#994433" stroke-width="1.4"/><text x="22" y="30" text-anchor="middle" font-family="KaiTi,serif" font-size="20" fill="#994433">润</text></g>
+</svg>
