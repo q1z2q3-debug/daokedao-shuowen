@@ -3923,7 +3923,222 @@ def s369(im):
     caption(im, ["長鼻牙 南越大獸"])
 
 
+def s370(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 身：背弧与腹线
+    ink(d, bez((350, 262), (390, 248), (424, 262)), w=2.2, head=False)
+    ink(d, bez((350, 262), (392, 272), (424, 262)), w=2.0, alpha=182, head=False)
+    # 颈与头
+    ink(d, bez((350, 262), (332, 226), (326, 204)), w=2.1, head=False)
+    ell(d, 324, 200, 8, 7, w=1.7, alpha=182)
+    # 鬃
+    for i in range(3):
+        ink(d, bez((336, 216 + i * 10), (346, 210 + i * 10), (350, 220 + i * 10)), w=1.4, alpha=158, head=False)
+    # 四足
+    for x0 in (360, 382, 406, 426):
+        ink(d, [(x0, 266), (x0, 320)], w=1.8, alpha=172, head=False)
+    # 尾
+    ink(d, bez((424, 262), (438, 288), (434, 314)), w=1.7, alpha=166, head=False)
+    ink(d, [(348, 324), (446, 324)], w=1.5, alpha=150, head=False)
+    caption(im, ["怒也 武也"])
+
+
+def s371(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 240), (430, 232)], w=2.2, head=False)
+    ink(d, [(352, 240), (330, 276)], w=2.0, head=False)
+    ink(d, [(330, 276), (336, 306)], w=1.9, head=False)
+    ink(d, [(340, 236), (330, 170)], w=1.9, head=False)
+    for x0 in (366, 404, 440):
+        ink(d, [(x0, 246), (x0, 324)], w=1.8, alpha=172, head=False)
+    ink(d, [(322, 328), (450, 328)], w=1.5, alpha=150, head=False)
+    caption(im, ["解廌 一角"])
+
+
+def s372(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((338, 264), (368, 234), (404, 240)), w=2.1, head=False)
+    ink(d, bez((404, 240), (434, 264), (442, 300)), w=2.1, head=False)
+    ink(d, bez((338, 264), (326, 300), (334, 322)), w=1.9, head=False)
+    for x0 in (360, 394, 424):
+        ink(d, [(x0, 300), (x0, 336)], w=1.8, alpha=172, head=False)
+    ink(d, [(352, 232), (340, 186)], w=1.8, alpha=176, head=False)
+    ink(d, [(352, 232), (372, 186)], w=1.8, alpha=176, head=False)
+    ink(d, bez((340, 186), (330, 170), (340, 164)), w=1.6, alpha=162, head=False)
+    ink(d, bez((372, 186), (384, 170), (374, 164)), w=1.6, alpha=162, head=False)
+    ink(d, [(322, 340), (450, 340)], w=1.5, alpha=150, head=False)
+    caption(im, ["象頭角四足之形"])
+
+
+def s373(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, (x0, sc) in enumerate([(300, 0.7), (368, 0.78), (438, 0.7)]):
+        ink(d, bez((x0, 290), (x0 + 10, 254), (x0 + 30, 246)), w=1.9, alpha=176, head=False)
+        ink(d, bez((x0 + 30, 246), (x0 + 46, 268), (x0 + 48, 290)), w=1.9, alpha=176, head=False)
+        ink(d, [(x0 + 12, 290), (x0 + 12, 322)], w=1.6, alpha=164, head=False)
+        ink(d, [(x0 + 42, 290), (x0 + 42, 322)], w=1.6, alpha=164, head=False)
+    ink(d, [(288, 326), (494, 326)], w=1.5, alpha=150, head=False)
+    caption(im, ["行超遠也"])
+
+
+def s374(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 兔头（长耳）
+    ell(d, 372, 258, 24, 22, w=2.0)
+    ink(d, bez((362, 240), (352, 198), (360, 176)), w=1.8, alpha=174, head=False)
+    ink(d, bez((382, 240), (392, 198), (384, 176)), w=1.8, alpha=174, head=False)
+    # 鹿足（细长四足）
+    for x0 in (352, 380, 408):
+        ink(d, [(x0, 284), (x0, 330)], w=1.8, alpha=170, head=False)
+    ink(d, [(340, 334), (430, 334)], w=1.5, alpha=150, head=False)
+    caption(im, ["頭與兔同 足與鹿同"])
+
+
+def s375(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 身（踞坐之团）
+    ink(d, bez((340, 300), (336, 268), (368, 258)), w=2.1, head=False)
+    ink(d, bez((368, 258), (406, 266), (414, 298)), w=2.1, head=False)
+    ink(d, bez((330, 302), (392, 314), (420, 300)), w=1.9, alpha=180, head=False)
+    # 头与双耳
+    ell(d, 350, 268, 11, 10, w=1.7, alpha=182)
+    ink(d, bez((344, 258), (332, 220), (344, 196)), w=1.7, alpha=174, head=False)
+    ink(d, bez((358, 258), (372, 220), (360, 196)), w=1.7, alpha=174, head=False)
+    # 短尾在后
+    ink(d, bez((414, 298), (436, 306), (430, 322)), w=1.7, alpha=164, head=False)
+    ink(d, [(330, 330), (438, 330)], w=1.5, alpha=150, head=False)
+    caption(im, ["象踞 後其尾"])
+
+
+def s376(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((340, 296), (352, 250), (386, 240)), w=2.1, head=False)
+    ink(d, bez((386, 240), (420, 252), (430, 296)), w=2.1, head=False)
+    ink(d, [(340, 296), (324, 268)], w=1.9, head=False)
+    for i in range(2):
+        ink(d, bez((344 + i * 12, 254), (336 + i * 12, 214), (346 + i * 12, 190)), w=1.7, alpha=176, head=False)
+    for x0 in (362, 396, 420):
+        ink(d, [(x0, 298), (x0, 332)], w=1.7, alpha=168, head=False)
+    ink(d, [(322, 336), (440, 336)], w=1.5, alpha=150, head=False)
+    caption(im, ["山羊細角者"])
+
+
+def s377(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 身
+    ink(d, bez((344, 264), (388, 252), (424, 268)), w=2.2, head=False)
+    # 头
+    ell(d, 336, 250, 12, 11, w=1.8, alpha=184)
+    # 垂耳
+    ink(d, bez((330, 256), (320, 276), (330, 286)), w=1.8, alpha=176, head=False)
+    # 四足
+    for x0 in (358, 390, 418):
+        ink(d, [(x0, 270), (x0, 310)], w=1.8, alpha=172, head=False)
+    ink(d, [(342, 312), (432, 312)], w=1.5, alpha=150, head=False)
+    # 尾上卷
+    ink(d, bez((424, 268), (444, 250), (436, 232)), w=1.8, alpha=170, head=False)
+    caption(im, ["視犬之字如畫狗"])
+
+
+def s378(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for side in (-1, 1):
+        bx = 382 + side * 52
+        ink(d, bez((bx - side * 30, 288), (bx - side * 12, 264), (bx, 262)), w=1.9, alpha=180, head=False)
+        ink(d, [(bx, 262), (bx + side * 10, 292)], w=1.8, alpha=172, head=False)
+        ell(d, bx - side * 4, 268, 9, 9, w=1.6, alpha=176)
+        ink(d, [(bx + side * 20, 292), (bx + side * 20, 318)], w=1.6, alpha=164, head=False)
+    ink(d, [(306, 320), (458, 320)], w=1.5, alpha=150, head=False)
+    caption(im, ["兩犬相齧"])
+
+
+def s379(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((336, 300), (330, 262), (352, 248)), w=2.0, head=False)
+    ink(d, bez((352, 248), (402, 250), (416, 282)), w=2.1, head=False)
+    ell(d, 344, 264, 11, 10, w=1.7, alpha=180)
+    ink(d, bez((330, 264), (312, 274), (314, 288)), w=1.6, alpha=166, head=False)
+    ink(d, bez((416, 282), (442, 300), (448, 330)), w=1.8, alpha=172, head=False)
+    ink(d, [(360, 300), (360, 328)], w=1.6, alpha=164, head=False)
+    ink(d, [(396, 300), (396, 328)], w=1.6, alpha=164, head=False)
+    ink(d, [(324, 334), (450, 334)], w=1.5, alpha=150, head=False)
+    caption(im, ["穴蟲之總名"])
+
+
+def s380(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 背与腹（闭合之身）
+    ink(d, bez((344, 268), (384, 240), (426, 258)), w=2.2, head=False)
+    ink(d, bez((426, 258), (438, 282), (428, 300)), w=2.0, alpha=182, head=False)
+    ink(d, bez((428, 300), (386, 312), (348, 300)), w=2.0, alpha=182, head=False)
+    # 头
+    ell(d, 340, 280, 13, 12, w=1.9, alpha=184)
+    # 足似鹿：细长四足
+    for x0 in (356, 386, 412):
+        ink(d, [(x0, 310), (x0, 342)], w=1.7, alpha=170, head=False)
+    ink(d, [(342, 346), (438, 346)], w=1.5, alpha=150, head=False)
+    caption(im, ["熊屬 足似鹿"])
+
+
+def s381(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((336, 302), (348, 248), (394, 238)), w=2.2, head=False)
+    ink(d, bez((394, 238), (432, 256), (444, 302)), w=2.2, head=False)
+    ell(d, 334, 262, 14, 13, w=1.9, alpha=184)
+    for x0 in (356, 392, 424):
+        ink(d, [(x0, 306), (x0, 338)], w=2.0, alpha=176, head=False)
+    ink(d, [(322, 344), (456, 344)], w=1.5, alpha=150, head=False)
+    caption(im, ["似豕 山居冬蟄"])
+
+
+def s382(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((330, 320), (356, 262), (380, 216)), w=2.3, head=False)
+    ink(d, bez((380, 216), (404, 262), (430, 320)), w=2.3, head=False)
+    ink(d, bez((360, 320), (376, 282), (394, 250)), w=1.6, alpha=166, head=False)
+    ink(d, [(316, 326), (444, 326)], w=1.5, alpha=152, head=False)
+    caption(im, ["燬也 炎而上"])
+
+
+def s383(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for sc, (bx, by) in [(1.0, (372, 296)), (0.6, (372, 190))]:
+        ink(d, bez((bx - 26 * sc, by), (bx - 8 * sc, by - 36 * sc), (bx, by - 56 * sc)), w=2.0, alpha=182, head=False)
+        ink(d, bez((bx, by - 56 * sc), (bx + 10 * sc, by - 34 * sc), (bx + 28 * sc, by)), w=2.0, alpha=182, head=False)
+    ink(d, [(316, 330), (444, 330)], w=1.5, alpha=152, head=False)
+    caption(im, ["火光上也"])
+
+
+def s384(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 300), (416, 300), (416, 246), (352, 246), (352, 300)], w=2.0, alpha=182, head=False)
+    ink(d, [(352, 246), (352, 214)], w=1.8, alpha=172, head=False)
+    ink(d, [(416, 246), (416, 214)], w=1.8, alpha=172, head=False)
+    ink(d, bez((368, 340), (384, 316), (402, 300)), w=1.9, alpha=176, head=False)
+    ink(d, [(330, 344), (438, 344)], w=1.5, alpha=150, head=False)
+    caption(im, ["火所熏之色"])
+
+
+def s385(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(344, 236), (420, 236), (420, 318), (344, 318), (344, 236)], w=2.1, head=False)
+    ink(d, [(382, 236), (382, 318)], w=1.6, alpha=164, head=False)
+    ink(d, [(344, 276), (420, 276)], w=1.6, alpha=164, head=False)
+    ink(d, [(330, 344), (436, 344)], w=1.5, alpha=150, head=False)
+    caption(im, ["在屋曰囱"])
+
+
+def s386(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for bx, by, sc in [(320, 316, 0.62), (382, 296, 0.9), (444, 320, 0.6)]:
+        ink(d, bez((bx - 22 * sc, by), (bx - 6 * sc, by - 30 * sc), (bx, by - 48 * sc)), w=1.9, alpha=176, head=False)
+        ink(d, bez((bx, by - 48 * sc), (bx + 8 * sc, by - 28 * sc), (bx + 22 * sc, by)), w=1.9, alpha=176, head=False)
+    ink(d, [(288, 326), (476, 326)], w=1.5, alpha=150, head=False)
+    caption(im, ["火華也"])
+
+
 SCENES = {
+
 
 
 
@@ -3986,9 +4201,12 @@ SCENES = {
           349: s349, 350: s350, 351: s351, 352: s352,
           353: s353, 354: s354, 355: s355, 356: s356, 357: s357, 358: s358,
           359: s359, 360: s360, 361: s361, 362: s362, 363: s363, 364: s364,
-          365: s365, 366: s366, 367: s367, 368: s368, 369: s369}
+          365: s365, 366: s366, 367: s367, 368: s368, 369: s369,
+          370: s370, 371: s371, 372: s372, 373: s373, 374: s374, 375: s375,
+          376: s376, 377: s377, 378: s378, 379: s379, 380: s380, 381: s381,
+          382: s382, 383: s383, 384: s384, 385: s385, 386: s386}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -4930,7 +5148,46 @@ FIG2.update({
 })
 
 
+FIG2.update({
+370: dict(key="馬", py="mǎ", xiang="头髦尾四足", jie="武", tong="駒 · 駿 · 騁 · 驕",
+          note="马何以训怒？马之行不由人，其性先奋；怒者，其力之未驯", concl="馬者，非畜之謂，乃怒而武者"),
+371: dict(key="𢊁", py="zhì", xiang="一角之牛形", jie="直", tong="（不列屬字）",
+          note="决讼令触不直：此兽之设，不在能触，在不曲", concl="𢊁者，非獸之謂，乃觸不直者"),
+372: dict(key="鹿", py="lù", xiang="头角四足", jie="角", tong="麋 · 麈 · 麛",
+          note="鸟鹿足相似故从匕：角者其荣，足者其同", concl="鹿者，非獸之謂，乃頭角之形"),
+373: dict(key="麤", py="cū", xiang="三鹿并驰", jie="超", tong="（不列屬字）",
+          note="行超远者，三鹿之疾；故粗者非疏，是「一跃而过」", concl="麤者，非粗之謂，乃行超遠"),
+374: dict(key="㲋", py="chuò", xiang="兔头鹿足", jie="合", tong="毚",
+          note="头与兔同、足与鹿同：一兽而合二形，许书以此见「合」", concl="㲋者，非兔之謂，乃兔頭鹿足"),
+375: dict(key="兔", py="tù", xiang="踞而后尾", jie="踞", tong="逸 · 冤 · 婏",
+          note="象踞者，兔之常姿；其尾在后，故善逃", concl="兔者，非獸之謂，乃踞而後尾"),
+376: dict(key="萈", py="huán", xiang="山羊毛细角", jie="細", tong="（不列屬字）",
+          note="角细则不争，故山羊以「细角」为别", concl="萈者，非羊之謂，乃山羊細角"),
+377: dict(key="犬", py="quǎn", xiang="垂耳长体", jie="畫", tong="狗 · 獒 · 狡 · 猖",
+          note="孔子曰视犬之字如画狗也：此字是画，不是记", concl="犬者，非狗之謂，乃有縣蹏者"),
+378: dict(key="㹜", py="yín", xiang="二犬相向", jie="齧", tong="（不列屬字）",
+          note="二犬相啮，义见于形；争者不必有辞，其形即是", concl="㹜者，非犬之謂，乃兩犬相齧"),
+379: dict(key="鼠", py="shǔ", xiang="穴虫之形", jie="穴", tong="（不列屬字）",
+          note="穴虫之总名：一「穴」字，定其全部之居", concl="鼠者，非蟲之謂，乃穴蟲之總名"),
+380: dict(key="能", py="néng", xiang="熊属而足似鹿", jie="耐", tong="（不列屬字）",
+          note="能本为熊属，借为「能」；力之所及，本于身之耐", concl="能者，非力之謂，乃熊屬"),
+381: dict(key="熊", py="xióng", xiang="似豕而山居", jie="蟄", tong="（不列屬字）",
+          note="山居冬蛰：一兽之能，在其肯藏", concl="熊者，非猛之謂，乃山居而冬蟄"),
+382: dict(key="火", py="huǒ", xiang="炎而上", jie="燬", tong="煇 · 爇 · 炎 · 焱",
+          note="火训燬：其德在毁；火之有用，正在其能毁物而成物", concl="火者，非光之謂，乃燬"),
+383: dict(key="炎", py="yán", xiang="二火相重", jie="上", tong="（不列屬字）",
+          note="火光上也：火之性向上，故其字重火而焰上出", concl="炎者，非熱之謂，乃火光上"),
+384: dict(key="黑", py="hēi", xiang="炎上出囱", jie="熏", tong="黔 · 黠 · 黮",
+          note="火所熏之色：黑不是色之名，是烟之迹", concl="黑者，非色之謂，乃火所熏"),
+385: dict(key="囱", py="chuāng", xiang="屋上之孔", jie="通", tong="窗",
+          note="在墙曰牖，在屋曰囱：同一孔，位不同则名不同", concl="囱者，非窗之謂，乃屋上之通"),
+386: dict(key="焱", py="yàn", xiang="三火相聚", jie="華", tong="（不列屬字）",
+          note="火华者，焰之散而为花；火之盛，不在高而在散", concl="焱者，非火之謂，乃火華"),
+})
+
+
 def build(n):
+
 
 
 

@@ -68,6 +68,7 @@ def build():
     build_qing()
     build_si2()
     build_yi3()
+    build_zhi3()
 
 
 def build_kuo():
@@ -748,6 +749,26 @@ def build_yi3():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "yi3.png"), optimize=True)
     print("glyph yi3.png saved")
+
+
+def build_zhi3():
+    """𢊁：解廌——牛形而一角，角出于顶。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    # 脊背
+    d.line([(110 * k, 180 * k), (330 * k, 168 * k)], fill=INK, width=int(16 * k))
+    # 头
+    d.line([(110 * k, 180 * k), (78 * k, 226 * k)], fill=INK, width=int(13 * k))
+    d.line([(78 * k, 226 * k), (86 * k, 262 * k)], fill=INK, width=int(12 * k))
+    # 一角：直出于顶
+    d.line([(96 * k, 172 * k), (84 * k, 92 * k)], fill=INK, width=int(12 * k))
+    # 四足
+    for x0 in (128, 194, 258, 322):
+        d.line([(x0 * k, 190 * k), (x0 * k, 336 * k)], fill=INK, width=int(12 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "zhi3.png"), optimize=True)
+    print("glyph zhi3.png saved")
 
 
 if __name__ == "__main__":
