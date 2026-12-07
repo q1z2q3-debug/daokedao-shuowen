@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 5,
- "count": 148,
+ "count": 165,
  "chapters": [
   {
    "no": 1,
@@ -1186,6 +1186,142 @@
    "pian": 5,
    "title": "㠭",
    "file": "k/148.md"
+  },
+  {
+   "no": 149,
+   "key": "巫",
+   "py": "wū",
+   "pian": 5,
+   "title": "巫",
+   "file": "k/149.md"
+  },
+  {
+   "no": 150,
+   "key": "甘",
+   "py": "gān",
+   "pian": 5,
+   "title": "甘",
+   "file": "k/150.md"
+  },
+  {
+   "no": 151,
+   "key": "旨",
+   "py": "zhǐ",
+   "pian": 5,
+   "title": "旨",
+   "file": "k/151.md"
+  },
+  {
+   "no": 152,
+   "key": "曰",
+   "py": "yuē",
+   "pian": 5,
+   "title": "曰",
+   "file": "k/152.md"
+  },
+  {
+   "no": 153,
+   "key": "乃",
+   "py": "nǎi",
+   "pian": 5,
+   "title": "乃",
+   "file": "k/153.md"
+  },
+  {
+   "no": 154,
+   "key": "丂",
+   "py": "kǎo",
+   "pian": 5,
+   "title": "丂",
+   "file": "k/154.md"
+  },
+  {
+   "no": 155,
+   "key": "可",
+   "py": "kě",
+   "pian": 5,
+   "title": "可",
+   "file": "k/155.md"
+  },
+  {
+   "no": 156,
+   "key": "兮",
+   "py": "xī",
+   "pian": 5,
+   "title": "兮",
+   "file": "k/156.md"
+  },
+  {
+   "no": 157,
+   "key": "号",
+   "py": "háo",
+   "pian": 5,
+   "title": "号",
+   "file": "k/157.md"
+  },
+  {
+   "no": 158,
+   "key": "亏",
+   "py": "yú",
+   "pian": 5,
+   "title": "亏",
+   "file": "k/158.md"
+  },
+  {
+   "no": 159,
+   "key": "喜",
+   "py": "xǐ",
+   "pian": 5,
+   "title": "喜",
+   "file": "k/159.md"
+  },
+  {
+   "no": 160,
+   "key": "壴",
+   "py": "zhù",
+   "pian": 5,
+   "title": "壴",
+   "file": "k/160.md"
+  },
+  {
+   "no": 161,
+   "key": "鼓",
+   "py": "gǔ",
+   "pian": 5,
+   "title": "鼓",
+   "file": "k/161.md"
+  },
+  {
+   "no": 162,
+   "key": "豈",
+   "py": "qǐ",
+   "pian": 5,
+   "title": "豈",
+   "file": "k/162.md"
+  },
+  {
+   "no": 163,
+   "key": "豆",
+   "py": "dòu",
+   "pian": 5,
+   "title": "豆",
+   "file": "k/163.md"
+  },
+  {
+   "no": 164,
+   "key": "豊",
+   "py": "lǐ",
+   "pian": 5,
+   "title": "豊",
+   "file": "k/164.md"
+  },
+  {
+   "no": 165,
+   "key": "豐",
+   "py": "fēng",
+   "pian": 5,
+   "title": "豐",
+   "file": "k/165.md"
   }
  ]
 }

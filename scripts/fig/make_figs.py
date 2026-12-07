@@ -1701,6 +1701,172 @@ def s148(im):
     caption(im, ["極巧視之"])
 
 
+def _qi(d, x, y, n=3, dy=0, sc=1.0, alpha=170):
+    for i in range(n):
+        ink(d, bez((x, y + i * 16 * sc), (x + 12 * sc, y + 8 * sc + i * 16 * sc), (x + 22 * sc, y + i * 16 * sc)), w=1.7, alpha=alpha - i * 18, head=False)
+
+
+def s149(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 192), (380, 266)], w=2.8, head=False)
+    ink(d, [(366, 268), (394, 268)], w=2.4, head=False)
+    ink(d, bez((370, 200), (340, 194), (328, 252)), w=2.6, head=False)
+    ink(d, bez((390, 200), (420, 194), (432, 252)), w=2.6, head=False)
+    ink(d, bez((328, 252), (334, 266), (346, 264)), w=2.0, alpha=160, head=False)
+    ink(d, bez((432, 252), (426, 266), (414, 264)), w=2.0, alpha=160, head=False)
+    caption(im, ["以舞降神"])
+
+
+def s150(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 208), (330, 268), (430, 268), (430, 208), (330, 208)], w=2.8, head=False)
+    ink(d, [(346, 238), (414, 238)], w=2.4, head=False)
+    caption(im, ["从口含一"])
+
+
+def s151(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 192), (336, 236), (416, 236), (416, 192), (336, 192)], w=2.6, head=False)
+    ink(d, [(350, 214), (402, 214)], w=2.2, head=False)
+    ink(d, [(372, 250), (372, 292)], w=2.6, head=False)
+    ink(d, [(372, 250), (356, 262)], w=2.2, head=False)
+    caption(im, ["美也"])
+
+
+def s152(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 224), (336, 276), (424, 276), (424, 224), (336, 224)], w=2.8, head=False)
+    ink(d, [(368, 190), (392, 190)], w=2.6, head=False)
+    _qi(d, 366, 200, 2, sc=0.8, alpha=150)
+    caption(im, ["詞也"])
+
+
+def s153(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((366, 178), (344, 224), (378, 254)), w=3.0, head=False)
+    ink(d, [(378, 254), (410, 288)], w=2.8, head=False)
+    ink(d, bez((378, 254), (400, 236), (412, 240)), w=2.2, alpha=170, head=False)
+    caption(im, ["曳詞之難"])
+
+
+def s154(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 206), (436, 206)], w=2.8, head=False)
+    ink(d, bez((348, 274), (380, 240), (416, 250)), w=2.8, head=False)
+    ink(d, bez((348, 274), (338, 258), (344, 248)), w=2.0, alpha=160, head=False)
+    caption(im, ["气欲舒出"])
+
+
+def s155(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 208), (330, 278), (426, 278), (426, 208), (330, 208)], w=2.8, head=False)
+    ink(d, [(348, 228), (408, 228)], w=2.2, head=False)
+    ink(d, bez((352, 262), (382, 240), (406, 250)), w=2.2, head=False)
+    caption(im, ["肯也"])
+
+
+def s156(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(338, 198), (432, 198)], w=2.6, head=False)
+    ink(d, bez((356, 232), (382, 214), (404, 224)), w=2.2, head=False)
+    ink(d, [(378, 246), (356, 292)], w=2.4, head=False)
+    ink(d, [(392, 246), (414, 292)], w=2.4, head=False)
+    caption(im, ["語所稽也"])
+
+
+def s157(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 190), (336, 240), (424, 240), (424, 190), (336, 190)], w=2.8, head=False)
+    ink(d, [(344, 252), (416, 252)], w=2.6, head=False)
+    _qi(d, 356, 264, 2, sc=0.7, alpha=140)
+    caption(im, ["痛聲也"])
+
+
+def s158(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((330, 232), (388, 224), (436, 254)), w=3.0, head=False)
+    ink(d, bez((360, 258), (392, 266), (420, 262)), w=1.8, alpha=150, head=False)
+    caption(im, ["象气之舒"])
+
+
+def s159(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 186), (424, 186)], w=2.6, head=False)
+    ink(d, [(382, 196), (382, 226)], w=2.4, head=False)
+    ink(d, [(366, 196), (366, 214)], w=1.8, alpha=160, head=False)
+    ink(d, [(398, 196), (398, 214)], w=1.8, alpha=160, head=False)
+    ink(d, [(346, 230), (346, 258), (418, 258), (418, 230)], w=2.4, head=False)
+    ink(d, [(344, 274), (344, 310), (424, 310), (424, 274)], w=2.8, head=False)
+    caption(im, ["樂也"])
+
+
+def s160(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 186), (434, 186)], w=2.6, head=False)
+    ink(d, [(382, 186), (382, 218)], w=2.6, head=False)
+    ink(d, [(364, 186), (364, 206)], w=1.8, alpha=160, head=False)
+    ink(d, [(400, 186), (400, 206)], w=1.8, alpha=160, head=False)
+    ink(d, [(346, 222), (346, 256), (418, 256), (418, 222)], w=2.4, head=False)
+    ink(d, [(360, 256), (350, 300)], w=2.2, head=False)
+    ink(d, [(404, 256), (414, 300)], w=2.2, head=False)
+    caption(im, ["陳樂立而上見"])
+
+
+def s161(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 196), (412, 196)], w=2.4, head=False)
+    ink(d, [(376, 196), (376, 222)], w=2.4, head=False)
+    ink(d, [(348, 226), (348, 264), (408, 264), (408, 226)], w=2.4, head=False)
+    ink(d, [(362, 264), (354, 306)], w=2.2, head=False)
+    ink(d, [(394, 264), (402, 306)], w=2.2, head=False)
+    ink(d, [(452, 176), (418, 240)], w=2.6, head=False)
+    ink(d, bez((454, 178), (438, 162), (418, 168)), w=2.2, head=False)
+    ink(d, [(438, 168), (430, 182)], w=1.8, head=False)
+    ink(d, [(446, 182), (438, 196)], w=1.8, head=False)
+    caption(im, ["郭也"])
+
+
+def s162(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(366, 244), (366, 292), (414, 292), (414, 244)], w=2.4, head=False)
+    ink(d, [(356, 244), (424, 244)], w=2.6, head=False)
+    ink(d, [(356, 202), (356, 232), (424, 232)], w=2.2, alpha=190, head=False)
+    ink(d, [(376, 202), (404, 202)], w=1.8, alpha=150, head=False)
+    caption(im, ["還師振旅樂"])
+
+
+def s163(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 210), (436, 210)], w=2.8, head=False)
+    ink(d, [(330, 210), (340, 240), (426, 240), (436, 210)], w=2.4, head=False)
+    ink(d, [(382, 240), (382, 274)], w=2.4, head=False)
+    ink(d, [(356, 288), (408, 288)], w=2.4, head=False)
+    ink(d, [(356, 288), (352, 302)], w=2.0, head=False)
+    ink(d, [(408, 288), (412, 302)], w=2.0, head=False)
+    caption(im, ["古食肉器"])
+
+
+def s164(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(332, 226), (434, 226)], w=2.6, head=False)
+    ink(d, [(332, 226), (342, 254), (424, 254), (434, 226)], w=2.2, head=False)
+    ink(d, [(382, 254), (382, 284)], w=2.2, head=False)
+    ink(d, [(358, 296), (406, 296)], w=2.2, head=False)
+    ink(d, [(372, 196), (372, 172), (394, 172), (394, 196)], w=2.4, head=False)
+    caption(im, ["行禮之器"])
+
+
+def s165(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 234), (436, 234)], w=2.6, head=False)
+    ink(d, [(330, 234), (340, 262), (426, 262), (436, 234)], w=2.2, head=False)
+    for i, y in enumerate((212, 196, 180)):
+        ink(d, [(352 - i * 4, y), (414 + i * 4, y)], w=2.0, alpha=200 - i * 20, head=False)
+    ink(d, [(382, 262), (382, 292)], w=2.2, head=False)
+    ink(d, [(358, 302), (406, 302)], w=2.2, head=False)
+    caption(im, ["豆之豐滿"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -1723,7 +1889,9 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           121: s121, 122: s122, 123: s123, 124: s124, 125: s125, 126: s126, 127: s127,
           128: s128, 129: s129, 130: s130, 131: s131, 132: s132, 133: s133, 134: s134, 135: s135, 136: s136,
           137: s137, 138: s138, 139: s139, 140: s140, 141: s141, 142: s142,
-          143: s143, 144: s144, 145: s145, 146: s146, 147: s147, 148: s148}
+          143: s143, 144: s144, 145: s145, 146: s146, 147: s147, 148: s148, 149: s149, 150: s150, 151: s151, 152: s152, 153: s153,
+          154: s154, 155: s155, 156: s156, 157: s157, 158: s158, 159: s159,
+          160: s160, 161: s161, 162: s162, 163: s163, 164: s164, 165: s165}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png"}
 CN = "〇一二三四五六七八九"
@@ -2170,6 +2338,44 @@ FIG2.update({
           note="無矩之巧偶然得之，有矩之巧可以復得", concl="工者，非巧之謂，乃有矩之謂"),
 148: dict(key="㠭", py="zhǎn", xiang="四工並列", jie="察", tong="展",
           note="極巧不在做，在辨：四重的檢驗，不是四倍的手藝", concl="㠭者，非巧之謂，乃極巧而視之"),
+})
+
+
+FIG2.update({
+149: dict(key="巫", py="wū", xiang="兩褎起舞", jie="降", tong="覡 · 靈",
+          note="神無形不可執，故必有一身；以舞降神，留下的是法不是義", concl="巫者，非術之謂，乃以舞降神"),
+150: dict(key="甘", py="gān", xiang="口含其一", jie="含", tong="甚 · 嘗 · 甜",
+          note="甜是舌上之事，甘是口中含一之事；含者不出，故成甘", concl="甘者，非味之謂，乃美之謂"),
+151: dict(key="旨", py="zhǐ", xiang="甘下加匕", jie="別", tong="嘗",
+          note="甘是己身之美，旨是及物之美；同訓而別部，各有所指", concl="旨者，非甘之謂，乃甘而有別"),
+152: dict(key="曰", py="yuē", xiang="口上一氣", jie="出", tong="曷 · 曾 · 沓 · 曹",
+          note="所說之物不在字裏，只有那一口氣的形狀：曰管秩序不管聲音", concl="曰者，非言之謂，乃氣之出而有詞"),
+153: dict(key="乃", py="nǎi", xiang="氣出而難", jie="曳", tong="仍 · 迺",
+          note="話到難處才見語詞之用；氣在喉間繞一圈才出來", concl="乃者，非難之謂，乃氣之曳而後出"),
+154: dict(key="丂", py="kǎo", xiang="氣見礙於一", jie="礙", tong="寧",
+          note="受阻不是敗，是遇；直出者曰，受阻者丂，同一口氣", concl="丂者，非阻之謂，乃氣欲出而見礙"),
+155: dict(key="可", py="kě", xiang="口中有丂", jie="肯", tong="哥 · 歌",
+          note="應允先有一阻：不假思索而應者諾，受阻而後應者可", concl="可者，非許之謂，乃氣之得舒"),
+156: dict(key="兮", py="xī", xiang="丂上而八分", jie="稽", tong="（楚辭句尾）",
+          note="說求人懂，嘆不求人懂；凡兮皆非語法，是呼吸", concl="兮者，非語之謂，乃語之稽"),
+157: dict(key="号", py="háo", xiang="口在丂上", jie="極", tong="號",
+          note="泣無聲，哭有節，号无節而極；痛是根，号是不得已之形", concl="号者，非哭之謂，乃痛之聲"),
+158: dict(key="亏", py="yú", xiang="一氣橫舒", jie="舒", tong="虧",
+          note="虛詞有形：語助亦有其走向與節律；凡氣之事只以氣寫之", concl="亏者，非於之謂，乃氣之舒"),
+159: dict(key="喜", py="xǐ", xiang="壴上口下", jie="應", tong="憙 · 歖",
+          note="樂先作而口後開；不說出來的喜，字裏還差一半", concl="喜者，非樂之謂，乃聞樂而樂"),
+160: dict(key="壴", py="zhù", xiang="陳樂而高", jie="陳", tong="豈 · 鼓 · 彭 · 嘉",
+          note="樂須先有形然後有聲；無聲之先，形已在", concl="壴者，非器之謂，乃陳樂而見"),
+161: dict(key="鼓", py="gǔ", xiang="壴側加支", jie="張", tong="鼖 · 鼗 · 鼙",
+          note="皮不張則無聲，張而不擊則寂；郭者正是那張蒙上去的皮", concl="鼓者，非聲之謂，乃皮之張"),
+162: dict(key="豈", py="qǐ", xiang="豆上微省", jie="歸", tong="愷",
+          note="戰陳之樂主厲，還師之樂主安；今言凱旋，即此字之遺", concl="豈者，非樂之謂，乃還師之樂"),
+163: dict(key="豆", py="dòu", xiang="盤柄圈足", jie="盛", tong="豋 · 豎 · 豌",
+          note="盛黍者簋，盛肉者豆；器之身份在其內容", concl="豆者，非器之謂，乃肉之所盛"),
+164: dict(key="豊", py="lǐ", xiang="豆中有禮", jie="行", tong="豔",
+          note="同一器盛肉則豆、盛禮則豊；器亡禮存，是字之功", concl="豊者，非器之謂，乃行禮之器"),
+165: dict(key="豐", py="fēng", xiang="豆滿外溢", jie="滿", tong="豔",
+          note="無器則無豐，逾器則為溢；多者數之增，豐者容之盡", concl="豐者，非多之謂，乃豆之滿"),
 })
 
 
