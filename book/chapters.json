@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 3,
- "count": 72,
+ "count": 76,
  "chapters": [
   {
    "no": 1,
@@ -578,6 +578,38 @@
    "pian": 3,
    "title": "䰜",
    "file": "k/072.md"
+  },
+  {
+   "no": 73,
+   "key": "爪",
+   "py": "zhǎo",
+   "pian": 3,
+   "title": "爪",
+   "file": "k/073.md"
+  },
+  {
+   "no": 74,
+   "key": "丮",
+   "py": "jǐ",
+   "pian": 3,
+   "title": "丮",
+   "file": "k/074.md"
+  },
+  {
+   "no": 75,
+   "key": "鬥",
+   "py": "dòu",
+   "pian": 3,
+   "title": "鬥",
+   "file": "k/075.md"
+  },
+  {
+   "no": 76,
+   "key": "又",
+   "py": "yòu",
+   "pian": 3,
+   "title": "又",
+   "file": "k/076.md"
   }
  ]
 }
