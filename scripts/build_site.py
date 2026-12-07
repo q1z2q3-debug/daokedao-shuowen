@@ -119,7 +119,7 @@ def main():
             else:
                 body = gfig + body
         # 字库无楷形之字：正文内嵌定形图，避免豆腐块
-        GLYPH_INLINE = {"沝": "../assets/glyph/shui2.png",
+        GLYPH_INLINE = {"𠃉": "../assets/glyph/ya4.png","沝": "../assets/glyph/shui2.png",
             "㓞": "../assets/glyph/qia.png",
             "𠦒": "../assets/glyph/pan2.png",
             "𢆶": "../assets/glyph/you2.png",

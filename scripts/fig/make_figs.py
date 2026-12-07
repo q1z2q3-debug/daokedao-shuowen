@@ -4513,6 +4513,196 @@ def s420(im):
     caption(im, ["泉出通川為谷"])
 
 
+def _bird(d, cx, cy, k=1.0, a=182, up=True):
+    # 身
+    ink(d, bez((cx - 26 * k, cy), (cx, cy - 10 * k), (cx + 26 * k, cy)), w=1.8, alpha=a, head=False)
+    ink(d, bez((cx - 26 * k, cy), (cx, cy + 12 * k), (cx + 26 * k, cy)), w=1.7, alpha=a - 6, head=False)
+    # 头与喙
+    ell(d, cx + 28 * k, cy - 4 * k, 7 * k, 6 * k, w=1.6, alpha=a)
+    ink(d, [(cx + 34 * k, cy - 4 * k), (cx + 42 * k, cy - 2 * k)], w=1.4, alpha=a - 10, head=False)
+    # 翅
+    sgn = -1 if up else 1
+    ink(d, bez((cx - 4 * k, cy - 4 * k), (cx - 16 * k, cy + sgn * 34 * k), (cx + 6 * k, cy + sgn * 54 * k)), w=1.7, alpha=a - 4, head=False)
+    ink(d, bez((cx + 4 * k, cy - 2 * k), (cx + 14 * k, cy + sgn * 30 * k), (cx + 28 * k, cy + sgn * 44 * k)), w=1.6, alpha=a - 10, head=False)
+    # 尾
+    ink(d, bez((cx - 26 * k, cy), (cx - 40 * k, cy + 14 * k), (cx - 52 * k, cy + 8 * k)), w=1.6, alpha=a - 8, head=False)
+
+def s421(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 水凝之纹：冰裂
+    ink(d, bez((352, 214), (384, 258), (352, 316)), w=1.7, alpha=178, head=False)
+    ink(d, bez((416, 214), (384, 258), (416, 316)), w=1.7, alpha=178, head=False)
+    ink(d, [(384, 200), (384, 330)], w=1.7, alpha=174, head=False)
+    for p0, p1 in (((368, 244), (400, 244)), ((368, 276), (400, 276))):
+        ink(d, [p0, p1], w=1.4, alpha=158, head=False)
+    caption(im, ["凍也 象水凝之形"])
+
+def s422(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 天横
+    ink(d, [(320, 196), (448, 196)], w=1.7, alpha=166, head=False)
+    # 冂 云
+    ink(d, bez((340, 232), (340, 210), (384, 206)), w=1.7, alpha=174, head=False)
+    ink(d, bez((428, 232), (428, 210), (384, 206)), w=1.7, alpha=174, head=False)
+    ink(d, [(334, 236), (434, 236)], w=1.6, alpha=170, head=False)
+    # 雨点
+    for x in (356, 384, 412):
+        ink(d, bez((x, 248), (x - 3, 284), (x, 320)), w=1.5, alpha=164, head=False)
+    caption(im, ["水從雲下也 一象天 冂象雲"])
+
+def s423(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((326, 286), (366, 232), (404, 246)), w=2.0, alpha=184, head=False)
+    ink(d, bez((326, 286), (358, 312), (402, 306)), w=1.9, alpha=178, head=False)
+    ink(d, bez((402, 306), (428, 300), (434, 268)), w=1.8, alpha=174, head=False)
+    caption(im, ["山川气也 象雲回轉形"])
+
+
+def _fish(d, cx, cy, k=1.0, a=182, flip=False):
+    sg = -1 if flip else 1
+    ink(d, bez((cx - 30 * k, cy), (cx + 6 * k, cy - 26 * k), (cx + 34 * k, cy)), w=1.8, alpha=a, head=False)
+    ink(d, bez((cx - 30 * k, cy), (cx + 6 * k, cy + 26 * k), (cx + 34 * k, cy)), w=1.8, alpha=a, head=False)
+    ink(d, bez((cx + 34 * k, cy), (cx + 28 * k, cy - 16 * k), (cx + 44 * k, cy - 22 * k)), w=1.6, alpha=a - 8, head=False)
+    ink(d, bez((cx + 34 * k, cy), (cx + 28 * k, cy + 16 * k), (cx + 44 * k, cy + 22 * k)), w=1.6, alpha=a - 8, head=False)
+    ell(d, cx - 24 * k, cy - 3 * k, 3 * k, 3 * k, w=1.4, alpha=a - 6)
+
+def s424(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _fish(d, 384, 272, k=1.15, a=184)
+    caption(im, ["水蟲也 象形 魚尾與燕尾相似"])
+
+def s425(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _fish(d, 348, 236, k=0.86, a=176)
+    _fish(d, 420, 306, k=0.86, a=176)
+    caption(im, ["二魚也"])
+
+def s426(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 身：自左首斜向右上
+    ink(d, [(352, 282), (416, 258)], w=2.0, alpha=184, head=False)
+    ell(d, 346, 284, 8, 7, w=1.6, alpha=178)
+    ink(d, [(338, 286), (328, 288)], w=1.4, alpha=160, head=False)
+    # 双翅：自肩斜上，长而外张
+    ink(d, bez((382, 270), (368, 224), (334, 200)), w=1.8, alpha=180, head=False)
+    ink(d, bez((384, 270), (400, 224), (434, 202)), w=1.8, alpha=180, head=False)
+    # 枝尾：二尖向后（右下）
+    ink(d, [(416, 258), (446, 276)], w=1.7, alpha=172, head=False)
+    ink(d, [(416, 258), (452, 254)], w=1.7, alpha=172, head=False)
+    ink(d, [(330, 300), (448, 288)], w=1.3, alpha=146, head=False)
+    caption(im, ["玄鳥也 布翅枝尾"])
+
+
+def s427(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 344, 226, 8, 7, w=1.6, alpha=178)
+    ink(d, [(338, 220), (328, 204)], w=1.4, alpha=164, head=False)
+    ink(d, [(350, 218), (358, 202)], w=1.4, alpha=164, head=False)
+    ink(d, bez((352, 232), (368, 268), (394, 296)), w=2.0, alpha=184, head=False)
+    ink(d, bez((394, 296), (418, 320), (430, 346)), w=2.0, alpha=182, head=False)
+    for p0, p1 in (((374, 262), (358, 288)), ((396, 294), (416, 302)), ((412, 318), (396, 342)), ((428, 340), (446, 356))):
+        ink(d, [p0, p1], w=1.5, alpha=162, head=False)
+    caption(im, ["鱗蟲之長 能幽能明"])
+
+
+def s428(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _bird(d, 384, 272, k=1.0, a=184, up=True)
+    caption(im, ["鳥翥也 象形"])
+
+def s429(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 220), (384, 248)], w=1.6, alpha=172, head=False)
+    # 左羽
+    ink(d, bez((384, 248), (360, 262), (342, 296)), w=2.0, alpha=184, head=False)
+    ink(d, [(342, 296), (332, 306)], w=1.7, alpha=174, head=False)
+    ink(d, [(342, 296), (350, 312)], w=1.7, alpha=174, head=False)
+    # 右羽
+    ink(d, bez((384, 248), (408, 262), (426, 296)), w=2.0, alpha=184, head=False)
+    ink(d, [(426, 296), (436, 306)], w=1.7, alpha=174, head=False)
+    ink(d, [(426, 296), (418, 312)], w=1.7, alpha=174, head=False)
+    caption(im, ["違也 从飛下翅 取其相背"])
+
+
+def s430(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 疾飞而羽不见：只余一影
+    ink(d, bez((350, 300), (382, 258), (420, 216)), w=1.9, alpha=180, head=False)
+    ink(d, bez((356, 306), (388, 264), (426, 222)), w=1.5, alpha=158, head=False)
+    ell(d, 428, 210, 6, 5, w=1.4, alpha=160)
+    caption(im, ["疾飛也 从飛而羽不見"])
+
+def s431(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 玄鸟（燕）之形，形如乙
+    ink(d, bez((348, 220), (384, 250), (348, 292)), w=1.9, alpha=182, head=False)
+    ink(d, bez((348, 292), (384, 316), (424, 306)), w=1.9, alpha=180, head=False)
+    ell(d, 344, 214, 7, 6, w=1.5, alpha=170)
+    caption(im, ["玄鳥也 齊魯之間謂之乙"])
+
+def s432(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(322, 202), (446, 202)], w=1.7, alpha=168, head=False)
+    _bird(d, 376, 286, k=0.95, a=182, up=True)
+    ink(d, [(326, 342), (450, 342)], w=1.4, alpha=148, head=False)
+    caption(im, ["鳥飛上翔不下來也 一猶天也"])
+
+def s433(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _bird(d, 384, 236, k=0.95, a=182, up=False)
+    ink(d, [(316, 330), (452, 330)], w=1.7, alpha=170, head=False)
+    caption(im, ["鳥飛从高下至地也 一猶地也"])
+
+def s434(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 巢
+    ink(d, bez((344, 316), (348, 276), (384, 270)), w=1.7, alpha=172, head=False)
+    ink(d, bez((424, 316), (420, 276), (384, 270)), w=1.7, alpha=172, head=False)
+    ink(d, [(336, 320), (432, 320)], w=1.5, alpha=158, head=False)
+    for i in range(3):
+        ink(d, [(356 + i * 14, 288), (368 + i * 14, 302)], w=1.3, alpha=150, head=False)
+    # 鸟在上
+    _bird(d, 384, 250, k=0.72, a=180, up=False)
+    caption(im, ["鳥在巢上 日在西方而鳥棲"])
+
+def s435(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(348, 216), (348, 316)], w=1.8, alpha=176, head=False)
+    ink(d, [(348, 216), (428, 216)], w=1.8, alpha=176, head=False)
+    ink(d, [(428, 216), (428, 316)], w=1.6, alpha=170, head=False)
+    ink(d, [(340, 320), (436, 320)], w=1.5, alpha=156, head=False)
+    for x, y in ((372, 248), (404, 248), (372, 288), (404, 288)):
+        ell(d, x, y, 4, 4, w=1.3, alpha=152)
+    caption(im, ["西方鹹地也 象鹽形"])
+
+def s436(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 鹵（左）与監（右）
+    ink(d, [(330, 224), (330, 312)], w=1.5, alpha=170, head=False)
+    ink(d, [(330, 224), (372, 224)], w=1.5, alpha=170, head=False)
+    ink(d, [(372, 224), (372, 312)], w=1.4, alpha=164, head=False)
+    for x, y in ((344, 252), (360, 252), (344, 288), (360, 288)):
+        ell(d, x, y, 3, 3, w=1.2, alpha=148)
+    # 監：皿上人目
+    ink(d, bez((398, 246), (398, 222), (426, 216)), w=1.5, alpha=170, head=False)
+    ink(d, bez((454, 246), (454, 222), (426, 216)), w=1.5, alpha=170, head=False)
+    ink(d, [(392, 250), (460, 250)], w=1.4, alpha=160, head=False)
+    ink(d, [(388, 312), (388, 288)], w=1.4, alpha=158, head=False)
+    ink(d, [(464, 312), (464, 288)], w=1.4, alpha=158, head=False)
+    ink(d, [(382, 314), (470, 314)], w=1.4, alpha=156, head=False)
+    caption(im, ["鹹也 从鹵監聲"])
+
+def s437(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 半门
+    ink(d, [(384, 208), (384, 330)], w=1.9, alpha=180, head=False)
+    ink(d, [(384, 208), (332, 220)], w=1.8, alpha=176, head=False)
+    ink(d, [(332, 220), (332, 330)], w=1.7, alpha=170, head=False)
+    ink(d, [(332, 330), (384, 330)], w=1.5, alpha=158, head=False)
+    ink(d, [(348, 258), (368, 258)], w=1.3, alpha=152, head=False)
+    caption(im, ["護也 半門曰戶 象形"])
+
+
 SCENES = {
 
 
@@ -4586,7 +4776,10 @@ SCENES = {
           401: s401, 402: s402, 403: s403,
           404: s404, 405: s405, 406: s406, 407: s407, 408: s408, 409: s409,
           410: s410, 411: s411, 412: s412, 413: s413, 414: s414, 415: s415,
-          416: s416, 417: s417, 418: s418, 419: s419, 420: s420}
+          416: s416, 417: s417, 418: s418, 419: s419, 420: s420,
+          421: s421, 422: s422, 423: s423, 424: s424, 425: s425, 426: s426,
+          427: s427, 428: s428, 429: s429, 430: s430, 431: s431, 432: s432,
+          433: s433, 434: s434, 435: s435, 436: s436, 437: s437}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
@@ -5639,6 +5832,43 @@ FIG2.update({
           note="水之衺流别也：反永则斜出，斜出则别派——一反之，义即由「长」转为「分」", concl="𠂢者，非流之謂，乃水之衺流別"),
 420: dict(key="谷", py="gǔ", xiang="两山夹水", jie="通", tong="谿 · 壑",
           note="泉出通川为谷：谷非山之凹，是水之能「出」；两山之间，水得一路而通", concl="谷者，非山之謂，乃泉出通川"),
+})
+
+FIG2.update({
+421: dict(key="仌", py="bīng", xiang="水凝成纹", jie="凍", tong="冬 · 凜",
+          note="冻也：水至寒而不流，其纹裂而不散——冰非水之死，是水之「止而自守」", concl="仌者，非水之謂，乃凍"),
+422: dict(key="雨", py="yǔ", xiang="天云之下垂水", jie="澤", tong="雷 · 雪 · 零 · 霽",
+          note="一象天，冂象云，水落其间：一雨之字，三层俱在", concl="雨者，非水之謂，乃水從雲下"),
+423: dict(key="雲", py="yún", xiang="回旋之气", jie="气", tong="（不列屬字）",
+          note="山川气也：云本作气，气聚而后有形；回转者，其形不定", concl="雲者，非天象之謂，乃山川气"),
+424: dict(key="魚", py="yú", xiang="鱼形", jie="水蟲", tong="魴 · 鮪 · 鮫 · 鱖",
+          note="水虫也：虫非今之昆虫，凡动物之小者皆曰虫——鱼在水中，故为水之虫", concl="魚者，非泳之謂，乃水蟲"),
+425: dict(key="𩺰", py="yú", xiang="二鱼并游", jie="二", tong="（不列屬字）",
+          note="二鱼也：一鱼为鱼，二鱼为𩺰——许书以「重」立形，鱼亦从之", concl="𩺰者，非魚之謂，乃二魚"),
+426: dict(key="燕", py="yàn", xiang="簋口布翅枝尾", jie="玄", tong="（不列屬字）",
+          note="玄鸟也：燕以「玄」名，以其色；布翅枝尾，四字画出其飞", concl="燕者，非鳥之謂，乃玄鳥"),
+427: dict(key="龍", py="lóng", xiang="鳞虫之长", jie="變", tong="龔",
+          note="能幽能明、能细能巨、能短能长：龙之德在一「能」字——能变，故为鳞虫之长", concl="龍者，非獸之謂，乃鱗蟲之長"),
+428: dict(key="飛", py="fēi", xiang="鸟举翼", jie="翥", tong="翼",
+          note="鸟翥也：翥者，举而高；飞不是行，是「举」", concl="飛者，非行之謂，乃鳥翥"),
+429: dict(key="非", py="fēi", xiang="二翅相背", jie="違", tong="靠 · 靡",
+          note="违也：取飞下之翅相背——非者不是否定，是「相背而立」", concl="非者，非否之謂，乃違"),
+430: dict(key="卂", py="xùn", xiang="疾飞羽不见", jie="疾", tong="（不列屬字）",
+          note="疾飞而羽不见：快至极，则形不可见，只余一影——此许书写「疾」之法", concl="卂者，非飛之謂，乃疾飛"),
+431: dict(key="𠃉", py="yà", xiang="玄鸟之形", jie="乙", tong="孔",
+          note="玄鸟也，齐鲁之间谓之乙，取其鸣自呼：一字之音，取自鸟之鸣", concl="𠃉者，非鳥之謂，乃玄鳥乙"),
+432: dict(key="不", py="bù", xiang="鸟上飞不下", jie="上", tong="否",
+          note="鸟飞上翔不下来：不之本义是「上去」，一犹天也——故「不」非否定，是「向上而不返」", concl="不者，非否之謂，乃上翔不下"),
+433: dict(key="至", py="zhì", xiang="鸟自高至地", jie="下", tong="到 · 臻",
+          note="从高下至地也，一犹地也：不上去，而至下来——二字恰成一对上下", concl="至者，非到之謂，乃下至地"),
+434: dict(key="西", py="xī", xiang="鸟在巢上", jie="棲", tong="（不列屬字）",
+          note="日在西方而鸟栖，故因以为东西之西：方位之名，取自一鸟归巢之时", concl="西者，非方之謂，乃鳥在巢上"),
+435: dict(key="鹵", py="lǔ", xiang="盐地之形", jie="鹹", tong="（不列屬字）",
+          note="西方咸地也：卤非盐，是生盐之地——地之性，先于物之味", concl="鹵者，非鹽之謂，乃西方鹹地"),
+436: dict(key="鹽", py="yán", xiang="卤上加监", jie="煮", tong="（不列屬字）",
+          note="咸也，古者宿沙初作煮海盐：盐之字从卤，盐之事从煮——一物之成，必有其人", concl="鹽者，非鹹之謂，乃煮鹵而成"),
+437: dict(key="戶", py="hù", xiang="半门", jie="護", tong="扉 · 扇 · 房",
+          note="护也，半门曰户：一扇为户，两扇为门——户之德在「护」，不在「闭」", concl="戶者，非門之謂，乃半門而護"),
 })
 
 

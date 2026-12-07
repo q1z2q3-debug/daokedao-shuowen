@@ -70,6 +70,7 @@ def build():
     build_yi3()
     build_zhi3()
     build_shui2()
+    build_ya4()
 
 
 def build_kuo():
@@ -788,6 +789,22 @@ def build_shui2():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "shui2.png"), optimize=True)
     print("glyph shui2.png saved")
+
+
+def build_ya4():
+    """𠃉：玄鸟（乙）——象形，形如一乙之屈，楷宋俱缺故造。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(112 * k, 96 * k), (268 * k, 128 * k)], fill=INK, width=int(15 * k))
+    d.line([(268 * k, 128 * k), (196 * k, 246 * k)], fill=INK, width=int(15 * k))
+    d.line([(196 * k, 246 * k), (150 * k, 314 * k)], fill=INK, width=int(15 * k))
+    d.line([(150 * k, 314 * k), (292 * k, 292 * k)], fill=INK, width=int(15 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "ya4.png"), optimize=True)
+    print("glyph ya4.png saved")
+
+
 
 if __name__ == "__main__":
     build()
