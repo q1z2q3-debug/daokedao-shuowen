@@ -1250,6 +1250,178 @@ def s097(im):
     caption(im, ["二爻也"])
 
 
+def eye(d, cx, cy, w=64, h=30, pupils=(0,), r=5, ww=2.8, double=False):
+    x0, x1, y0, y1 = cx - w // 2, cx + w // 2, cy - h // 2, cy + h // 2
+    ink(d, [(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0)], w=ww, head=False)
+    import math
+    for px in pupils:
+        for rr in ((r, r // 2) if double else (r,)):
+            pts = [(cx + px + rr * math.cos(a), cy + rr * math.sin(a))
+                   for a in [i * math.pi / 6 for i in range(13)]]
+            ink(d, pts, w=1.8, head=False)
+
+
+def s098(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    eye(d, 380, 244, 74, 32, pupils=(-7, 7))
+    ink(d, [(420, 168), (356, 190)], w=3.0, head=False)
+    caption(im, ["舉目使人"])
+
+
+def s099(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    eye(d, 380, 238, 88, 42, pupils=(-11, 11), r=9, double=True)
+    caption(im, ["人眼"])
+
+
+def s100(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    eye(d, 320, 238, 64, 30, pupils=(-8,))
+    eye(d, 440, 238, 64, 30, pupils=(8,))
+    caption(im, ["左右視也"])
+
+
+def s101(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    eye(d, 380, 262, 80, 34, pupils=(-9, 9))
+    for x0, x1 in ((332, 428),):
+        ink(d, bez((x0, 232), (380, 208), (x1, 232)), w=3.0, head=False)
+        ink(d, bez((x0 + 14, 214), (380, 192), (x1 - 14, 214)), w=2.4, alpha=190, head=False)
+    for i, y in enumerate((176, 160)):
+        ink(d, [(346 + i * 8, y), (414 - i * 8, y)], w=1.8, alpha=150, head=False)
+    caption(im, ["目上毛也"])
+
+
+def s102(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 186), (420, 186), (420, 258), (380, 284), (340, 258), (340, 186)], w=2.8, head=False)
+    ink(d, [(380, 186), (380, 264)], w=2.2, alpha=200, head=False)
+    ink(d, [(356, 170), (404, 170)], w=2.6, head=False)
+    caption(im, ["所以扞身蔽目"])
+
+
+def s103(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 176), (380, 250)], w=2.8, head=False)
+    ink(d, [(364, 212), (396, 212)], w=2.2, head=False)
+    ink(d, bez((364, 250), (380, 270), (396, 250)), w=2.6, head=False)
+    caption(im, ["鼻也"])
+
+
+def s104(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 188), (380, 250)], w=2.6, head=False)
+    ink(d, [(368, 218), (392, 218)], w=2.0, head=False)
+    ink(d, bez((350, 264), (380, 284), (410, 264)), w=2.6, head=False)
+    caption(im, ["此亦自字也"])
+
+
+def s105(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(368, 178), (368, 250)], w=2.8, head=False)
+    ink(d, [(352, 212), (384, 212)], w=2.2, head=False)
+    ink(d, bez((352, 250), (368, 270), (384, 250)), w=2.6, head=False)
+    for i in range(2):
+        ink(d, bez((404 + i * 16, 200 + i * 22), (424 + i * 16, 214 + i * 22), (404 + i * 16, 226 + i * 22)),
+            w=2.0, alpha=170 - i * 40, head=False)
+    caption(im, ["引氣自畀"])
+
+
+def s106(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x in (318, 402):
+        ink(d, [(x, 208), (x + 60, 208), (x + 60, 268), (x, 268), (x, 208)], w=2.6, head=False)
+        ink(d, [(x + 12, 238), (x + 48, 238)], w=1.8, alpha=190, head=False)
+    caption(im, ["二百也"])
+
+
+def s107(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((380, 226), (352, 188), (326, 156)), w=2.8, head=False)
+    ink(d, bez((380, 226), (408, 188), (434, 156)), w=2.8, head=False)
+    ink(d, [(348, 248), (412, 248), (412, 292), (348, 292), (348, 248)], w=2.4, head=False)
+    ink(d, [(360, 270), (400, 270)], w=1.8, alpha=180, head=False)
+    caption(im, ["數飛也"])
+
+
+def s108(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 292), (380, 210)], w=2.4, head=False)
+    for sgn in (-1, 1):
+        ink(d, bez((380, 232), (380 + sgn * 34, 206), (380 + sgn * 62, 172)), w=2.8, head=False)
+        ink(d, bez((380, 258), (380 + sgn * 32, 236), (380 + sgn * 58, 206)), w=2.6, head=False)
+    for sgn in (-1, 1):
+        ink(d, [(380 + sgn * 44, 190), (380 + sgn * 48, 178)], w=1.6, alpha=140, head=False)
+    caption(im, ["鳥長毛也"])
+
+
+def ell(d, cx, cy, rx, ry, w=2.6, n=16, alpha=255):
+    import math
+    pts = [(cx + rx * math.cos(a), cy + ry * math.sin(a))
+           for a in [i * 2 * math.pi / n for i in range(n + 1)]]
+    ink(d, pts, w=w, alpha=alpha, head=False)
+
+
+def bird(d, cx, cy, sc=1.0):
+    ell(d, cx, cy, 34 * sc, 21 * sc, w=2.6 * sc)
+    ell(d, cx + 34 * sc, cy - 18 * sc, 11 * sc, 11 * sc, w=2.4 * sc, n=12)
+    ink(d, [(cx + 44 * sc, cy - 22 * sc), (cx + 58 * sc, cy - 18 * sc), (cx + 44 * sc, cy - 13 * sc)],
+        w=2.0 * sc, head=False)
+    ink(d, [(cx - 30 * sc, cy - 6 * sc), (cx - 52 * sc, cy - 12 * sc)], w=2.2 * sc, head=False)
+    ink(d, [(cx - 28 * sc, cy + 6 * sc), (cx - 50 * sc, cy + 16 * sc)], w=2.2 * sc, head=False)
+    ink(d, [(cx + 8 * sc, cy + 20 * sc), (cx + 6 * sc, cy + 36 * sc)], w=2.0 * sc, head=False)
+    ink(d, [(cx - 8 * sc, cy + 18 * sc), (cx - 12 * sc, cy + 34 * sc)], w=2.0 * sc, head=False)
+
+
+def s109(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    bird(d, 396, 216, 1.55)
+    caption(im, ["短尾總名"])
+
+
+def s110(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(316, 262), (452, 262)], w=2.6, head=False)
+    ink(d, [(316, 262), (300, 226)], w=2.4, head=False)
+    ink(d, [(452, 262), (468, 226)], w=2.4, head=False)
+    bird(d, 384, 172, 1.0)
+    caption(im, ["自奮奞"])
+
+
+def s111(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    bird(d, 396, 224, 1.5)
+    ink(d, [(424, 176), (410, 152)], w=2.4, head=False)
+    ink(d, [(444, 180), (462, 158)], w=2.4, head=False)
+    caption(im, ["有毛角"])
+
+
+def s112(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((392, 282), (352, 238), (312, 190)), w=3.0, head=False)
+    ink(d, bez((396, 282), (436, 238), (476, 190)), w=3.0, head=False)
+    caption(im, ["羊角也"])
+
+
+def s113(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    eye(d, 380, 246, 78, 34, pupils=(-8, 8))
+    ink(d, bez((344, 214), (380, 198), (416, 214)), w=2.6, head=False)
+    caption(im, ["目少精也"])
+
+
+def s114(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((380, 216), (340, 188), (314, 150)), w=2.8, head=False)
+    ink(d, bez((380, 216), (420, 188), (446, 150)), w=2.8, head=False)
+    ink(d, [(356, 216), (404, 216), (396, 272), (364, 272), (356, 216)], w=2.4, head=False)
+    ink(d, [(368, 236), (392, 236)], w=2.0, head=False)
+    ink(d, [(366, 272), (364, 290)], w=2.0, head=False)
+    ink(d, [(394, 272), (396, 290)], w=2.0, head=False)
+    ink(d, bez((354, 244), (336, 254), (326, 270)), w=2.0, head=False)
+    caption(im, ["祥也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -1268,8 +1440,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           65: s065, 66: s066, 67: s067, 68: s068,
           69: s069, 70: s070, 71: s071, 72: s072,
           73: s073, 74: s074, 75: s075, 76: s076,
-          77: s077, 78: s078, 79: s079, 80: s080, 81: s081, 82: s082, 83: s083, 84: s084, 85: s085, 86: s086, 87: s087, 88: s088, 89: s089, 90: s090, 91: s091, 92: s092, 93: s093, 94: s094, 95: s095, 96: s096, 97: s097}
-GLYPH_IMG = {"𠘧": "shu2.png"}
+          77: s077, 78: s078, 79: s079, 80: s080, 81: s081, 82: s082, 83: s083, 84: s084, 85: s085, 86: s086, 87: s087, 88: s088, 89: s089, 90: s090, 91: s091, 92: s092, 93: s093, 94: s094, 95: s095, 96: s096, 97: s097, 98: s098, 99: s099, 100: s100, 101: s101, 102: s102, 103: s103, 104: s104, 105: s105, 106: s106, 107: s107, 108: s108, 109: s109, 110: s110, 111: s111, 112: s112, 113: s113, 114: s114}
+GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -1592,6 +1764,52 @@ FIG2.update({
           note="變生於交錯，不生於增加；換一交才是變", concl="爻者，非交之謂，乃交而可變之謂"),
  97: dict(key="㸚", py="lǐ", xiang="二爻相疊", jie="再交", tong="爽 · 爾",
           note="交至再乃生隙，隙者光之所入；繁非亂，繁而有隙則明", concl="㸚者，非二之謂，乃交而又交之謂"),
+})
+
+
+FIG2.update({
+ 98: dict(key="𥄎", py="xuè", xiang="杖下舉目", jie="示", tong="（部小，目示之事）",
+          note="目一舉而人自知，不言而告，是示之另一路", concl="舉目者，非視之謂，乃以目使人之謂"),
+ 99: dict(key="目", py="mù", xiang="眶中重瞳", jie="受", tong="眼 · 看 · 見 · 睡",
+          note="一受一辨，受之深不在目開，在目有層", concl="目者，非見之謂，乃能受之謂"),
+100: dict(key="䀠", py="jù", xiang="二目各視", jie="分視", tong="瞿 · 奭",
+          note="所見者廣，所辨者淺；張望之形常帶驚惶", concl="䀠者，非視之謂，乃兩目各視之謂"),
+101: dict(key="眉", py="méi", xiang="目上眉與額理", jie="界", tong="省",
+          note="眉騎目與額之間，故能通受與思，光至而不亂", concl="眉者，非毛之謂，乃目之界之謂"),
+102: dict(key="盾", py="dùn", xiang="方面有脊", jie="蔽", tong="瞂",
+          note="護身先護目：身可復，目一傷則終身不視", concl="盾者，非扞之謂，乃蔽而後能立之謂"),
+103: dict(key="自", py="zì", xiang="鼻梁二准", jie="氣之所自", tong="鼻",
+          note="指己者指鼻：思可止，息不可止", concl="自者，非鼻之謂，乃氣之所自出"),
+104: dict(key="白", py="zì", xiang="省自之半", jie="言氣", tong="者 · 皆 · 魯",
+          note="口成形，鼻供氣；氣促則言急，氣浮則言虛", concl="白者，非白之謂，乃氣從鼻出之謂"),
+})
+
+
+FIG2.update({
+105: dict(key="鼻", py="bí", xiang="鼻梁與來氣", jie="引", tong="齅 · 鼾",
+          note="氣不入我，我引氣入；受者偶然，引者可久", concl="鼻者，非氣之謂，乃引氣之謂"),
+106: dict(key="皕", py="bì", xiang="二百並立", jie="滿", tong="奭",
+          note="多者累加，滿者並峙；並峙須有兩端", concl="皕者，非二百之謂，乃以二為並之謂"),
+107: dict(key="習", py="xí", xiang="羽在日上", jie="數飛", tong="（借隹羽之部）",
+          note="會非懂，是飛到會為止；不記其敗，只記其再", concl="習者，非學之謂，乃數飛之謂"),
+108: dict(key="羽", py="yǔ", xiang="二翼長翎", jie="舉", tong="翼 · 翻 · 翔 · 翠",
+          note="覆身者取溫，舉身者取升；能舉者先已肯輕", concl="羽者，非毛之謂，乃能舉之謂"),
+109: dict(key="隹", py="zhuī", xiang="短尾之鳥", jie="短尾", tong="雀 · 雅 · 雄 · 雌 · 集",
+          note="名非物影，是物的門；門之廣，必自一條清楚的界", concl="隹者，非鳥之謂，乃短尾之總名"),
+110: dict(key="奞", py="suī", xiang="人張臂而鳥張羽", jie="自奮", tong="奪 · 奮",
+          note="奪是驚走，奮是自起；人只能給一個空的場", concl="奞者，非奮之謂，乃自奮之謂"),
+})
+
+
+FIG2.update({
+111: dict(key="雈", py="huán", xiang="鳥生毛角", jie="異", tong="雚",
+          note="名取其異：凡鳥皆有翼，唯頭有角者成一部", concl="雈者，非鳥之謂，乃有角之鴟"),
+112: dict(key="𦫳", py="guǎi", xiang="兩角相背", jie="角", tong="羋 · 羌",
+          note="角是長出來的界：向外張而不內收，故能爭亦能護", concl="𦫳者，非角之謂，乃角之始生之謂"),
+113: dict(key="𥄕", py="mò", xiang="目上覆一畫", jie="少精", tong="眇 · 盲 · 矇",
+          note="盲是無所見，眇是見不全，𥄕是見而無力", concl="𥄕者，非盲之謂，乃目少精之謂"),
+114: dict(key="羊", py="yáng", xiang="頭角足尾", jie="祥", tong="羔 · 美 · 善 · 群",
+          note="美與善皆從羊：字的來歷，常在生活之下", concl="羊者，非畜之謂，乃祥之謂"),
 })
 
 

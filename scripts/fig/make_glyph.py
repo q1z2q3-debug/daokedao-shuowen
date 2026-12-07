@@ -36,6 +36,9 @@ def build():
     build_chen()
     build_li2()
     build_shu2()
+    build_xue()
+    build_guai()
+    build_mo()
 
 
 def build_kuo():
@@ -216,6 +219,46 @@ def build_shu2():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "shu2.png"), optimize=True)
     print("glyph shu2.png saved")
+
+
+def build_xue():
+    """𥄎：从攴从目——目在下，短杖斜举其上。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.rectangle([76 * k, 196 * k, 324 * k, 300 * k], outline=INK, width=int(11 * k))
+    for px in (160, 240):
+        d.ellipse([(px - 26) * k, 222 * k, (px + 26) * k, 274 * k], outline=INK, width=int(9 * k))
+    stroke(d, bezpts((342, 92), (240, 108), (110, 138)), 13, 8, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "xue.png"), optimize=True)
+    print("glyph xue.png saved")
+
+
+def build_guai():
+    """𦫳：羊角——两笔自下分张，向外上弯，端收锋。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    stroke(d, bezpts((196, 330), (150, 240), (86, 128)), 13, 4, k)
+    stroke(d, bezpts((204, 330), (250, 240), (314, 128)), 13, 4, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "guai.png"), optimize=True)
+    print("glyph guai.png saved")
+
+
+def build_mo():
+    """𥄕：目少精——横目雙瞳，目上覆一短畫。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.rectangle([64 * k, 168 * k, 336 * k, 292 * k], outline=INK, width=int(11 * k))
+    for px in (150, 250):
+        d.ellipse([(px - 26) * k, 204 * k, (px + 26) * k, 256 * k], outline=INK, width=int(9 * k))
+    stroke(d, bezpts((104, 132), (200, 112), (300, 128)), 12, 6, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "mo.png"), optimize=True)
+    print("glyph mo.png saved")
 
 
 if __name__ == "__main__":
