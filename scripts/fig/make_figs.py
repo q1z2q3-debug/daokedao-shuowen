@@ -868,14 +868,14 @@ def _hand(d, x, y, s=1.0, flip=1, spread=9.0):
 
 
 def _hand_down(d, x, y, s=1.0, flip=1, spread=9.0):
-    """一手下按：腕在上，掌向下，三指下垂。"""
-    P = (x + flip * 8 * s, y + 54 * s)
-    ink(d, bez((x, y), (x + flip * 4 * s, y + 34 * s), P), w=3.4 * s, head=False)
+    """一手下按：腕短，掌向下，三指下垂。"""
+    P = (x + flip * 5 * s, y + 42 * s)
+    ink(d, bez((x, y), (x + flip * 2 * s, y + 22 * s), P), w=3.0 * s, head=False)
     for i in range(3):
         bx = P[0] + flip * (i - 1) * spread * s
-        tip = (P[0] + flip * (i - 1) * spread * s + flip * 4 * s, y + 96 * s)
+        tip = (P[0] + flip * (i - 1) * spread * s + flip * 3 * s, y + 78 * s)
         ink(d, bez((bx, P[1] + 2 * s), ((bx + tip[0]) / 2 + flip * 2 * s, (P[1] + tip[1]) / 2), tip),
-            w=2.6 * s, head=True)
+            w=2.4 * s, head=True)
 
 
 def s061(im):
@@ -967,8 +967,8 @@ def s069(im):
     for i, x in enumerate((366, 380, 396)):
         ink(d, bez((x, 330), (x - 7, 300), (x + 5, 276)), w=2.0, alpha=150, head=True)
     # 手：自上按下，治食
-    _hand_down(d, 350, 150, 1.05, 1, spread=5)
-    _hand_down(d, 410, 150, 1.05, -1, spread=5)
+    _hand_down(d, 352, 158, 0.92, 1, spread=5)
+    _hand_down(d, 408, 158, 0.92, -1, spread=5)
     # 侧：薪木
     ink(d, bez((462, 316), (492, 268), (486, 222)), w=2.6, alpha=140, head=False)
     ink(d, [(476, 288), (500, 274)], w=1.8, alpha=110, head=False)
