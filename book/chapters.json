@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "total_pian": 5,
-  "count": 386,
+  "count": 403,
   "chapters": [
     {
       "no": 1,
@@ -3090,6 +3090,142 @@
       "pian": 10,
       "title": "焱",
       "file": "k/386.md"
+    },
+    {
+      "no": 387,
+      "key": "炙",
+      "py": "zhì",
+      "pian": 10,
+      "title": "炙",
+      "file": "k/387.md"
+    },
+    {
+      "no": 388,
+      "key": "赤",
+      "py": "chì",
+      "pian": 10,
+      "title": "赤",
+      "file": "k/388.md"
+    },
+    {
+      "no": 389,
+      "key": "大",
+      "py": "dà",
+      "pian": 10,
+      "title": "大",
+      "file": "k/389.md"
+    },
+    {
+      "no": 390,
+      "key": "亦",
+      "py": "yì",
+      "pian": 10,
+      "title": "亦",
+      "file": "k/390.md"
+    },
+    {
+      "no": 391,
+      "key": "夨",
+      "py": "zè",
+      "pian": 10,
+      "title": "夨",
+      "file": "k/391.md"
+    },
+    {
+      "no": 392,
+      "key": "夭",
+      "py": "yāo",
+      "pian": 10,
+      "title": "夭",
+      "file": "k/392.md"
+    },
+    {
+      "no": 393,
+      "key": "交",
+      "py": "jiāo",
+      "pian": 10,
+      "title": "交",
+      "file": "k/393.md"
+    },
+    {
+      "no": 394,
+      "key": "𡯁",
+      "py": "wāng",
+      "pian": 10,
+      "title": "𡯁",
+      "file": "k/394.md"
+    },
+    {
+      "no": 395,
+      "key": "壺",
+      "py": "hú",
+      "pian": 10,
+      "title": "壺",
+      "file": "k/395.md"
+    },
+    {
+      "no": 396,
+      "key": "壹",
+      "py": "yī",
+      "pian": 10,
+      "title": "壹",
+      "file": "k/396.md"
+    },
+    {
+      "no": 397,
+      "key": "㚔",
+      "py": "niè",
+      "pian": 10,
+      "title": "㚔",
+      "file": "k/397.md"
+    },
+    {
+      "no": 398,
+      "key": "奢",
+      "py": "shē",
+      "pian": 10,
+      "title": "奢",
+      "file": "k/398.md"
+    },
+    {
+      "no": 399,
+      "key": "亢",
+      "py": "gāng",
+      "pian": 10,
+      "title": "亢",
+      "file": "k/399.md"
+    },
+    {
+      "no": 400,
+      "key": "夲",
+      "py": "tāo",
+      "pian": 10,
+      "title": "夲",
+      "file": "k/400.md"
+    },
+    {
+      "no": 401,
+      "key": "夰",
+      "py": "gǎo",
+      "pian": 10,
+      "title": "夰",
+      "file": "k/401.md"
+    },
+    {
+      "no": 402,
+      "key": "大",
+      "py": "dà",
+      "pian": 10,
+      "title": "大",
+      "file": "k/402.md"
+    },
+    {
+      "no": 403,
+      "key": "夫",
+      "py": "fū",
+      "pian": 10,
+      "title": "夫",
+      "file": "k/403.md"
     }
   ]
 }

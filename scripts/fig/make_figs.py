@@ -4137,6 +4137,225 @@ def s386(im):
     caption(im, ["火華也"])
 
 
+def s387(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((348, 236), (392, 216), (436, 236)), w=2.0, head=False)
+    ink(d, bez((348, 236), (392, 254), (436, 236)), w=1.9, alpha=180, head=False)
+    for x in (372, 392, 412):
+        ink(d, [(x, 222), (x, 246)], w=1.4, alpha=150, head=False)
+    # 火：三焰各向上收尖而偏右（旋势）
+    for cx, h, a in ((392, 62, 188), (362, 36, 168), (422, 34, 168)):
+        ink(d, bez((cx - 9, 316), (cx - 6, 316 - h * 0.55), (cx + 5, 316 - h)), w=1.7, alpha=a, head=False)
+        ink(d, bez((cx + 5, 316 - h), (cx + 12, 316 - h * 0.4), (cx + 14, 316)), w=1.7, alpha=a, head=False)
+    caption(im, ["炮肉也 从肉在火上"])
+
+
+def s388(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 180), (384, 244)], w=2.1, head=False)
+    ink(d, bez((384, 202), (356, 220), (344, 234)), w=2.0, alpha=182, head=False)
+    ink(d, bez((384, 202), (412, 220), (424, 234)), w=2.0, alpha=182, head=False)
+    ink(d, bez((384, 244), (362, 276), (350, 296)), w=1.9, alpha=178, head=False)
+    ink(d, bez((384, 244), (406, 276), (418, 296)), w=1.9, alpha=178, head=False)
+    for cx, h in ((384, 66), (350, 40), (418, 40)):
+        ink(d, bez((cx - 10, 356), (cx - 7, 356 - h * 0.55), (cx + 5, 356 - h)), w=1.8, alpha=196, col=(164, 92, 48), head=False)
+        ink(d, bez((cx + 5, 356 - h), (cx + 13, 356 - h * 0.4), (cx + 15, 356)), w=1.8, alpha=196, col=(164, 92, 48), head=False)
+    caption(im, ["南方色也 从大从火"])
+
+
+def s389(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 196), (384, 268)], w=2.2, head=False)
+    ink(d, bez((384, 226), (348, 244), (330, 258)), w=2.0, alpha=184, head=False)
+    ink(d, bez((384, 226), (420, 244), (438, 258)), w=2.0, alpha=184, head=False)
+    ink(d, bez((384, 268), (352, 314), (336, 342)), w=2.0, alpha=180, head=False)
+    ink(d, bez((384, 268), (416, 314), (432, 342)), w=2.0, alpha=180, head=False)
+    ink(d, [(318, 346), (450, 346)], w=1.5, alpha=148, head=False)
+    caption(im, ["天大 地大 人亦大"])
+
+def s390(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 208), (384, 284)], w=2.1, head=False)
+    ink(d, bez((384, 232), (356, 250), (344, 264)), w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 232), (412, 250), (424, 264)), w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 284), (362, 316), (350, 336)), w=1.8, alpha=176, head=False)
+    ink(d, bez((384, 284), (406, 316), (418, 336)), w=1.8, alpha=176, head=False)
+    # 两亦（腋下二点）
+    for x, y in ((338, 274), (430, 274)):
+        ell(d, x, y, 5, 5, w=1.6, alpha=184)
+    ink(d, [(326, 340), (444, 340)], w=1.5, alpha=148, head=False)
+    caption(im, ["人之臂亦也"])
+
+def s391(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 400, 214, 9, 8, w=1.8, alpha=182)
+    ink(d, [(394, 224), (390, 296)], w=2.0, alpha=180, head=False)
+    ink(d, bez((390, 246), (364, 262), (352, 274)), w=1.8, alpha=176, head=False)
+    ink(d, bez((391, 248), (414, 264), (424, 276)), w=1.8, alpha=176, head=False)
+    ink(d, bez((390, 296), (368, 326), (356, 344)), w=1.8, alpha=172, head=False)
+    ink(d, bez((390, 296), (410, 326), (420, 344)), w=1.8, alpha=172, head=False)
+    ink(d, [(334, 348), (438, 348)], w=1.5, alpha=146, head=False)
+    caption(im, ["傾頭也"])
+
+
+def s392(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((392, 214), (380, 244), (388, 268)), w=2.0, head=False)
+    ink(d, [(388, 226), (388, 292)], w=2.0, alpha=178, head=False)
+    ink(d, bez((388, 246), (366, 262), (356, 272)), w=1.7, alpha=172, head=False)
+    ink(d, bez((388, 246), (410, 266), (420, 278)), w=1.7, alpha=172, head=False)
+    ink(d, bez((388, 292), (368, 320), (360, 338)), w=1.7, alpha=170, head=False)
+    ink(d, bez((388, 292), (404, 322), (410, 340)), w=1.7, alpha=170, head=False)
+    ink(d, [(340, 344), (428, 344)], w=1.5, alpha=146, head=False)
+    caption(im, ["屈也 从大象形"])
+
+def s393(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(388, 204), (388, 266)], w=2.1, head=False)
+    ink(d, bez((388, 226), (360, 244), (348, 258)), w=2.0, alpha=184, head=False)
+    ink(d, bez((388, 226), (416, 244), (428, 258)), w=2.0, alpha=184, head=False)
+    # 二胫自胯出而下，互相穿越
+    ink(d, bez((388, 266), (410, 300), (434, 330)), w=2.0, alpha=180, head=False)
+    ink(d, bez((388, 266), (366, 300), (342, 330)), w=2.0, alpha=180, head=False)
+    ink(d, bez((448, 314), (434, 320), (420, 324)), w=1.6, alpha=160, head=False)
+    ink(d, bez((328, 314), (342, 320), (356, 324)), w=1.6, alpha=160, head=False)
+    ink(d, [(320, 334), (458, 334)], w=1.5, alpha=146, head=False)
+    caption(im, ["交脛也 象交形"])
+
+
+def s394(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 206), (384, 268)], w=2.1, head=False)
+    ink(d, bez((384, 228), (356, 246), (344, 260)), w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 228), (412, 246), (424, 260)), w=1.9, alpha=182, head=False)
+    # 一足直立，一足偏曲
+    ink(d, [(384, 268), (370, 320)], w=1.8, alpha=176, head=False)
+    ink(d, bez((384, 268), (412, 300), (414, 326)), w=2.0, alpha=180, head=False)
+    ink(d, bez((414, 326), (398, 340), (388, 342)), w=1.8, alpha=168, head=False)
+    ink(d, [(336, 346), (438, 346)], w=1.5, alpha=146, head=False)
+    caption(im, ["㝿 曲脛也"])
+
+def s395(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 圜器之腹
+    ink(d, bez((356, 274), (360, 336), (392, 344)), w=2.0, head=False)
+    ink(d, bez((392, 344), (424, 336), (428, 274)), w=2.0, head=False)
+    ink(d, bez((356, 274), (392, 264), (428, 274)), w=2.0, alpha=182, head=False)
+    # 盖
+    ink(d, bez((344, 250), (392, 226), (440, 250)), w=1.9, alpha=176, head=False)
+    ell(d, 392, 222, 6, 8, w=1.6, alpha=170)
+    # 双耳
+    for x in (356, 428):
+        ink(d, bez((x, 286), (x - 14, 296), (x, 308)), w=1.5, alpha=160, head=False)
+    ink(d, [(340, 348), (446, 348)], w=1.5, alpha=144, head=False)
+    caption(im, ["昆吾圜器也 象形"])
+
+def s396(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((358, 276), (362, 338), (392, 346)), w=2.0, head=False)
+    ink(d, bez((392, 346), (422, 338), (426, 276)), w=2.0, head=False)
+    ink(d, bez((358, 276), (392, 266), (426, 276)), w=1.9, alpha=180, head=False)
+    ink(d, bez((346, 252), (392, 230), (438, 252)), w=1.8, alpha=174, head=False)
+    # 吉：器内一横（气不泄）
+    ink(d, [(372, 306), (412, 306)], w=1.9, alpha=182, head=False)
+    ink(d, [(392, 286), (392, 326)], w=1.6, alpha=166, head=False)
+    ink(d, [(338, 350), (446, 350)], w=1.5, alpha=144, head=False)
+    caption(im, ["專壹也 从壺吉聲"])
+
+def s397(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 大
+    ink(d, [(384, 204), (384, 292)], w=2.0, head=False)
+    ink(d, bez((384, 228), (358, 246), (346, 258)), w=1.8, alpha=180, head=False)
+    ink(d, bez((384, 228), (410, 246), (422, 258)), w=1.8, alpha=180, head=False)
+    ink(d, bez((384, 292), (364, 326), (354, 342)), w=1.7, alpha=172, head=False)
+    ink(d, bez((384, 292), (404, 326), (414, 342)), w=1.7, alpha=172, head=False)
+    # 干（犯）
+    ink(d, [(452, 206), (452, 320)], w=1.9, alpha=176, head=False)
+    ink(d, [(436, 244), (468, 244)], w=1.8, alpha=170, head=False)
+    ink(d, [(340, 346), (472, 346)], w=1.5, alpha=144, head=False)
+    caption(im, ["所以驚人也 从大从干"])
+
+def s398(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 大而张
+    ink(d, [(376, 200), (376, 280)], w=2.0, head=False)
+    ink(d, bez((376, 224), (338, 242), (316, 256)), w=2.2, alpha=184, head=False)
+    ink(d, bez((376, 224), (414, 242), (436, 256)), w=2.2, alpha=184, head=False)
+    ink(d, bez((376, 280), (340, 320), (320, 344)), w=2.0, alpha=178, head=False)
+    ink(d, bez((376, 280), (412, 320), (432, 344)), w=2.0, alpha=178, head=False)
+    # 者（其下之积）
+    ink(d, [(388, 262), (416, 262)], w=1.7, alpha=164, head=False)
+    ink(d, [(388, 278), (416, 278)], w=1.7, alpha=164, head=False)
+    ink(d, [(312, 348), (444, 348)], w=1.5, alpha=146, head=False)
+    caption(im, ["張也 从大者聲"])
+
+def s399(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 200), (384, 286)], w=2.1, head=False)
+    ink(d, bez((384, 226), (356, 244), (344, 258)), w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 226), (412, 244), (424, 258)), w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 286), (362, 320), (350, 340)), w=1.8, alpha=174, head=False)
+    ink(d, bez((384, 286), (406, 320), (418, 340)), w=1.8, alpha=174, head=False)
+    # 颈脉：颈侧二短横
+    for y in (210, 222):
+        ink(d, [(394, y), (410, y)], w=1.5, alpha=158, head=False)
+    ink(d, [(332, 344), (436, 344)], w=1.5, alpha=146, head=False)
+    caption(im, ["人頸也 象頸脉形"])
+
+def s400(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 202), (380, 278)], w=2.0, head=False)
+    ink(d, bez((380, 226), (354, 244), (342, 256)), w=1.8, alpha=180, head=False)
+    ink(d, bez((380, 226), (406, 244), (418, 256)), w=1.8, alpha=180, head=False)
+    ink(d, bez((380, 278), (360, 312), (350, 330)), w=1.7, alpha=172, head=False)
+    ink(d, bez((380, 278), (400, 312), (410, 330)), w=1.7, alpha=172, head=False)
+    # 十（兼十人）
+    ink(d, [(452, 210), (452, 322)], w=1.9, alpha=176, head=False)
+    ink(d, [(432, 240), (472, 240)], w=1.8, alpha=170, head=False)
+    ink(d, [(336, 334), (474, 334)], w=1.5, alpha=144, head=False)
+    caption(im, ["進趣也 从大从十"])
+
+def s401(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 202), (384, 270)], w=2.0, head=False)
+    ink(d, bez((384, 224), (358, 242), (346, 254)), w=1.8, alpha=180, head=False)
+    ink(d, bez((384, 224), (410, 242), (422, 254)), w=1.8, alpha=180, head=False)
+    # 八分：下二笔分张
+    ink(d, bez((384, 270), (352, 300), (334, 322)), w=2.0, alpha=178, head=False)
+    ink(d, bez((384, 270), (416, 300), (434, 322)), w=2.0, alpha=178, head=False)
+    ink(d, [(320, 328), (448, 328)], w=1.5, alpha=146, head=False)
+    caption(im, ["放也 从大而八分也"])
+
+def s402(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 天（上）
+    ink(d, [(330, 210), (438, 210)], w=1.9, alpha=170, head=False)
+    ink(d, bez((330, 210), (346, 194), (368, 192)), w=1.7, alpha=158, head=False)
+    ink(d, bez((438, 210), (422, 194), (400, 192)), w=1.7, alpha=158, head=False)
+    # 人（中）
+    ink(d, [(384, 232), (384, 286)], w=2.1, head=False)
+    ink(d, bez((384, 250), (360, 264), (350, 274)), w=1.8, alpha=180, head=False)
+    ink(d, bez((384, 250), (408, 264), (418, 274)), w=1.8, alpha=180, head=False)
+    ink(d, bez((384, 286), (364, 314), (354, 330)), w=1.7, alpha=174, head=False)
+    ink(d, bez((384, 286), (404, 314), (414, 330)), w=1.7, alpha=174, head=False)
+    # 地（下）
+    ink(d, bez((322, 348), (384, 356), (446, 348)), w=1.8, alpha=166, head=False)
+    caption(im, ["天大 地大 人亦大"])
+
+def s403(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 214), (384, 288)], w=2.1, head=False)
+    ink(d, bez((384, 240), (358, 258), (346, 270)), w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 240), (410, 258), (422, 270)), w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 288), (362, 320), (352, 338)), w=1.8, alpha=176, head=False)
+    ink(d, bez((384, 288), (406, 320), (416, 338)), w=1.8, alpha=176, head=False)
+    # 一以象簪（顶上一横贯首）
+    ink(d, [(356, 200), (412, 200)], w=2.0, alpha=184, head=False)
+    ink(d, [(332, 344), (436, 344)], w=1.5, alpha=146, head=False)
+    caption(im, ["丈夫也 一以象簪"])
+
+
 SCENES = {
 
 
@@ -4204,7 +4423,10 @@ SCENES = {
           365: s365, 366: s366, 367: s367, 368: s368, 369: s369,
           370: s370, 371: s371, 372: s372, 373: s373, 374: s374, 375: s375,
           376: s376, 377: s377, 378: s378, 379: s379, 380: s380, 381: s381,
-          382: s382, 383: s383, 384: s384, 385: s385, 386: s386}
+          382: s382, 383: s383, 384: s384, 385: s385, 386: s386,
+          387: s387, 388: s388, 389: s389, 390: s390, 391: s391, 392: s392, 393: s393,
+          394: s394, 395: s395, 396: s396, 397: s397, 398: s398, 399: s399, 400: s400,
+          401: s401, 402: s402, 403: s403}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
@@ -5183,6 +5405,43 @@ FIG2.update({
           note="在墙曰牖，在屋曰囱：同一孔，位不同则名不同", concl="囱者，非窗之謂，乃屋上之通"),
 386: dict(key="焱", py="yàn", xiang="三火相聚", jie="華", tong="（不列屬字）",
           note="火华者，焰之散而为花；火之盛，不在高而在散", concl="焱者，非火之謂，乃火華"),
+})
+
+FIG2.update({
+387: dict(key="炙", py="zhì", xiang="肉在火上", jie="炮", tong="（不列屬字）",
+          note="炮肉也：炙之为炙，全在「在火上」三字；熟者非其本，近火乃其本", concl="炙者，非肉之謂，乃肉在火上"),
+388: dict(key="赤", py="chì", xiang="大而火", jie="南", tong="（不列屬字）",
+          note="南方色也：赤不自立为色，须得火而后成；火者其父", concl="赤者，非色之謂，乃南方之火色"),
+389: dict(key="大", py="dà", xiang="象人形", jie="人", tong="（部屬眾，見後課）",
+          note="天大、地大、人亦大：三才并举而以人形写之，故大字是一人张臂而立", concl="大者，非巨之謂，乃象人形"),
+390: dict(key="亦", py="yì", xiang="大而两旁有点", jie="腋", tong="（不列屬字）",
+          note="人之臂亦也：亦者腋之本字，今人只知其借义「也」，本义遂亡", concl="亦者，非也之謂，乃人之臂亦"),
+391: dict(key="夨", py="zè", xiang="倾头之人", jie="傾", tong="（不列屬字）",
+          note="倾头也：一字只写一动作，头偏即义成", concl="夨者，非侧之謂，乃傾頭"),
+392: dict(key="夭", py="yāo", xiang="屈身之人", jie="屈", tong="喬 · 幸",
+          note="屈也：夭者身屈，故早死者曰夭——屈而不伸，其命亦屈", concl="夭者，非少之謂，乃屈"),
+393: dict(key="交", py="jiāo", xiang="二胫相交", jie="交", tong="（不列屬字）",
+          note="交胫也：二足相叠，故交者其形先交，其义后交", concl="交者，非会之謂，乃交脛"),
+394: dict(key="𡯁", py="wāng", xiang="一足偏曲", jie="跛", tong="（不列屬字）",
+          note="曲胫也：一足曲则全身偏，故尢为一切「不顺」之根", concl="𡯁者，非病之謂，乃曲脛"),
+395: dict(key="壺", py="hú", xiang="圜器有盖", jie="藏", tong="（不列屬字）",
+          note="昆吾圜器：圜者不漏，盖者不入——壶之德在「守」", concl="壺者，非器之謂，乃昆吾圜器"),
+396: dict(key="壹", py="yī", xiang="壶中吉", jie="專", tong="（不列屬字）",
+          note="专壹也：气在壶中不得泄，故壹者非数，是「不散」", concl="壹者，非數之謂，乃專壹"),
+397: dict(key="㚔", py="niè", xiang="大而持干", jie="驚", tong="（不列屬字）",
+          note="所以惊人：有大干犯而触罪者，其形可畏，故名", concl="㚔者，非幸之謂，乃所以驚人"),
+398: dict(key="奢", py="shē", xiang="大而张", jie="張", tong="奓",
+          note="张也：张者施弓弦——奢非富之谓，是「张开过度」", concl="奢者，非富之謂，乃張"),
+399: dict(key="亢", py="gāng", xiang="人颈之形", jie="頸", tong="（不列屬字）",
+          note="人颈也：颈为身之柱，故亢有「高」「抗」二义——柱立则高，柱挺则抗", concl="亢者，非高之謂，乃人頸"),
+400: dict(key="夲", py="tāo", xiang="大而十", jie="進", tong="𠦍",
+          note="进趣也：大十者兼十人之能，故其进疾", concl="夲者，非本之謂，乃進趣"),
+401: dict(key="夰", py="gǎo", xiang="大而八分", jie="放", tong="昊 · 昦",
+          note="放也：大而八分，故夰为大分之意——放者逐也，散而不收", concl="夰者，非昊之謂，乃放"),
+402: dict(key="大", py="dà", xiang="三才之中", jie="兼", tong="（重出，部首以大字領）",
+          note="大部重出此课：前课写其形，此课写其在天地之间——上天下地，人立其中，故曰人亦大", concl="大者，非形之謂，乃三才之中"),
+403: dict(key="夫", py="fū", xiang="大而加簪", jie="成", tong="（不列屬字）",
+          note="丈夫也：一以象簪，冠而后簪，人二十而冠——夫者，成人之谓", concl="夫者，非男之謂，乃冠而成人"),
 })
 
 
