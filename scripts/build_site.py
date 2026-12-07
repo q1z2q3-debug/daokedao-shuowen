@@ -146,6 +146,8 @@ def main():
             "𦣻": "../assets/glyph/shou2.png",
             "𥄉": "../assets/glyph/jiao2.png",
             "𠨍": "../assets/glyph/qing.png",
+            "𤉡": "../assets/glyph/si2.png",
+            "㣇": "../assets/glyph/yi3.png",
             "𠂹": "../assets/glyph/chui.png",
             "𠌶": "../assets/glyph/hua.png",
             "𠙴": "../assets/glyph/xu2.png",

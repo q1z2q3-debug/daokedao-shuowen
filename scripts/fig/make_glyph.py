@@ -66,6 +66,8 @@ def build():
     build_shou2()
     build_jiao2()
     build_qing()
+    build_si2()
+    build_yi3()
 
 
 def build_kuo():
@@ -701,6 +703,51 @@ def build_qing():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "qing.png"), optimize=True)
     print("glyph qing.png saved")
+
+
+def build_si2():
+    """𤉡：如野牛而青——牛之侧形：脊、角、四足。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    # 脊一横
+    # 脊
+    d.line([(104 * k, 150 * k), (330 * k, 140 * k)], fill=INK, width=int(16 * k))
+    # 头
+    d.line([(104 * k, 150 * k), (72 * k, 196 * k)], fill=INK, width=int(14 * k))
+    d.line([(72 * k, 196 * k), (78 * k, 232 * k)], fill=INK, width=int(12 * k))
+    # 一角
+    d.line([(84 * k, 166 * k), (46 * k, 96 * k)], fill=INK, width=int(11 * k))
+    d.line([(46 * k, 96 * k), (76 * k, 112 * k)], fill=INK, width=int(9 * k))
+    # 四足
+    for x0 in (124, 190, 256, 322):
+        d.line([(x0 * k, 156 * k), (x0 * k, 322 * k)], fill=INK, width=int(12 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "si2.png"), optimize=True)
+    print("glyph si2.png saved")
+
+
+def build_yi3():
+    """㣇：脩豪獸——彑头在上，下为毛与足。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    # 彑头：尖顶
+    d.line([(200 * k, 62 * k), (128 * k, 132 * k)], fill=INK, width=int(13 * k))
+    d.line([(200 * k, 62 * k), (272 * k, 132 * k)], fill=INK, width=int(13 * k))
+    d.line([(128 * k, 132 * k), (272 * k, 132 * k)], fill=INK, width=int(13 * k))
+    # 身
+    d.line([(176 * k, 132 * k), (176 * k, 250 * k)], fill=INK, width=int(12 * k))
+    # 毛：三笔斜垂
+    for i in range(3):
+        y = 170 + i * 24
+        d.line([(200 * k, y * k), (268 * k, (y + 26) * k)], fill=INK, width=int(9 * k))
+    # 足
+    d.line([(150 * k, 322 * k), (150 * k, 262 * k)], fill=INK, width=int(10 * k))
+    d.line([(214 * k, 322 * k), (214 * k, 262 * k)], fill=INK, width=int(10 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "yi3.png"), optimize=True)
+    print("glyph yi3.png saved")
 
 
 if __name__ == "__main__":
