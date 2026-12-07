@@ -4874,6 +4874,186 @@ def s454(im):
     caption(im, ["鉤識也"])
 
 
+def s455(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 琴：弧体，五弦，两端岳山龙龈
+    ink(d, bez((330, 300), (384, 286), (438, 300)), w=2.0, alpha=182, head=False)
+    ink(d, bez((330, 300), (384, 314), (438, 300)), w=1.7, alpha=166, head=False)
+    for i in range(5):
+        y0 = 292 - i * 3
+        ink(d, bez((334, y0), (384, y0 - 4), (434, y0)), w=1.3, alpha=168 - i * 4, head=False)
+    ink(d, [(332, 288), (332, 306)], w=1.5, alpha=158, head=False)
+    ink(d, [(436, 288), (436, 306)], w=1.5, alpha=158, head=False)
+    ink(d, [(360, 306), (360, 326)], w=1.3, alpha=146, head=False)
+    ink(d, [(408, 306), (408, 326)], w=1.3, alpha=146, head=False)
+    caption(im, ["禁也 練朱五弦 周加二弦"])
+
+
+def s456(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 迟曲隐蔽：一横入而曲下
+    ink(d, [(340, 226), (412, 226)], w=2.0, alpha=180, head=False)
+    ink(d, bez((412, 226), (424, 282), (392, 316)), w=1.9, alpha=176, head=False)
+    ink(d, bez((392, 316), (366, 330), (350, 312)), w=1.6, alpha=164, head=False)
+    ink(d, [(336, 338), (444, 338)], w=1.4, alpha=146, head=False)
+    caption(im, ["匿也 象遲曲隱蔽形"])
+
+def s457(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 入而复曲：逃
+    ink(d, [(360, 214), (390, 274)], w=1.9, alpha=176, head=False)
+    ink(d, [(424, 214), (390, 274)], w=1.9, alpha=176, head=False)
+    ink(d, bez((390, 274), (404, 312), (376, 330)), w=1.8, alpha=170, head=False)
+    ink(d, [(336, 338), (444, 338)], w=1.4, alpha=146, head=False)
+    caption(im, ["逃也 从入从乚"])
+
+def s458(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 匸：上横左折，右下开口，中有藏物
+    ink(d, [(348, 222), (426, 222)], w=1.9, alpha=178, head=False)
+    ink(d, [(348, 222), (348, 314)], w=1.8, alpha=172, head=False)
+    ink(d, [(348, 314), (392, 322)], w=1.6, alpha=162, head=False)
+    ell(d, 402, 288, 12, 9, w=1.4, alpha=154)
+    caption(im, ["衺徯有所俠藏也"])
+
+def s459(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 匚：受物之器，右开口
+    ink(d, [(346, 222), (426, 222)], w=2.0, alpha=180, head=False)
+    ink(d, [(346, 222), (346, 320)], w=1.9, alpha=176, head=False)
+    ink(d, [(346, 320), (426, 320)], w=1.9, alpha=176, head=False)
+    ink(d, [(426, 320), (424, 258)], w=1.5, alpha=156, head=False)
+    caption(im, ["受物之器 象形"])
+
+def s460(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 曲：器曲受物
+    ink(d, [(352, 240), (416, 240)], w=1.9, alpha=178, head=False)
+    ink(d, [(352, 240), (348, 300)], w=1.8, alpha=172, head=False)
+    ink(d, [(348, 300), (368, 314)], w=1.6, alpha=164, head=False)
+    ink(d, [(416, 240), (420, 300)], w=1.8, alpha=172, head=False)
+    ink(d, [(420, 300), (400, 314)], w=1.6, alpha=164, head=False)
+    ink(d, [(368, 314), (400, 314)], w=1.5, alpha=158, head=False)
+    ink(d, [(356, 276), (414, 276)], w=1.4, alpha=148, head=False)
+    caption(im, ["象器曲受物之形"])
+
+def s461(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 甾：缶，口大颈细
+    ink(d, [(352, 236), (416, 236)], w=1.9, alpha=180, head=False)
+    ink(d, [(352, 236), (362, 262)], w=1.7, alpha=170, head=False)
+    ink(d, [(416, 236), (406, 262)], w=1.7, alpha=170, head=False)
+    ink(d, bez((362, 262), (356, 306), (384, 322)), w=1.9, alpha=178, head=False)
+    ink(d, bez((406, 262), (412, 306), (384, 322)), w=1.9, alpha=178, head=False)
+    ink(d, [(384, 236), (384, 214)], w=1.4, alpha=152, head=False)
+    caption(im, ["東楚名缶曰甾 象形"])
+
+def s462(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 瓦：二瓦相覆，中有脊
+    ink(d, bez((336, 268), (384, 236), (432, 268)), w=2.0, alpha=182, head=False)
+    ink(d, bez((336, 268), (384, 292), (432, 268)), w=1.6, alpha=164, head=False)
+    ink(d, bez((336, 302), (384, 274), (432, 302)), w=1.8, alpha=176, head=False)
+    ink(d, bez((336, 302), (384, 326), (432, 302)), w=1.5, alpha=158, head=False)
+    ink(d, [(384, 240), (384, 322)], w=1.3, alpha=148, head=False)
+    caption(im, ["土器已燒之總名 象形"])
+
+
+def s463(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 弓：弧弣两弰
+    ink(d, bez((356, 210), (414, 274), (356, 340)), w=2.2, alpha=184, head=False)
+    ink(d, [(356, 210), (348, 202)], w=1.4, alpha=156, head=False)
+    ink(d, [(356, 340), (348, 348)], w=1.4, alpha=156, head=False)
+    ink(d, [(384, 214), (384, 336)], w=1.3, alpha=148, head=False)
+    caption(im, ["以近窮遠 古者揮作弓 象形"])
+
+def s464(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for dx, a in ((-16, 178), (16, 168)):
+        ink(d, bez((356 + dx, 212), (404 + dx, 274), (356 + dx, 336)), w=2.0, alpha=a, head=False)
+    ink(d, [(340, 346), (440, 346)], w=1.3, alpha=144, head=False)
+    caption(im, ["彊也 从二弓"])
+
+def s465(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((350, 212), (406, 274), (350, 336)), w=2.1, alpha=182, head=False)
+    ink(d, [(350, 212), (350, 336)], w=1.5, alpha=166, head=False)
+    ink(d, [(350, 274), (384, 274)], w=1.3, alpha=150, head=False)
+    ink(d, [(350, 212), (378, 272)], w=1.2, alpha=146, head=False)
+    caption(im, ["弓弦也 从弓 象絲軫之形"])
+
+def s466(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 系：束丝而下结
+    ink(d, [(368, 236), (400, 236)], w=1.7, alpha=176, head=False)
+    ink(d, [(368, 258), (400, 258)], w=1.6, alpha=168, head=False)
+    ink(d, [(384, 236), (384, 300)], w=1.7, alpha=170, head=False)
+    ink(d, bez((384, 300), (368, 314), (378, 328)), w=1.6, alpha=166, head=False)
+    ink(d, bez((384, 300), (400, 314), (390, 328)), w=1.6, alpha=166, head=False)
+    ink(d, [(378, 328), (390, 328)], w=1.4, alpha=154, head=False)
+    ink(d, [(336, 344), (440, 344)], w=1.3, alpha=144, head=False)
+    caption(im, ["繫也 从糸"])
+
+
+def s467(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 束丝：中一束，上下各三歧
+    ink(d, [(384, 240), (384, 300)], w=1.9, alpha=178, head=False)
+    ink(d, [(366, 240), (402, 240)], w=1.5, alpha=158, head=False)
+    ink(d, [(366, 300), (402, 300)], w=1.5, alpha=158, head=False)
+    for dx in (-14, 0, 14):
+        ink(d, [(384 + dx, 240), (384 + dx * 1.6, 214)], w=1.4, alpha=164, head=False)
+        ink(d, [(384 + dx, 300), (384 + dx * 1.6, 326)], w=1.4, alpha=164, head=False)
+    caption(im, ["細絲也 象束絲之形"])
+
+def s468(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 素：缯一端，下三绺垂丝
+    ink(d, [(336, 236), (432, 236)], w=2.0, alpha=180, head=False)
+    ink(d, [(352, 236), (356, 328)], w=1.5, alpha=164, head=False)
+    for i, (x, y2) in enumerate(((378, 336), (400, 330), (422, 322))):
+        ink(d, bez((x, 240), (x + 4, (240 + y2) / 2), (x + 2, y2)), w=1.6, alpha=168 - i * 4, head=False)
+    ink(d, [(352, 282), (426, 282)], w=1.3, alpha=148, head=False)
+    caption(im, ["白緻繒也 从糸垂"])
+
+
+def s469(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx in (360, 408):
+        ink(d, [(cx - 10, 246), (cx + 10, 246)], w=1.4, alpha=164, head=False)
+        ink(d, [(cx - 10, 292), (cx + 10, 292)], w=1.4, alpha=160, head=False)
+        ink(d, [(cx, 246), (cx, 292)], w=1.5, alpha=172, head=False)
+        for dx in (-8, 0, 8):
+            ink(d, [(cx + dx, 246), (cx + dx * 1.5, 220)], w=1.3, alpha=160, head=False)
+            ink(d, [(cx + dx, 292), (cx + dx * 1.5, 318)], w=1.3, alpha=160, head=False)
+    ink(d, [(384, 260), (384, 280)], w=1.2, alpha=146, head=False)
+    caption(im, ["蠶所吐也 从二糸"])
+
+
+def s470(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 率：丝网上下其竿柄
+    ink(d, [(384, 208), (384, 336)], w=1.9, alpha=178, head=False)
+    ink(d, [(384, 208), (352, 200)], w=1.4, alpha=154, head=False)
+    ink(d, [(384, 208), (416, 200)], w=1.4, alpha=154, head=False)
+    for i, y in enumerate((240, 272, 304)):
+        ink(d, [(356 + i * 3, y), (412 - i * 3, y)], w=1.5, alpha=168 - i * 4, head=False)
+    ink(d, [(356, 240), (410, 304)], w=1.3, alpha=152, head=False)
+    ink(d, [(412, 240), (358, 304)], w=1.3, alpha=152, head=False)
+    caption(im, ["捕鳥畢也 象絲網上下其竿柄"])
+
+def s471(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 蝮蛇卧而曲尾
+    ink(d, bez((340, 292), (366, 268), (396, 286)), w=2.0, alpha=182, head=False)
+    ink(d, bez((396, 286), (424, 300), (434, 322)), w=1.9, alpha=176, head=False)
+    ink(d, bez((434, 322), (410, 334), (390, 322)), w=1.6, alpha=164, head=False)
+    ink(d, [(340, 292), (330, 282)], w=1.6, alpha=160, head=False)
+    ell(d, 340, 304, 5, 4, w=1.3, alpha=150)
+    caption(im, ["一名蝮 博三寸 首大如擘指 象其臥形"])
+
+
 SCENES = {
 
 
@@ -4953,7 +5133,10 @@ SCENES = {
           433: s433, 434: s434, 435: s435, 436: s436, 437: s437,
           438: s438, 439: s439, 440: s440, 441: s441, 442: s442, 443: s443,
           444: s444, 445: s445, 446: s446, 447: s447, 448: s448, 449: s449,
-          450: s450, 451: s451, 452: s452, 453: s453, 454: s454}
+          450: s450, 451: s451, 452: s452, 453: s453, 454: s454,
+          455: s455, 456: s456, 457: s457, 458: s458, 459: s459, 460: s460,
+          461: s461, 462: s462, 463: s463, 464: s464, 465: s465, 466: s466,
+          467: s467, 468: s468, 469: s469, 470: s470, 471: s471}
 GLYPH_IMG = {"𩔞": "yi5.png", "𡐦": "duo2.png", "𠄒": "chui3.png","𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
@@ -6080,6 +6263,43 @@ FIG2.update({
           note="施身自谓也：我之字从戈——自称之词，原是一手持兵之形。此一字，可见上古之「我」为何物", concl="我者，非身之謂，乃施身自謂"),
 454: dict(key="亅", py="jué", xiang="一钩", jie="鉤", tong="（不列屬字）",
           note="钩识也：一钩为记，故亅为「识」——最简之记号，亦是最古之字", concl="亅者，非畫之謂，乃鉤識"),
+})
+
+FIG2.update({
+455: dict(key="珡", py="qín", xiang="琴之形", jie="禁", tong="（部屬二：瑟、琵）",
+          note="禁也：琴何以训「禁」？《白虎通》曰「琴，禁也，以禁止淫邪、正人心也」——乐器而司禁，此其德在声不在声", concl="珡者，非樂之謂，乃禁"),
+456: dict(key="𠃊", py="yǐn", xiang="迟曲隐蔽", jie="匿", tong="（不列屬字）",
+          note="匿也，象迟曲隐蔽形：一横入而曲下，其形即「藏」之状——字之形，先于字之义", concl="𠃊者，非曲之謂，乃匿"),
+457: dict(key="亡", py="wáng", xiang="入而曲走", jie="逃", tong="（不列屬字）",
+          note="逃也，从入从乚：入而复曲，是无处可归——「亡」之初义为逃，非死", concl="亡者，非死之謂，乃逃"),
+458: dict(key="匸", py="xǐ", xiang="有所挟藏", jie="藏", tong="（部屬數，見後課）",
+          note="衺徯有所挟藏也：其器半开而偏曲，正为「藏一半露一半」——比匚更隐", concl="匸者，非受之謂，乃有所俠藏"),
+459: dict(key="匚", py="fāng", xiang="受物之器", jie="受", tong="（部屬眾，見後課）",
+          note="受物之器，象形：右开口以受，故匚为「容」——匡、匣、匠诸字皆从此", concl="匚者，非方之謂，乃受物之器"),
+460: dict(key="曲", py="qū", xiang="器曲受物", jie="曲", tong="（不列屬字）",
+          note="象器曲受物之形：器不直而能受，故曲非「歪」而是「容」——一曲之器，容物更多", concl="曲者，非枉之謂，乃器曲受物"),
+461: dict(key="甾", py="zī", xiang="缶，口大颈细", jie="缶", tong="（不列屬字）",
+          note="东楚名缶曰甾：一物而方言异名，许慎存之——五百四十部里，有「方言的化石」", concl="甾者，非草之謂，乃東楚之缶"),
+462: dict(key="瓦", py="wǎ", xiang="弧瓦", jie="燒", tong="（部屬眾，見後課）",
+          note="土器已烧之总名：瓦非一物，是「烧过的土」之总称——一字括一工艺", concl="瓦者，非片之謂，乃土器已燒之總名"),
+463: dict(key="弓", py="gōng", xiang="弧弣两弰", jie="窮遠", tong="（部屬眾，見後課）",
+          note="以近穷远：弓之德在「及远」——一身之力，假一曲之木而至百步", concl="弓者，非木之謂，乃以近窮遠"),
+464: dict(key="弜", py="jiàng", xiang="二弓相重", jie="彊", tong="（不列屬字）",
+          note="强也，从二弓：弓重则力倍，故二弓为「强」——叠而不乱，是为重", concl="弜者，非二之謂，乃彊"),
+465: dict(key="弦", py="xián", xiang="弓与丝", jie="弦", tong="（不列屬字）",
+          note="弓弦也，从弓，象丝轸之形：弓为体，弦为用——一张一弛，其力在弦不在弓", concl="弦者，非絲之謂，乃弓弦"),
+466: dict(key="系", py="xì", xiang="束丝而结", jie="繫", tong="（部屬眾，見後課）",
+          note="系也，从糸：一丝而结之，是「连」之初形——今语「系统」「关系」，皆自此一结", concl="系者，非屬之謂，乃繫"),
+467: dict(key="糸", py="mì", xiang="束丝", jie="細", tong="（部屬最眾）",
+          note="细丝也，象束丝之形：一束而两头分披，故糸为「细」——细非小，是「一缕之微而不断」", concl="糸者，非絲之謂，乃細"),
+468: dict(key="素", py="sù", xiang="白缯垂", jie="白", tong="（不列屬字）",
+          note="白緻缯也，从糸垂：未染之缯曰素——故素为「本」、为「朴」，非仅色白", concl="素者，非白之謂，乃未染之繒"),
+469: dict(key="絲", py="sī", xiang="二糸", jie="蠶吐", tong="（不列屬字）",
+          note="蚕所吐也，从二糸：一糸为缕，二糸为丝——倍之而后成「丝」，此蚕事之实", concl="絲者，非線之謂，乃蠶所吐"),
+470: dict(key="率", py="shuài", xiang="丝网与竿柄", jie="畢", tong="（不列屬字）",
+          note="捕鸟毕也，象丝网上下其竿柄：一网一柄，是「率」之初形——今之「率领」，从「持网而驱」来", concl="率者，非循之謂，乃捕鳥畢"),
+471: dict(key="虫", py="huǐ", xiang="蝮蛇卧曲", jie="蝮", tong="（部屬最眾）",
+          note="一名蝮，博三寸，首大如擘指，象其卧形：虫为蛇之古文，非今之「昆虫」——一字之义，历千年而移", concl="虫者，非蟲之謂，乃蝮"),
 })
 
 

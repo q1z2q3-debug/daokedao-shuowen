@@ -119,7 +119,7 @@ def main():
             else:
                 body = gfig + body
         # 字库无楷形之字：正文内嵌定形图，避免豆腐块
-        GLYPH_INLINE = {"𠂆": "../assets/glyph/yi6.png", "乁": "../assets/glyph/yi7.png","𩔞": "../assets/glyph/yi5.png", "𡐦": "../assets/glyph/duo2.png", "𠄒": "../assets/glyph/chui3.png","𦣞": "../assets/glyph/yi4.png", "𠦬": "../assets/glyph/guai.png","𠃉": "../assets/glyph/ya4.png","沝": "../assets/glyph/shui2.png",
+        GLYPH_INLINE = {"菐": "../assets/glyph/bo.png","𠂆": "../assets/glyph/yi6.png", "乁": "../assets/glyph/yi7.png","𩔞": "../assets/glyph/yi5.png", "𡐦": "../assets/glyph/duo2.png", "𠄒": "../assets/glyph/chui3.png","𦣞": "../assets/glyph/yi4.png", "𠦬": "../assets/glyph/guai.png","𠃉": "../assets/glyph/ya4.png","沝": "../assets/glyph/shui2.png",
             "㓞": "../assets/glyph/qia.png",
             "𠦒": "../assets/glyph/pan2.png",
             "𢆶": "../assets/glyph/you2.png",
@@ -203,8 +203,9 @@ def main():
     _all = json.load(open(os.path.join(BOOK, "540.json"), encoding="utf-8"))["items"]
     pend = [c for c in _all if not os.path.exists(os.path.join(K, "%03d.html" % int(c["no"])))]
     if pend:
+        PENDING_GLYPH = {"𨺅"}   # 两体俱缺、尚未造定形者，待补页以「□」出之，不硬凑异形
         lst = "".join('<p>第%03d课 %s <span style="color:#8A7C6A">弟%s篇</span></p>'
-                      % (int(c["no"]), c["char"], c["pian"]) for c in pend)
+                      % (int(c["no"]), ("□" if c["char"] in PENDING_GLYPH else c["char"]), c["pian"]) for c in pend)
         dbody = ('<h1>待补之课</h1><p style="text-align:center;color:#7C6D5C">'
                  '已落 %d 部 · 尚待 %d 部（总五百四十部）</p><hr>%s'
                  % (540 - len(pend), len(pend), lst))
