@@ -581,6 +581,52 @@ def s036(im):
     caption(im, ["安步而緩"])
 
 
+
+def s037(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for a, sgn in (((214, 380), 1), ((214, 380), -1)):
+        pass
+    ink(d, [(380, 130), (380, 292)], w=5.6, head=False)
+    ink(d, [(246, 214), (514, 214)], w=5.6, head=False)
+    for x0, y0, x1, y1 in ((380, 130, 380, 96), (380, 292, 380, 326), (246, 214, 212, 214), (514, 214, 548, 214)):
+        ink(d, [(x0, y0), (x1, y1)], w=1.6, alpha=100, head=False)
+    caption(im, ["人之步趨"])
+
+
+def s038(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    hw, hh, cy = 70, 52, 216
+    ink(d, [(380 - hw, cy - hh), (380 + hw, cy - hh)], w=4.0, head=False)
+    ink(d, [(380 + hw, cy - hh), (380 + hw, cy + hh)], w=4.0, head=False)
+    ink(d, [(380 + hw, cy + hh), (380 - hw, cy + hh)], w=4.0, head=False)
+    ink(d, [(380 - hw, cy + hh), (380 - hw, cy - hh)], w=4.0, head=False)
+    for row, y in ((0, cy - 24), (1, cy + 24)):
+        for i in range(-4, 5):
+            x = 380 + i * 14
+            ink(d, [(x, y), (x, y + (18 if row == 0 else -18))], w=2.2, head=False)
+    ink(d, [(380 - hw + 8, cy), (380 + hw - 8, cy)], w=1.2, alpha=90, head=False)
+    caption(im, ["口齗骨也"])
+
+
+def s039(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for row, y in ((0, 178), (1, 276)):
+        for i in range(-2, 3):
+            x = 380 + i * 30 + (15 if row else 0)
+            ink(d, [(x, y), (x, y + (34 if row == 0 else -34))], w=4.0, head=False)
+    ink(d, [(300, 226), (460, 226)], w=1.2, alpha=70, head=False)
+    caption(im, ["上下相錯"])
+
+
+def s040(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 178), (408, 178), (408, 226), (352, 226), (352, 178)], w=3.6, head=False)
+    ink(d, [(380, 226), (380, 250)], w=3.0, head=False)
+    foot(d, 380, 300, up=True, h=46, w=3.4)
+    ink(d, [(300, 316), (460, 322)], w=1.3, alpha=75, head=False)
+    caption(im, ["人之足也", "在下"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -588,7 +634,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           21: s021, 22: s022, 23: s023, 24: s024,
           25: s025, 26: s026, 27: s027, 28: s028,
           29: s029, 30: s030, 31: s031, 32: s032,
-          33: s033, 34: s034, 35: s035, 36: s036}
+          33: s033, 34: s034, 35: s035, 36: s036,
+          37: s037, 38: s038, 39: s039, 40: s040}
 CN = "〇一二三四五六七八九"
 
 
@@ -663,6 +710,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    37: dict(key="行", py="xíng", xiang="一纵一横", jie="通",
+            tong="街 · 衙 · 衝 · 術 · 衢", note="路不是一个人走出来的，是两个方向的人相遇之处",
+            concl="行者，非足之能，乃路之通"),
+    38: dict(key="齒", py="chǐ", xiang="口中齿列", jie="值",
+            tong="齗 · 齬 · 齵 · 齲", note="齿之德不在硬，在位对不对；错位即病",
+            concl="齒之德，不在其堅，而在其值"),
+    39: dict(key="牙", py="yá", xiang="上下交错", jie="錯",
+            tong="（单文部，无属文）", note="完全对齐反而咬不住，须错开半格",
+            concl="牙之能，不在其齊，而在其錯"),
+    40: dict(key="足", py="zú", xiang="胫上趾下", jie="承",
+            tong="跟 · 踝 · 跂 · 跬 · 蹶", note="由承引申为够：夠是撑得住，不是数目到",
+            concl="足者，非行之具，乃身之基"),
     33: dict(key="辵", py="chuò", xiang="彳止相间", jie="乍行乍止",
             tong="迹 · 邁 · 進 · 返 · 逃 · 追 · 遲 · 速", note="迟与速并立，正因行止相间",
             concl="行者，非一贯之动，乃行止相间之谓"),
