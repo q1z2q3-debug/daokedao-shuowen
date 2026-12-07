@@ -65,6 +65,7 @@ def build():
     build_gu2()
     build_shou2()
     build_jiao2()
+    build_qing()
 
 
 def build_kuo():
@@ -682,6 +683,24 @@ def build_jiao2():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "jiao2.png"), optimize=True)
     print("glyph jiao2.png saved")
+
+
+def build_qing():
+    """𠨍：事之制也——二卩相向，各屈其一膝。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    # 左卩：竖下折向右
+    d.line([(120 * k, 70 * k), (120 * k, 200 * k)], fill=INK, width=int(13 * k))
+    d.line([(120 * k, 200 * k), (196 * k, 218 * k)], fill=INK, width=int(13 * k))
+    # 右卩：竖下折向左
+    d.line([(280 * k, 70 * k), (280 * k, 200 * k)], fill=INK, width=int(13 * k))
+    d.line([(280 * k, 200 * k), (204 * k, 218 * k)], fill=INK, width=int(13 * k))
+    # 下承一横
+    d.line([(96 * k, 300 * k), (304 * k, 300 * k)], fill=INK, width=int(15 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "qing.png"), optimize=True)
+    print("glyph qing.png saved")
 
 
 if __name__ == "__main__":

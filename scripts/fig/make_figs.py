@@ -3565,7 +3565,176 @@ def s335(im):
     caption(im, ["繼體君"])
 
 
+def _ji(d, x, y, s=1.0, a=190, flip=1):
+    """卩：屈膝之人——一竖而下折，一横承之。"""
+    ink(d, [(x, y), (x, y + 44 * s)], w=2.0, alpha=a, head=False)
+    ink(d, bez((x, y + 44 * s), (x + flip * 26 * s, y + 50 * s), (x + flip * 34 * s, y + 40 * s)), w=2.0, alpha=a, head=False)
+
+
+def s336(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(322, 214), (438, 214)], w=2.2, head=False)
+    ink(d, [(322, 214), (322, 246)], w=2.0, alpha=186, head=False)
+    ink(d, [(352, 236), (398, 236)], w=1.9, alpha=182, head=False)
+    ink(d, bez((362, 262), (348, 310), (346, 344)), w=2.0, alpha=176, head=False)
+    ink(d, [(394, 344), (394, 264)], w=1.9, alpha=176, head=False)
+    caption(im, ["臣司事於外"])
+
+
+def s337(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((330, 200), (378, 186), (426, 200)), w=2.0, head=False)
+    ink(d, bez((330, 200), (322, 268), (378, 292)), w=2.1, head=False)
+    ink(d, bez((426, 200), (434, 268), (378, 292)), w=2.1, head=False)
+    ink(d, [(352, 300), (404, 300)], w=1.9, alpha=180, head=False)
+    _ji(d, 378, 302, 0.8, 176, -1)
+    caption(im, ["圜器也 一名觛"])
+
+
+def s338(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(322, 216), (322, 298), (388, 302)], w=2.2, head=False)
+    ink(d, [(444, 216), (444, 298), (380, 302)], w=2.2, head=False)
+    ink(d, [(384, 302), (384, 318)], w=1.8, alpha=176, head=False)
+    ink(d, [(384, 318), (384, 334)], w=1.8, alpha=176, head=False)
+    caption(im, ["相合之形"])
+
+
+def s339(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for dx in (-26, 0, 26):
+        ink(d, bez((382 + dx, 196), (376 + dx, 226), (372 + dx, 250)), w=2.0, alpha=184, head=False)
+    ink(d, [(340, 258), (424, 258)], w=2.1, head=False)
+    _ji(d, 382, 262, 0.95, 180, -1)
+    caption(im, ["執政所持信"])
+
+
+def s340(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 380, 288, 14, 15, w=2.0, alpha=186)
+    ink(d, [(380, 303), (380, 352)], w=2.0, alpha=180, head=False)
+    ink(d, [(356, 320), (404, 320)], w=1.8, alpha=174, head=False)
+    ink(d, [(368, 372), (380, 352)], w=1.8, alpha=172, head=False)
+    ink(d, [(392, 372), (380, 352)], w=1.8, alpha=172, head=False)
+    ink(d, bez((352, 258), (380, 240), (410, 258)), w=1.8, alpha=170, head=False)
+    ink(d, bez((344, 234), (380, 210), (418, 234)), w=1.6, alpha=156, head=False)
+    caption(im, ["顏气也"])
+
+
+def s341(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(316, 208), (316, 280), (374, 284)], w=2.2, head=False)
+    ink(d, [(430, 208), (430, 280), (368, 284)], w=2.2, head=False)
+    ink(d, [(300, 316), (446, 316)], w=2.0, alpha=176, head=False)
+    caption(im, ["事之制也"])
+
+
+def s342(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 辛
+    ink(d, [(398, 190), (398, 300)], w=2.2, head=False)
+    ink(d, [(374, 222), (422, 222)], w=2.0, alpha=184, head=False)
+    ink(d, [(380, 260), (416, 260)], w=1.9, alpha=180, head=False)
+    # 卩在左
+    ink(d, [(336, 210), (336, 258)], w=1.9, alpha=176, head=False)
+    ink(d, bez((336, 258), (352, 264), (358, 254)), w=1.9, alpha=176, head=False)
+    # 口在下
+    ink(d, [(376, 316), (420, 316), (420, 342), (376, 342), (376, 316)], w=1.8, alpha=170, head=False)
+    caption(im, ["法也"])
+
+
+def s343(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((410, 196), (366, 190), (336, 232)), w=2.4, head=False)
+    ink(d, bez((336, 232), (322, 302), (344, 344)), w=2.4, head=False)
+    ink(d, bez((344, 344), (392, 356), (426, 336)), w=2.3, head=False)
+    ink(d, bez((426, 336), (438, 300), (432, 264)), w=2.2, head=False)
+    caption(im, ["裹也"])
+
+
+def s344(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((418, 206), (370, 196), (338, 236)), w=2.3, head=False)
+    ink(d, bez((338, 236), (326, 300), (350, 340)), w=2.3, head=False)
+    ink(d, bez((350, 340), (398, 350), (428, 328)), w=2.2, head=False)
+    ink(d, bez((428, 328), (424, 288), (430, 250)), w=2.0, alpha=188, head=False)
+    ink(d, bez((392, 276), (372, 284), (374, 302)), w=1.8, alpha=170, head=False)
+    ink(d, bez((374, 302), (390, 310), (400, 296)), w=1.8, alpha=170, head=False)
+    caption(im, ["象人褢妊"])
+
+
+def s345(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 羊省：上二横＋中竖
+    ink(d, [(348, 224), (412, 224)], w=2.0, alpha=186, head=False)
+    ink(d, [(344, 258), (416, 258)], w=2.0, alpha=186, head=False)
+    ink(d, [(380, 196), (380, 286)], w=2.1, head=False)
+    # 口在下
+    ink(d, [(354, 296), (410, 296), (410, 336), (354, 336), (354, 296)], w=1.9, head=False)
+    caption(im, ["自急敕"])
+
+
+def s346(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(338, 236), (406, 236), (406, 288), (338, 288), (338, 236)], w=1.9, alpha=186, head=False)
+    ink(d, [(356, 258), (386, 258)], w=1.5, alpha=160, head=False)
+    ink(d, bez((360, 294), (348, 330), (346, 348)), w=2.0, head=False)
+    ink(d, [(396, 348), (396, 296)], w=1.9, head=False)
+    ink(d, bez((414, 258), (424, 274), (416, 292)), w=1.7, alpha=166, head=False)
+    caption(im, ["人所歸爲鬼"])
+
+
+def s347(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(344, 226), (344, 288), (416, 288), (416, 226), (344, 226)], w=2.1, head=False)
+    ink(d, [(362, 244), (398, 244)], w=1.7, alpha=172, head=False)
+    ink(d, [(362, 268), (398, 268)], w=1.7, alpha=172, head=False)
+    caption(im, ["鬼頭也"])
+
+
+def s348(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((350, 244), (386, 226), (416, 258)), w=2.3, head=False)
+    ink(d, bez((416, 258), (430, 300), (392, 330)), w=2.3, head=False)
+    caption(im, ["自營爲厶"])
+
+
+def s349(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(316, 316), (338, 214), (360, 316)], w=2.2, head=False)
+    ink(d, [(352, 316), (380, 244), (408, 316)], w=2.2, alpha=182, head=False)
+    ink(d, [(400, 316), (428, 190), (456, 316)], w=2.3, head=False)
+    ink(d, [(306, 320), (466, 320)], w=1.6, alpha=154, head=False)
+    caption(im, ["高不平也"])
+
+
+def s350(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(310, 318), (372, 186), (434, 318)], w=2.5, head=False)
+    ink(d, bez((330, 318), (372, 244), (414, 318)), w=1.6, alpha=156, head=False)
+    ink(d, [(300, 322), (444, 322)], w=1.8, alpha=160, head=False)
+    caption(im, ["宣气生萬物"])
+
+
+def s351(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(296, 320), (330, 232), (364, 320)], w=2.2, head=False)
+    ink(d, [(382, 320), (416, 232), (450, 320)], w=2.2, head=False)
+    ink(d, [(286, 324), (460, 324)], w=1.7, alpha=156, head=False)
+    caption(im, ["二山也"])
+
+
+def s352(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(318, 320), (362, 200), (406, 320)], w=2.3, head=False)
+    ink(d, [(406, 320), (406, 246)], w=2.2, head=False)
+    ink(d, [(406, 246), (430, 226)], w=2.0, alpha=180, head=False)
+    ink(d, [(306, 324), (444, 324)], w=1.7, alpha=156, head=False)
+    caption(im, ["岸高也"])
+
+
 SCENES = {
+
 
 
 
@@ -3620,9 +3789,12 @@ SCENES = {
           316: s316, 317: s317, 318: s318,
           319: s319, 320: s320, 321: s321, 322: s322, 323: s323, 324: s324, 325: s325,
           326: s326, 327: s327, 328: s328, 329: s329, 330: s330, 331: s331, 332: s332,
-          333: s333, 334: s334, 335: s335}
+          333: s333, 334: s334, 335: s335,
+          336: s336, 337: s337, 338: s338, 339: s339, 340: s340, 341: s341, 342: s342,
+          343: s343, 344: s344, 345: s345, 346: s346, 347: s347, 348: s348,
+          349: s349, 350: s350, 351: s351, 352: s352}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -4488,7 +4660,46 @@ FIG2.update({
 })
 
 
+FIG2.update({
+336: dict(key="司", py="sī", xiang="反向受事", jie="反", tong="（不列屬字）",
+          note="后与司是一枚印的反正：君出令，臣受令，形不动而向相反", concl="司者，非官之謂，乃反后而受事"),
+337: dict(key="巵", py="zhī", xiang="圜器下卩", jie="節", tong="（不列屬字）",
+          note="圜者不满则倾，满则覆，故曰所以节饮食", concl="巵者，非杯之謂，乃節飲食之圜器"),
+338: dict(key="卩", py="jié", xiang="两半相合", jie="合", tong="令 · 卻",
+          note="一分为二，各持其半，合之则验；故其形作相合", concl="卩者，非節之謂，乃相合之信"),
+339: dict(key="印", py="yìn", xiang="爪持卩下按", jie="按", tong="抑",
+          note="印之本训是按不是章；以爪持卩而下按，故其反文为抑", concl="印者，非章之謂，乃以爪持信而下按"),
+340: dict(key="色", py="sè", xiang="人上有气", jie="氣", tong="（不列屬字）",
+          note="色不是颜色是气：人有所受，气即上于面", concl="色者，非采之謂，乃顏气"),
+341: dict(key="𠨍", py="qīng", xiang="二卩相向", jie="制", tong="卿",
+          note="许书自注阙者，是不肯以未定之说充数：形既存，音宁标阙", concl="𠨍者，非卿之謂，乃事之制"),
+342: dict(key="辟", py="bì", xiang="卩辛与口", jie="法", tong="嬖",
+          note="卩主节制，辛主罪，口主宣布；缺一则法不成法", concl="辟者，非刑之謂，乃法"),
+343: dict(key="勹", py="bāo", xiang="一笔曲包", jie="裹", tong="匍 · 匊 · 旬",
+          note="包行而勹废；一字既废，其形犹存于偏旁", concl="勹者，非包之謂，乃曲形所裹"),
+344: dict(key="包", py="bāo", xiang="勹中裹巳", jie="妊", tong="胞 · 匏",
+          note="外者为勹，内者为巳；一裹一藏，母子之界分明", concl="包者，非裹之謂，乃褢妊"),
+345: dict(key="茍", py="jí", xiang="羊省与口", jie="敕", tong="敬",
+          note="敬从茍出：敬不是对人行礼，是先自急敕", concl="茍者，非苟且之謂，乃自急敕"),
+346: dict(key="鬼", py="guǐ", xiang="甶下儿与厶", jie="歸", tong="魄 · 魅 · 鬽",
+          note="鬼之为言归也：死不是消失，是归", concl="鬼者，非怪之謂，乃人之所歸"),
+347: dict(key="甶", py="fú", xiang="鬼头之框", jie="形", tong="（不列屬字）",
+          note="许书常以局部立部，故鬼头得自成一部", concl="甶者，非面之謂，乃鬼頭之形"),
+348: dict(key="厶", py="sī", xiang="一卷自闭", jie="營", tong="篡 · 㕗",
+          note="自营者以一己之利为首，故其形只作一卷，不与人接", concl="厶者，非私之謂，乃自營"),
+349: dict(key="嵬", py="wéi", xiang="三峰不平", jie="險", tong="巍",
+          note="凡高者少平；不平则难行，故嵬有险意", concl="嵬者，非高之謂，乃高而不平"),
+350: dict(key="山", py="shān", xiang="三峰有石", jie="宣", tong="崇 · 岑 · 崩 · 嵒",
+          note="许慎以声训立义：山之所以为山，在能宣散地气而生万物", concl="山者，非石之謂，乃宣气而生萬物"),
+351: dict(key="屾", py="shēn", xiang="二山并立", jie="並", tong="（不列屬字）",
+          note="一山不足以为众，二山并立而势成", concl="屾者，非山之謂，乃二山並立"),
+352: dict(key="屵", py="è", xiang="山临厓", jie="界", tong="岸",
+          note="岸之所以为岸，在高与界：山临水而陡，故从山从厂", concl="屵者，非岸之謂，乃岸之高"),
+})
+
+
 def build(n):
+
 
 
 
