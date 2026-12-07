@@ -63,6 +63,8 @@ def build():
     build_pin()
     build_mao2()
     build_gu2()
+    build_shou2()
+    build_jiao2()
 
 
 def build_kuo():
@@ -648,6 +650,38 @@ def build_gu2():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "gu2.png"), optimize=True)
     print("glyph gu2.png saved")
+
+
+def build_shou2():
+    """𦣻：頭也——上横为顶，其下为面之框。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(66 * k, 96 * k), (340 * k, 96 * k)], fill=INK, width=int(15 * k))
+    d.line([(80 * k, 96 * k), (80 * k, 316 * k)], fill=INK, width=int(13 * k))
+    d.line([(326 * k, 96 * k), (326 * k, 316 * k)], fill=INK, width=int(13 * k))
+    d.line([(80 * k, 316 * k), (326 * k, 316 * k)], fill=INK, width=int(14 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "shou2.png"), optimize=True)
+    print("glyph shou2.png saved")
+
+
+def build_jiao2():
+    """𥄉：到首——首倒悬，发向下垂。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    # 倒首之框（下为面，上为顶）
+    d.line([(72 * k, 100 * k), (330 * k, 100 * k)], fill=INK, width=int(13 * k))
+    d.line([(72 * k, 100 * k), (72 * k, 288 * k)], fill=INK, width=int(12 * k))
+    d.line([(330 * k, 100 * k), (330 * k, 288 * k)], fill=INK, width=int(12 * k))
+    d.line([(72 * k, 288 * k), (330 * k, 288 * k)], fill=INK, width=int(16 * k))
+    # 倒首之顶在下方，发自顶下垂
+    for x0 in (122, 201, 280):
+        d.line([(x0 * k, 288 * k), (x0 * k, 366 * k)], fill=INK, width=int(11 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "jiao2.png"), optimize=True)
+    print("glyph jiao2.png saved")
 
 
 if __name__ == "__main__":

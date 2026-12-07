@@ -3407,7 +3407,166 @@ def s318(im):
     caption(im, ["視也"])
 
 
+def s319(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for dx in (-34, 34):
+        ink(d, [(382 + dx - 28, 244), (382 + dx - 28, 296), (382 + dx + 28, 296), (382 + dx + 28, 244), (382 + dx - 28, 244)], w=2.0, head=False)
+        ink(d, [(382 + dx - 18, 270), (382 + dx + 18, 270)], w=1.6, alpha=168, head=False)
+    caption(im, ["竝視也"])
+
+
+def s320(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((366, 322), (352, 274), (350, 240)), w=2.2, head=False)
+    ink(d, [(398, 322), (398, 242)], w=2.1, head=False)
+    ink(d, bez((350, 240), (374, 226), (398, 242)), w=2.1, alpha=190, head=False)
+    ink(d, bez((372, 222), (362, 200), (352, 186)), w=1.7, alpha=176, head=False)
+    ink(d, bez((380, 220), (386, 200), (392, 184)), w=1.7, alpha=176, head=False)
+    caption(im, ["張口氣悟"])
+
+
+def s321(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(266, 264), (266, 308), (310, 308), (310, 264)], w=1.9, alpha=186, head=False)
+    ink(d, bez((266, 264), (288, 254), (310, 264)), w=1.7, alpha=176, head=False)
+    ink(d, bez((316, 282), (332, 268), (348, 256)), w=1.6, alpha=164, head=False)
+    ink(d, bez((372, 322), (362, 282), (366, 248)), w=2.1, head=False)
+    ink(d, [(414, 322), (414, 248)], w=2.0, head=False)
+    ink(d, bez((366, 248), (390, 236), (414, 248)), w=2.0, alpha=190, head=False)
+    caption(im, ["歠也"])
+
+
+def s322(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((334, 232), (382, 254), (434, 232)), w=2.2, alpha=190, head=False)
+    ink(d, bez((382, 252), (382, 288), (382, 316)), w=1.8, alpha=174, head=False)
+    ell(d, 382, 324, 4, 5, w=1.5, alpha=170)
+    caption(im, ["慕欲口液"])
+
+
+def s323(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((366, 176), (352, 214), (350, 248)), w=2.1, alpha=192, head=False)
+    ink(d, [(398, 174), (398, 246)], w=2.0, alpha=192, head=False)
+    ink(d, bez((350, 248), (374, 262), (398, 246)), w=2.0, alpha=186, head=False)
+    ink(d, bez((374, 264), (366, 294), (362, 318)), w=1.8, alpha=172, head=False)
+    ink(d, bez((384, 264), (392, 294), (400, 318)), w=1.8, alpha=172, head=False)
+    caption(im, ["從反欠"])
+
+
+def s324(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 206), (416, 206)], w=2.1, head=False)
+    ink(d, [(340, 206), (340, 258), (416, 258), (416, 206)], w=2.0, alpha=190, head=False)
+    ink(d, [(348, 234), (408, 234)], w=1.5, alpha=160, head=False)
+    ink(d, bez((360, 266), (348, 306), (346, 330)), w=2.1, head=False)
+    ink(d, [(392, 330), (392, 266)], w=2.0, head=False)
+    caption(im, ["頭也"])
+
+
+def s325(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 204), (424, 204)], w=2.2, head=False)
+    ink(d, [(336, 204), (336, 318), (424, 318), (424, 204)], w=2.1, alpha=192, head=False)
+    caption(im, ["頭也"])
+
+
+def s326(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(344, 200), (408, 200)], w=2.0, head=False)
+    ink(d, [(344, 200), (344, 268), (408, 268), (408, 200)], w=1.8, alpha=180, head=False)
+    ink(d, [(322, 226), (322, 306), (430, 306), (430, 226), (322, 226)], w=2.0, head=False)
+    ink(d, [(332, 262), (420, 262)], w=1.5, alpha=162, head=False)
+    caption(im, ["顏前也"])
+
+
+def s327(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(342, 250), (414, 250), (414, 292), (342, 292), (342, 250)], w=2.0, head=False)
+    ink(d, [(348, 268), (408, 268)], w=1.6, alpha=168, head=False)
+    ink(d, [(316, 214), (440, 214)], w=2.4, head=False)
+    ink(d, [(316, 214), (316, 246)], w=2.2, alpha=186, head=False)
+    ink(d, [(440, 214), (440, 246)], w=2.2, alpha=186, head=False)
+    caption(im, ["不見也"])
+
+
+def s328(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(346, 226), (414, 226)], w=2.1, head=False)
+    ink(d, [(346, 226), (346, 318), (414, 318), (414, 226)], w=2.0, alpha=192, head=False)
+    for dx in (-30, 0, 30):
+        ink(d, bez((380 + dx, 222), (386 + dx + 6, 196), (380 + dx + 14, 174)), w=1.8, alpha=176, head=False)
+    caption(im, ["巛象髪"])
+
+
+def s329(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(346, 210), (414, 210)], w=2.1, head=False)
+    ink(d, [(346, 210), (346, 300), (414, 300), (414, 210)], w=2.0, alpha=192, head=False)
+    for dx in (-26, 0, 26):
+        ink(d, bez((380 + dx, 302), (376 + dx, 322), (380 + dx, 340)), w=1.8, alpha=176, head=False)
+    caption(im, ["到首也"])
+
+
+def s330(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(356, 208), (404, 208)], w=2.1, head=False)
+    ink(d, [(356, 208), (356, 300), (404, 300), (404, 208)], w=2.0, alpha=190, head=False)
+    for dx, s in ((-1, 0), (1, 0)):
+        for i in range(3):
+            y = 232 + i * 22
+            x = 356 if dx < 0 else 404
+            ink(d, bez((x, y), (x + dx * 22, y + 8), (x + dx * 32, y - 2)), w=1.6, alpha=170, head=False)
+    caption(im, ["面毛也"])
+
+
+def s331(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i in range(3):
+        y = 232 + i * 30
+        ink(d, bez((338, y + 38), (386, y + 6), (436, y - 18)), w=2.1, alpha=180 + i * 4, head=False)
+    caption(im, ["毛飾畫文"])
+
+
+def s332(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i in range(3):
+        y = 234 + i * 28
+        ink(d, bez((318, y + 34), (350, y + 10), (382, y - 8)), w=1.9, alpha=174, head=False)
+    ink(d, [(400, 306), (446, 206)], w=2.1, alpha=190, head=False)
+    ink(d, [(446, 306), (400, 206)], w=2.1, alpha=190, head=False)
+    caption(im, ["㦽也"])
+
+
+def s333(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(350, 300), (412, 210)], w=2.3, head=False)
+    ink(d, [(412, 300), (350, 210)], w=2.3, head=False)
+    caption(im, ["錯畫"])
+
+
+def s334(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(322, 272), (444, 272)], w=2.3, head=False)
+    ink(d, [(322, 272), (310, 302)], w=1.8, alpha=176, head=False)
+    for i in range(3):
+        y = 262 + i * 16
+        ink(d, bez((398, y), (426, y - 6), (456, y - 14)), w=1.9, alpha=172, head=False)
+    caption(im, ["長髮猋猋"])
+
+
+def s335(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 208), (438, 208)], w=2.1, head=False)
+    ink(d, [(330, 208), (326, 262)], w=2.0, alpha=186, head=False)
+    ink(d, [(356, 236), (398, 236), (398, 274), (356, 274), (356, 236)], w=1.9, alpha=184, head=False)
+    ink(d, bez((366, 290), (354, 320), (352, 340)), w=1.9, alpha=172, head=False)
+    ink(d, [(392, 340), (392, 292)], w=1.7, alpha=168, head=False)
+    caption(im, ["繼體君"])
+
+
 SCENES = {
+
 
 
 
@@ -3458,9 +3617,12 @@ SCENES = {
           299: s299, 300: s300, 301: s301,
           302: s302, 303: s303, 304: s304, 305: s305, 306: s306, 307: s307, 308: s308,
           309: s309, 310: s310, 311: s311, 312: s312, 313: s313, 314: s314, 315: s315,
-          316: s316, 317: s317, 318: s318}
+          316: s316, 317: s317, 318: s318,
+          319: s319, 320: s320, 321: s321, 322: s322, 323: s323, 324: s324, 325: s325,
+          326: s326, 327: s327, 328: s328, 329: s329, 330: s330, 331: s331, 332: s332,
+          333: s333, 334: s334, 335: s335}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -4288,7 +4450,46 @@ FIG2.update({
 })
 
 
+FIG2.update({
+319: dict(key="覞", py="yào", xiang="二目相並", jie="並", tong="（不列屬字）",
+          note="共見不是各見兩次，是同一處同一時；各看各的，雖百目亦不相謀", concl="覞者，非視之謂，乃竝視"),
+320: dict(key="欠", py="qiàn", xiang="張口氣上出", jie="氣", tong="吹 · 歌 · 歔",
+          note="欠不是困，是氣之出而身得舒；疲極而欠，是身體最老實的一次調息", concl="欠者，非張口之謂，乃氣之上出"),
+321: dict(key="㱃", py="yǐn", xiang="張口而納", jie="歠", tong="（飲）",
+          note="飲的動作是吸不是倒；以食道飲，則嗆", concl="㱃者，非水之謂，乃歠"),
+322: dict(key="㳄", py="xián", xiang="口開液下", jie="慕", tong="（羨）",
+          note="涎不是分泌，是有所欲而身先應：身比心更早承認", concl="㳄者，非唾之謂，乃慕而出"),
+323: dict(key="旡", py="jì", xiang="人反向氣逆", jie="逆", tong="既",
+          note="氣的反正就是身之順逆：同一口同一氣，向反則病", concl="旡者，非無之謂，乃氣逆不得息"),
+324: dict(key="頁", py="xié", xiang="首在儿上", jie="首", tong="頂 · 顛 · 頌 · 顏",
+          note="頁之為部是一切關於頭的部；書葉之頁只是後起借用", concl="頁者，非書葉之謂，乃頭"),
+325: dict(key="𦣻", py="shǒu", xiang="頭之輪廓", jie="形", tong="脜",
+          note="頭這個字只取輪廓：五官各有所司，頭之為頭是所居之處", concl="𦣻者，非五官之謂，乃頭之形"),
+326: dict(key="面", py="miàn", xiang="顏前之框", jie="前", tong="靦 · 靨",
+          note="面是朝外的那一面；以面代人，是以所呈者當所是", concl="面者，非臉之謂，乃顏前"),
+327: dict(key="丏", py="miǎn", xiang="目上有覆", jie="蔽", tong="（不列屬字）",
+          note="不見的原因在有物在中：光被截，非目有缺", concl="丏者，非乞之謂，乃蔽"),
+328: dict(key="首", py="shǒu", xiang="頭上有髮", jie="髮", tong="䭬 · 𩠹",
+          note="首與𦣻是同頭而有髮無髮兩種畫法；寧可重，不肯混", concl="首者，非頭之謂，乃髮所聚"),
+329: dict(key="𥄉", py="jiāo", xiang="首倒懸", jie="倒", tong="縣",
+          note="到首是以形為義：刑之示眾，正在其倒；殺者止其命，示者警其餘", concl="𥄉者，非梟之謂，乃到首"),
+330: dict(key="須", py="xū", xiang="面上之毛", jie="面毛", tong="𩓾",
+          note="須不是鬍子，是面上的毛：眉鬚皆在其中", concl="須者，非鬚之謂，乃面毛"),
+331: dict(key="彡", py="shān", xiang="三筆平行", jie="飾", tong="形 · 彰",
+          note="一物之為飾在有節而不亂：三筆各守其距才是文，亂塗只是污", concl="彡者，非毛之謂，乃毛飾畫文"),
+332: dict(key="彣", py="wén", xiang="彡與文合", jie="有", tong="彥",
+          note="文者錯畫之形，彣者具此形之貌；同源而兩性", concl="彣者，非文之謂，乃有文之貌"),
+333: dict(key="文", py="wén", xiang="二筆交錯", jie="錯", tong="斐",
+          note="文的本義是紋不是字：交則有別，錯則成章", concl="文者，非字之謂，乃錯畫"),
+334: dict(key="髟", py="biāo", xiang="長上三筆揚", jie="長", tong="髮 · 鬢 · 髻",
+          note="髟專為髮立部，是許書對身之一物的鄭重：髟部屬字近百", concl="髟者，非髮之謂，乃長髮猋猋"),
+335: dict(key="后", py="hòu", xiang="厂下口與人", jie="繼", tong="（不列屬字）",
+          note="后的本義是承不是末：承先君之體，出令於四方", concl="后者，非後之謂，乃繼體之君"),
+})
+
+
 def build(n):
+
 
 
 
