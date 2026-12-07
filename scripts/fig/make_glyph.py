@@ -44,6 +44,7 @@ def build():
     build_yi6()
     build_yi7()
     build_kun2()
+    build_fu5()
     build_mo()
     build_pan2()
     build_you2()
@@ -85,6 +86,7 @@ def build():
     build_yi6()
     build_yi7()
     build_kun2()
+    build_fu5()
 
 
 def build_kuo():
@@ -960,6 +962,29 @@ def build_kun2():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "kun2.png"), optimize=True)
     print("glyph kun2.png saved")
+
+
+
+
+def build_fu5():
+    """𨺅：兩阜之閒——二「阜」相并而中空，楷宋俱缺故造。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    def bw(v):
+        return int(v * k)
+    def fu(cx, d_):
+        d.line([bw(cx + d_ * 34), bw(96), bw(cx + d_ * 34), bw(318)], fill=INK, width=bw(16))
+        d.line([bw(cx - d_ * 30), bw(150), bw(cx + d_ * 34), bw(150)], fill=INK, width=bw(14))
+        d.line([bw(cx - d_ * 22), bw(216), bw(cx + d_ * 34), bw(216)], fill=INK, width=bw(14))
+        d.line([bw(cx - d_ * 14), bw(282), bw(cx + d_ * 34), bw(282)], fill=INK, width=bw(14))
+        d.line([bw(cx + d_ * 34), bw(318), bw(cx + d_ * 8), bw(336)], fill=INK, width=bw(12))
+    fu(118, 1)
+    fu(282, -1)
+    d.line([bw(200), bw(132), bw(200), bw(322)], fill=INK, width=bw(12))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "fu5.png"), optimize=True)
+    print("glyph fu5.png saved")
 
 
 

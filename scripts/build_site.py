@@ -119,7 +119,8 @@ def main():
             else:
                 body = gfig + body
         # 字库无楷形之字：正文内嵌定形图，避免豆腐块
-        GLYPH_INLINE = {"䖵": "../assets/glyph/kun2.png","菐": "../assets/glyph/bo.png","𠂆": "../assets/glyph/yi6.png", "乁": "../assets/glyph/yi7.png","𩔞": "../assets/glyph/yi5.png", "𡐦": "../assets/glyph/duo2.png", "𠄒": "../assets/glyph/chui3.png","𦣞": "../assets/glyph/yi4.png", "𠦬": "../assets/glyph/guai.png","𠃉": "../assets/glyph/ya4.png","沝": "../assets/glyph/shui2.png",
+        TITLE_ALT = {"𨺅": "二阜之闲（fù）"}
+        GLYPH_INLINE = {"𨺅": "../assets/glyph/fu5.png","䖵": "../assets/glyph/kun2.png","菐": "../assets/glyph/bo.png","𠂆": "../assets/glyph/yi6.png", "乁": "../assets/glyph/yi7.png","𩔞": "../assets/glyph/yi5.png", "𡐦": "../assets/glyph/duo2.png", "𠄒": "../assets/glyph/chui3.png","𦣞": "../assets/glyph/yi4.png", "𠦬": "../assets/glyph/guai.png","𠃉": "../assets/glyph/ya4.png","沝": "../assets/glyph/shui2.png",
             "㓞": "../assets/glyph/qia.png",
             "𠦒": "../assets/glyph/pan2.png",
             "𢆶": "../assets/glyph/you2.png",
@@ -174,7 +175,7 @@ def main():
         body = body + ('<hr><p style="text-align:center;font-size:15px">%s · <a href="index.html">目录</a> · %s</p>'
                        % (pv, nx))
         page = SHELL.format(
-            title="第%03d课 %s · 润泽说 道可道之说文解字" % (n, c["key"]),
+            title="第%03d课 %s · 润泽说 道可道之说文解字" % (n, TITLE_ALT.get(c["key"], c["key"])),
             desc="《说文》第五百四十部首之第%d部" % n,
             canonical="%s/k/%03d.html" % (SITE, n), css=CSS, body=body,
             foot="润泽说 道可道之说文解字 · 弟%s篇第%s部 · v%s" % (CNF.get(c["pian"], str(c["pian"])) if c["pian"] < 10 else cn_num(c["pian"]), cn_num(n), VER))
@@ -182,7 +183,14 @@ def main():
         built += 1
 
     # 总目
-    items = "".join('<p><a href="k/%03d.html">第%03d课 %s</a></p>' % (c["no"], c["no"], c["key"]) for c in chs)
+    def _kh(c):
+        k = c["key"]
+        if k in GLYPH_INLINE:
+            fn = os.path.basename(GLYPH_INLINE[k])
+            return ('<img src="assets/glyph/%s" alt="%s" '
+                    'style="height:1.24em;vertical-align:-0.22em;border:0;background:none">') % (fn, k)
+        return k
+    items = "".join('<p><a href="k/%03d.html">第%03d课 %s</a></p>' % (c["no"], c["no"], _kh(c)) for c in chs)
     _a, _b = chs[0], chs[-1]
     _scope = ("弟%s篇至弟%s篇 · 共 %d 部" % (cn_num(_a["pian"]), cn_num(_b["pian"]), len(chs))
               if _a["pian"] != _b["pian"] else "弟%s篇 · 共 %d 部" % (cn_num(_a["pian"]), len(chs)))
@@ -203,7 +211,7 @@ def main():
     _all = json.load(open(os.path.join(BOOK, "540.json"), encoding="utf-8"))["items"]
     pend = [c for c in _all if not os.path.exists(os.path.join(K, "%03d.html" % int(c["no"])))]
     if pend:
-        PENDING_GLYPH = {"𨺅"}   # 两体俱缺、尚未造定形者，待补页以「□」出之，不硬凑异形
+        PENDING_GLYPH = set()   # 两体俱缺、尚未造定形者，待补页以「□」出之，不硬凑异形
         lst = "".join('<p>第%03d课 %s <span style="color:#8A7C6A">弟%s篇</span></p>'
                       % (int(c["no"]), ("□" if c["char"] in PENDING_GLYPH else c["char"]), c["pian"]) for c in pend)
         dbody = ('<h1>待补之课</h1><p style="text-align:center;color:#7C6D5C">'
@@ -216,7 +224,7 @@ def main():
                      css=CSS, body=dbody, foot="润泽说 道可道之说文解字 · v" + VER))
 
     # 首页
-    recent = "".join('<p><a href="k/%03d.html">第%03d课 %s</a></p>' % (c["no"], c["no"], c["key"])
+    recent = "".join('<p><a href="k/%03d.html">第%03d课 %s</a></p>' % (c["no"], c["no"], _kh(c))
                      for c in chs if os.path.exists(os.path.join(K, "%03d.html" % c["no"])))
     body = ('<h1>道可道之说文解字</h1>'
             '<div style="text-align:center;color:#7C6D5C;font-size:13px;letter-spacing:1.5px">'

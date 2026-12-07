@@ -5243,6 +5243,188 @@ def s488(im):
     caption(im, ["筋也 象人筋之形 治功曰力 能圉大災"])
 
 
+def s489(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for dx, a in ((-34, 176), (0, 170), (34, 164)):
+        ink(d, bez((384 + dx, 236), (376 + dx, 286), (404 + dx, 314)), w=1.8, alpha=a, head=False)
+        ink(d, bez((404 + dx, 314), (420 + dx, 324), (434 + dx, 304)), w=1.6, alpha=a-6, head=False)
+        ink(d, [(384 + dx, 236), (376 + dx, 226)], w=1.4, alpha=a-12, head=False)
+    ink(d, [(336, 336), (444, 336)], w=1.4, alpha=146, head=False)
+    caption(im, ["同力也 从三力"])
+
+
+def s490(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 土中二注，上为今（倒口）
+    ink(d, [(336, 300), (432, 300)], w=1.9, alpha=178, head=False)
+    ink(d, bez((356, 300), (384, 274), (412, 300)), w=1.7, alpha=168, head=False)
+    ell(d, 366, 288, 4, 4, w=1.3, alpha=156)
+    ell(d, 402, 288, 4, 4, w=1.3, alpha=156)
+    # 今声：上倒口，下短横
+    ink(d, [(370, 246), (398, 246)], w=1.6, alpha=164, head=False)
+    ink(d, [(370, 246), (362, 232)], w=1.4, alpha=156, head=False)
+    ink(d, [(398, 246), (406, 232)], w=1.4, alpha=156, head=False)
+    ink(d, [(372, 262), (396, 262)], w=1.4, alpha=152, head=False)
+    caption(im, ["五色金也 黃為之長 久薶不生衣 从土"])
+
+def s491(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for dx in (-24, 24):
+        ink(d, [(384 + dx, 222), (384 + dx, 320)], w=1.9, alpha=176, head=False)
+        ink(d, [(384 + dx - 14, 320), (384 + dx + 14, 320)], w=1.5, alpha=156, head=False)
+        ink(d, [(384 + dx, 222), (384, 222)], w=1.4, alpha=152, head=False)
+    ink(d, [(348, 222), (420, 222)], w=1.7, alpha=164, head=False)
+    caption(im, ["平也 象二干對構 上平也"])
+
+def s492(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 勺：曲柄，中有实
+    ink(d, bez((340, 238), (368, 262), (388, 296)), w=1.9, alpha=176, head=False)
+    ink(d, bez((388, 296), (404, 322), (426, 300)), w=1.8, alpha=170, head=False)
+    ink(d, bez((426, 300), (416, 268), (386, 262)), w=1.6, alpha=160, head=False)
+    ell(d, 396, 288, 5, 4, w=1.3, alpha=154)
+    caption(im, ["挹取也 象形 中有實 與包同意"])
+
+def s493(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 几：面与二足
+    ink(d, [(348, 250), (420, 250)], w=1.9, alpha=178, head=False)
+    ink(d, [(352, 250), (346, 320)], w=1.7, alpha=168, head=False)
+    ink(d, [(416, 250), (422, 320)], w=1.7, alpha=168, head=False)
+    ink(d, [(346, 320), (360, 320)], w=1.4, alpha=152, head=False)
+    ink(d, [(422, 320), (408, 320)], w=1.4, alpha=152, head=False)
+    caption(im, ["踞几也 象形"])
+
+def s494(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(348, 246), (420, 246)], w=1.8, alpha=174, head=False)
+    ink(d, [(348, 246), (348, 322)], w=1.7, alpha=166, head=False)
+    ink(d, [(420, 246), (420, 322)], w=1.7, alpha=166, head=False)
+    ink(d, [(348, 276), (420, 276)], w=1.5, alpha=158, head=False)
+    ink(d, [(348, 298), (420, 298)], w=1.5, alpha=158, head=False)
+    ink(d, [(336, 330), (432, 330)], w=1.5, alpha=150, head=False)
+    caption(im, ["薦也 从几 足有二橫 一其下地也"])
+
+def s495(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((342, 236), (352, 300), (330, 320)), w=1.8, alpha=172, head=False)
+    ink(d, bez((418, 236), (408, 300), (430, 320)), w=1.8, alpha=172, head=False)
+    ink(d, [(342, 236), (418, 236)], w=1.9, alpha=178, head=False)
+    ink(d, [(384, 236), (384, 318)], w=1.6, alpha=162, head=False)
+    caption(im, ["斫木斧也 象形"])
+
+def s496(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 斗：口大，有柄
+    ink(d, [(356, 252), (404, 252)], w=1.8, alpha=176, head=False)
+    ink(d, [(356, 252), (352, 306)], w=1.7, alpha=168, head=False)
+    ink(d, [(404, 252), (408, 306)], w=1.7, alpha=168, head=False)
+    ink(d, [(352, 306), (408, 306)], w=1.6, alpha=162, head=False)
+    ink(d, [(404, 262), (440, 240)], w=1.8, alpha=170, head=False)
+    caption(im, ["十升也 象形 有柄"])
+
+def s497(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 矛：刺在上，柄在下，旁有钩
+    ink(d, [(384, 214), (384, 330)], w=1.8, alpha=174, head=False)
+    ink(d, [(384, 214), (372, 236)], w=1.6, alpha=162, head=False)
+    ink(d, [(384, 214), (396, 236)], w=1.6, alpha=162, head=False)
+    ink(d, [(384, 250), (404, 274)], w=1.4, alpha=154, head=False)
+    ink(d, [(384, 250), (364, 274)], w=1.4, alpha=154, head=False)
+    ink(d, [(384, 330), (376, 340)], w=1.4, alpha=148, head=False)
+    caption(im, ["酋矛也 長二丈 象形"])
+
+def s498(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 384, 288, 26, 26, w=1.9, alpha=180)
+    ell(d, 384, 288, 9, 9, w=1.5, alpha=164)
+    ink(d, [(384, 262), (384, 314)], w=1.3, alpha=152, head=False)
+    ink(d, [(358, 288), (410, 288)], w=1.3, alpha=152, head=False)
+    ink(d, [(384, 220), (384, 262)], w=1.6, alpha=160, head=False)
+    ink(d, [(360, 232), (408, 232)], w=1.5, alpha=154, head=False)
+    caption(im, ["輿輪之總名 夏后時奚仲所造 象形"])
+
+def s499(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((340, 314), (384, 258), (428, 314)), w=1.9, alpha=176, head=False)
+    ink(d, bez((352, 322), (384, 288), (416, 322)), w=1.5, alpha=156, head=False)
+    ink(d, [(332, 330), (436, 330)], w=1.4, alpha=146, head=False)
+    caption(im, ["小阜也 象形"])
+
+def s500(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, (y0, wd) in enumerate(((300, 48), (268, 40), (240, 32))):
+        ink(d, [(384 - wd, y0), (384 + wd, y0)], w=1.9, alpha=178 - i * 4, head=False)
+        ink(d, [(384, y0 + 14), (384 - wd, y0 + 14)], w=1.4, alpha=156, head=False)
+        ink(d, [(384, y0 + 14), (384 + wd, y0 + 14)], w=1.4, alpha=156, head=False)
+        ink(d, [(384, y0), (384, y0 - 22)], w=1.4, alpha=150, head=False)
+    caption(im, ["大陸也 山無石者 象形"])
+
+def s501(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx in (348, 420):
+        for i, (y0, wd) in enumerate(((310, 22), (282, 18), (258, 14))):
+            ink(d, [(cx - wd, y0), (cx + wd, y0)], w=1.7, alpha=176 - i * 5, head=False)
+            ink(d, [(cx, y0 + 12), (cx - wd, y0 + 12)], w=1.3, alpha=156, head=False)
+            ink(d, [(cx, y0 + 12), (cx + wd, y0 + 12)], w=1.3, alpha=156, head=False)
+    ink(d, [(384, 250), (384, 320)], w=1.2, alpha=132, head=False)
+    caption(im, ["兩阜之閒也 从二阜"])
+
+def s502(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 坺土累为墙：三块相叠
+    for i, (y0, dx) in enumerate(((300, 0), (272, -12), (272, 12), (246, 0))):
+        pass
+    ink(d, [(352, 316), (416, 316)], w=1.7, alpha=172, head=False)
+    ink(d, [(352, 316), (352, 294)], w=1.5, alpha=160, head=False)
+    ink(d, [(416, 316), (416, 294)], w=1.5, alpha=160, head=False)
+    ink(d, [(352, 294), (416, 294)], w=1.6, alpha=164, head=False)
+    ink(d, [(336, 292), (404, 292)], w=1.6, alpha=166, head=False)
+    ink(d, [(336, 292), (336, 270)], w=1.4, alpha=156, head=False)
+    ink(d, [(404, 292), (404, 270)], w=1.4, alpha=156, head=False)
+    ink(d, [(336, 270), (404, 270)], w=1.5, alpha=160, head=False)
+    ink(d, [(364, 268), (432, 268)], w=1.5, alpha=160, head=False)
+    ink(d, [(364, 268), (364, 246)], w=1.3, alpha=152, head=False)
+    ink(d, [(432, 268), (432, 246)], w=1.3, alpha=152, head=False)
+    ink(d, [(364, 246), (432, 246)], w=1.5, alpha=158, head=False)
+    caption(im, ["絫坺土為牆壁 象形"])
+
+def s503(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 238), (428, 238)], w=1.9, alpha=178, head=False)
+    ink(d, [(340, 238), (340, 316)], w=1.8, alpha=172, head=False)
+    ink(d, [(340, 316), (428, 316)], w=1.8, alpha=172, head=False)
+    ink(d, [(428, 238), (428, 316)], w=1.8, alpha=172, head=False)
+    ink(d, [(384, 238), (384, 316)], w=1.6, alpha=164, head=False)
+    ink(d, [(340, 277), (428, 277)], w=1.6, alpha=164, head=False)
+    caption(im, ["陰數也 象四分之形"])
+
+def s504(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 宁：上覆，中贮物
+    ink(d, [(348, 252), (420, 252)], w=1.8, alpha=176, head=False)
+    ink(d, [(348, 252), (348, 318)], w=1.7, alpha=168, head=False)
+    ink(d, [(420, 252), (420, 318)], w=1.7, alpha=168, head=False)
+    ink(d, [(348, 318), (420, 318)], w=1.6, alpha=162, head=False)
+    ink(d, [(348, 252), (384, 232)], w=1.5, alpha=156, head=False)
+    ink(d, [(420, 252), (384, 232)], w=1.5, alpha=156, head=False)
+    ink(d, [(368, 272), (402, 272)], w=1.4, alpha=152, head=False)
+    ink(d, [(384, 272), (384, 306)], w=1.4, alpha=150, head=False)
+    caption(im, ["辨積物也 象形"])
+
+def s505(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 四线连缀
+    for y in (244, 272, 300):
+        for x0 in (352, 400):
+            ink(d, [(x0, y), (x0 + 24, y)], w=1.6, alpha=168, head=False)
+    ink(d, [(352, 236), (352, 308)], w=1.5, alpha=160, head=False)
+    ink(d, [(424, 236), (424, 308)], w=1.5, alpha=160, head=False)
+    ink(d, [(376, 244), (376, 300)], w=1.3, alpha=148, head=False)
+    ink(d, [(400, 244), (400, 300)], w=1.3, alpha=148, head=False)
+    caption(im, ["綴聯也 象形"])
+
+
 SCENES = {
 
 
@@ -5328,8 +5510,11 @@ SCENES = {
           467: s467, 468: s468, 469: s469, 470: s470, 471: s471,
           472: s472, 473: s473, 474: s474, 475: s475, 476: s476, 477: s477,
           478: s478, 479: s479, 480: s480, 481: s481, 482: s482, 483: s483,
-          484: s484, 485: s485, 486: s486, 487: s487, 488: s488}
-GLYPH_IMG = {"䖵": "kun2.png","𩔞": "yi5.png", "𡐦": "duo2.png", "𠄒": "chui3.png","𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
+          484: s484, 485: s485, 486: s486, 487: s487, 488: s488,
+          489: s489, 490: s490, 491: s491, 492: s492, 493: s493, 494: s494,
+          495: s495, 496: s496, 497: s497, 498: s498, 499: s499, 500: s500,
+          501: s501, 502: s502, 503: s503, 504: s504, 505: s505}
+GLYPH_IMG = {"𨺅": "fu5.png","䖵": "kun2.png","𩔞": "yi5.png", "𡐦": "duo2.png", "𠄒": "chui3.png","𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
 
@@ -5611,17 +5796,42 @@ FIG2 = {
 
 
 FIG2.update({
- 81: dict(key="聿", py="yù", xiang="手持筆桿", jie="書", tong="書 · 筆 · 律",
-          note="筆下有準，一畫既定，餘畫皆自此生", concl="聿者，非筆之謂，乃手之所以書之謂"),
- 82: dict(key="畫", py="huà", xiang="田有四界", jie="界", tong="劃 · 晝",
-          note="界非牆，是可再分之限；先分後畫，色不奪界", concl="畫者，非圖之謂，乃界之謂"),
- 83: dict(key="隶", py="dài", xiang="手執獸尾", jie="及", tong="隸 · 逮",
-          note="執尾則手有着，着而不制，故及而不奪", concl="隶者，非及之謂，乃自後而及之謂"),
- 84: dict(key="臤", py="qiān", xiang="手按屈形", jie="堅", tong="緊 · 堅 · 賢",
-          note="硬者拒力，堅者受力；受而不潰，是為堅", concl="堅者，非剛之謂，乃手能握之謂"),
- 85: dict(key="臣", py="chén", xiang="屈服之形", jie="任", tong="臧 · 臥",
-          note="目豎守中，身屈任重；屈其形而心不伏", concl="臣者，非服之謂，乃屈而能任之謂"),
+489: dict(key="劦", py="xié", xiang="三力相并", jie="同", tong="（部屬一：協）",
+          note="同力也，从三力：三力为劦，二力不为劦——「同」之义，须「众」而后成", concl="劦者，非力之謂，乃同力"),
+490: dict(key="金", py="jīn", xiang="金在土中", jie="五色金", tong="（部屬眾）",
+          note="五色金也，黄为之长；久薶不生衣，百炼不轻，从革不违——二十二言，是一部「金属志」", concl="金者，非屬之謂，乃五色之金"),
+491: dict(key="幵", py="jiān", xiang="二干对构上平", jie="平", tong="（部屬數）",
+          note="平也，象二干对构，上平也：二干并立而其顶齐，故为「平」——平不是「不斜」，是「相齐」", concl="幵者，非二之謂，乃上平"),
+492: dict(key="勺", py="zhuó", xiang="曲柄有实", jie="挹取", tong="（部屬數）",
+          note="挹取也，中有实，与包同意：一器中空而所容为实——与「包」同者，在「含」。", concl="勺者，非器之謂，乃挹取"),
+493: dict(key="几", py="jǐ", xiang="面与二足", jie="踞", tong="（部屬二：且）",
+          note="踞几也：几非卧具，是「踞」时之凭——古人跪坐而凭几，几之形即其「倚」", concl="几者，非案之謂，乃踞而所憑"),
+494: dict(key="且", py="jū", xiang="几上二横", jie="薦", tong="（部屬一）",
+          note="荐也，从几，足有二横，一其下地也：上二横为荐物之层，下一横为地——「且」之初义是「荐」，不是「并且」", concl="且者，非又之謂，乃薦"),
+495: dict(key="斤", py="jīn", xiang="斫木斧", jie="斫", tong="（部屬眾）",
+          note="斫木斧也，象形：斤是斧之一种，柄直而刃横——今「斤两」之斤，是借其重量之名", concl="斤者，非斧之謂，乃斫木之斧"),
+496: dict(key="斗", py="dǒu", xiang="器有柄", jie="十升", tong="（部屬眾）",
+          note="十升也，象形，有柄：斗为量器，十升为一斗——「北斗」之斗，取其形似，非此器", concl="斗者，非器之謂，乃十升之量"),
+497: dict(key="矛", py="máo", xiang="刺与柄", jie="酋矛", tong="（部屬數）",
+          note="酋矛也，建于兵车，长二丈：酋者长也——「长兵」之名，其字即其制", concl="矛者，非刺之謂，乃酋矛之長"),
+498: dict(key="車", py="chē", xiang="轮与舆", jie="奚仲所造", tong="（部屬最眾）",
+          note="舆轮之总名，夏后时奚仲所造：许慎于器必记其始造之人——此「不忘所自」之法，全书屡见", concl="車者，非輪之謂，乃輿輪之總名"),
+499: dict(key="𠂤", py="duī", xiang="小阜", jie="小", tong="（部屬數）",
+          note="小阜也，象形：阜之大者为山，小者为𠂤——大小之别，即部之别", concl="𠂤者，非丘之謂，乃小阜"),
+500: dict(key="𨸏", py="fù", xiang="层叠无石", jie="大陸", tong="（部屬九十二）",
+          note="大陆也，山无石者：山有石，阜无石——许慎以「石」界山阜，与今天的地貌学竟合", concl="𨸏者，非山之謂，乃無石之陸"),
+501: dict(key="𨺅", py="fù", xiang="二阜之间", jie="間", tong="（部屬四）",
+          note="两阜之间也，从二阜：二阜相对而中空，故为「间」——「隙」「隘」之义，皆自此空处来", concl="𨺅者，非二之謂，乃兩阜之間"),
+502: dict(key="厽", py="lěi", xiang="累土为墙", jie="絫", tong="（部屬三：壘）",
+          note="絫坺土为墙壁，象形：三块土坯相叠，是「垒」之初文——段注辨「厽」为未烧之坯，「垒」为已烧之砖", concl="厽者，非土之謂，乃絫坺為牆"),
+503: dict(key="四", py="sì", xiang="四分之形", jie="陰數", tong="（部屬一）",
+          note="阴数也，象四分之形：四为阴数之极（二二），故其形四分——数字之义，从「阴阳」立，不从「计数」立", concl="四者，非數之謂，乃陰數"),
+504: dict(key="宁", py="zhù", xiang="覆下贮物", jie="辨積物", tong="（部屬二）",
+          note="辨积物也，象形：宁为贮物之所，辨者分也——积而能辨，是「贮藏」之要；今「贮」字从此", concl="宁者，非安之謂，乃辨積物"),
+505: dict(key="叕", py="zhuó", xiang="四线连缀", jie="綴聯", tong="（部屬二：綴）",
+          note="缀联也，象形：四线相连而不相属，是「缀」之初形——今「缀」「辍」「掇」皆从此", concl="叕者，非又之謂，乃綴聯"),
 })
+
 
 
 FIG2.update({
@@ -6531,6 +6741,43 @@ FIG2.update({
           note="筋也，象人筋之形：力非抽象之「能」，是身上一条可画的筋——治功曰力，能圉大灾", concl="力者，非能之謂，乃筋"),
 })
 
+FIG2.update({
+489: dict(key="劦", py="xié", xiang="三力相并", jie="同", tong="（部屬一：協）",
+          note="同力也，从三力：三力为劦，二力不为劦——「同」之义，须「众」而后成", concl="劦者，非力之謂，乃同力"),
+490: dict(key="金", py="jīn", xiang="金在土中", jie="五色金", tong="（部屬眾）",
+          note="五色金也，黄为之长；久薶不生衣，百炼不轻，从革不违——二十二言，是一部「金属志」", concl="金者，非屬之謂，乃五色之金"),
+491: dict(key="幵", py="jiān", xiang="二干对构上平", jie="平", tong="（部屬數）",
+          note="平也，象二干对构，上平也：二干并立而其顶齐，故为「平」——平不是「不斜」，是「相齐」", concl="幵者，非二之謂，乃上平"),
+492: dict(key="勺", py="zhuó", xiang="曲柄有实", jie="挹取", tong="（部屬數）",
+          note="挹取也，中有实，与包同意：一器中空而所容为实——与「包」同者，在「含」。", concl="勺者，非器之謂，乃挹取"),
+493: dict(key="几", py="jǐ", xiang="面与二足", jie="踞", tong="（部屬二：且）",
+          note="踞几也：几非卧具，是「踞」时之凭——古人跪坐而凭几，几之形即其「倚」", concl="几者，非案之謂，乃踞而所憑"),
+494: dict(key="且", py="jū", xiang="几上二横", jie="薦", tong="（部屬一）",
+          note="荐也，从几，足有二横，一其下地也：上二横为荐物之层，下一横为地——「且」之初义是「荐」，不是「并且」", concl="且者，非又之謂，乃薦"),
+495: dict(key="斤", py="jīn", xiang="斫木斧", jie="斫", tong="（部屬眾）",
+          note="斫木斧也，象形：斤是斧之一种，柄直而刃横——今「斤两」之斤，是借其重量之名", concl="斤者，非斧之謂，乃斫木之斧"),
+496: dict(key="斗", py="dǒu", xiang="器有柄", jie="十升", tong="（部屬眾）",
+          note="十升也，象形，有柄：斗为量器，十升为一斗——「北斗」之斗，取其形似，非此器", concl="斗者，非器之謂，乃十升之量"),
+497: dict(key="矛", py="máo", xiang="刺与柄", jie="酋矛", tong="（部屬數）",
+          note="酋矛也，建于兵车，长二丈：酋者长也——「长兵」之名，其字即其制", concl="矛者，非刺之謂，乃酋矛之長"),
+498: dict(key="車", py="chē", xiang="轮与舆", jie="奚仲所造", tong="（部屬最眾）",
+          note="舆轮之总名，夏后时奚仲所造：许慎于器必记其始造之人——此「不忘所自」之法，全书屡见", concl="車者，非輪之謂，乃輿輪之總名"),
+499: dict(key="𠂤", py="duī", xiang="小阜", jie="小", tong="（部屬數）",
+          note="小阜也，象形：阜之大者为山，小者为𠂤——大小之别，即部之别", concl="𠂤者，非丘之謂，乃小阜"),
+500: dict(key="𨸏", py="fù", xiang="层叠无石", jie="大陸", tong="（部屬九十二）",
+          note="大陆也，山无石者：山有石，阜无石——许慎以「石」界山阜，与今天的地貌学竟合", concl="𨸏者，非山之謂，乃無石之陸"),
+501: dict(key="𨺅", py="fù", xiang="二阜之间", jie="間", tong="（部屬四）",
+          note="两阜之间也，从二阜：二阜相对而中空，故为「间」——「隙」「隘」之义，皆自此空处来", concl="𨺅者，非二之謂，乃兩阜之間"),
+502: dict(key="厽", py="lěi", xiang="累土为墙", jie="絫", tong="（部屬三：壘）",
+          note="絫坺土为墙壁，象形：三块土坯相叠，是「垒」之初文——段注辨「厽」为未烧之坯，「垒」为已烧之砖", concl="厽者，非土之謂，乃絫坺為牆"),
+503: dict(key="四", py="sì", xiang="四分之形", jie="陰數", tong="（部屬一）",
+          note="阴数也，象四分之形：四为阴数之极（二二），故其形四分——数字之义，从「阴阳」立，不从「计数」立", concl="四者，非數之謂，乃陰數"),
+504: dict(key="宁", py="zhù", xiang="覆下贮物", jie="辨積", tong="（部屬二）",
+          note="辨积物也，象形：宁为贮物之所，辨者分也——积而能辨，是「贮藏」之要；今「贮」字从此", concl="宁者，非安之謂，乃辨積物"),
+505: dict(key="叕", py="zhuó", xiang="四线连缀", jie="綴聯", tong="（部屬二：綴）",
+          note="缀联也，象形：四线相连而不相属，是「缀」之初形——今「缀」「辍」「掇」皆从此", concl="叕者，非又之謂，乃綴聯"),
+})
+
 
 def build(n):
 
@@ -6572,12 +6819,12 @@ def build(n):
         py = FIG2[n]["py"]
         for i, ln in enumerate(lines):
             if 'y="66"' in ln:
-                tot = 50 + 8 + 20 * len(py)
+                tot = 52 + 8 + 20 * len(py)
                 left = 380 - tot / 2.0
-                lines[i] = ('<image x="%.0f" y="16" width="50" height="56" xlink:href="%s"/>'
-                            '<text x="%.0f" y="64" font-family="Noto Serif SC,serif" '
+                lines[i] = ('<image x="%.0f" y="12" width="52" height="52" preserveAspectRatio="xMidYMid meet" xlink:href="%s"/>'
+                            '<text x="%.0f" y="52" font-family="Noto Serif SC,serif" '
                             'font-size="20" fill="#25211D" letter-spacing="1">%s</text>'
-                            % (left, uri, left + 58, py))
+                            % (left, uri, left + 60, py))
                 break
         concl = FIG2[n]["concl"]
         if concl.startswith(FIG2[n]["key"]):
