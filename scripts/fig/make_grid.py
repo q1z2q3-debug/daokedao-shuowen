@@ -15,6 +15,7 @@ INK = (37, 33, 29)
 FRAME = (186, 178, 162)
 DASH = (206, 198, 182)
 KAI = "/usr/share/fonts/truetype/arphic/ukai.ttc"
+SERIF = "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc"
 
 # 上古字形的通行正字（页面上写正字，篆形另见正文）
 ZHENG = {"丄": "上", "丨": "丨", "屮": "屮", "艸": "艸", "蓐": "蓐", "茻": "茻", "玨": "珏"}
@@ -43,12 +44,19 @@ def build(no, ch, py=""):
     ch0 = ZHENG.get(ch, ch)
     # 字号按字宽自适应：一、三之类窄字略放大
     size = 196
-    f = ImageFont.truetype(KAI, size, index=0)
+    path = KAI
+    try:
+        from fontTools.ttLib import TTCollection
+        if ord(ch0) not in TTCollection(KAI).fonts[0].getBestCmap():
+            path = SERIF
+    except Exception:
+        pass
+    f = ImageFont.truetype(path, size, index=0)
     bb = d.textbbox((0, 0), ch0, font=f)
     w = bb[2] - bb[0]; h = bb[3] - bb[1]
     if w and w < size * 0.55:
         size = int(size * min(1.25, size * 0.66 / max(w, 1)))
-        f = ImageFont.truetype(KAI, size, index=0)
+        f = ImageFont.truetype(path, size, index=0)
     d.text((cx, cy + size * 0.06), ch0, font=f, fill=INK, anchor="mm")
     img.save(os.path.join(OUT, "%03d.png" % no), optimize=True)
     return ch0

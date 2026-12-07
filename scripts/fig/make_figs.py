@@ -498,8 +498,8 @@ def s028(im):
 def foot(d, cx, base, up=True, h=44, w=3.4):
     """一足形：掌一横，上（或下）三趾。"""
     sgn = -1 if up else 1
-    ink(d, [(cx - 26, base), (cx + 26, base)], w=4.0, head=False)
-    for i, dx in enumerate((-17, 0, 17)):
+    ink(d, [(cx - 21, base), (cx + 21, base)], w=3.6, head=False)
+    for i, dx in enumerate((-13, 0, 13)):
         ln = h + (4 if i == 1 else 0)
         tip = cx + dx + (7 * (1 if dx < 0 else (-1 if dx > 0 else 0)))
         ink(d, [(cx + dx, base + sgn * 2), (tip, base + sgn * ln)], w=w, head=False)
@@ -546,13 +546,49 @@ def s032(im):
     caption(im, ["直也"])
 
 
+
+def s033(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for bx in (238, 452):
+        foot(d, bx, 252, up=True, h=30, w=2.4)
+        foot(d, bx + 46, 284, up=False, h=30, w=2.4)
+    for bx in (330, 546):
+        ink(d, [(bx, 262), (bx + 10, 262)], w=1.2, alpha=70, head=False)
+    caption(im, ["乍行乍止"])
+
+
+def s034(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((352, 174), (371, 200), (354, 232)), w=4.2, head=False)
+    ink(d, bez((354, 232), (337, 264), (358, 296)), w=4.2, head=False)
+    foot(d, 430, 300, up=True, h=26, w=2.2)
+    caption(im, ["小步也"])
+
+
+def s035(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((196, 172), (380, 208), (566, 300)), w=4.6, head=False)
+    ink(d, [(150, 292), (612, 316)], w=1.2, alpha=65, head=False)
+    ink(d, [(196, 172), (216, 186)], w=2.4, alpha=170, head=False)
+    caption(im, ["長行也"])
+
+
+def s036(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((200, 182), (372, 216), (548, 292)), w=4.2, head=False)
+    foot(d, 380, 290, up=True, h=34, w=3.0)
+    ink(d, [(186, 296), (596, 306)], w=1.2, alpha=60, head=False)
+    caption(im, ["安步而緩"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
           17: s017, 18: s018, 19: s019, 20: s020,
           21: s021, 22: s022, 23: s023, 24: s024,
           25: s025, 26: s026, 27: s027, 28: s028,
-          29: s029, 30: s030, 31: s031, 32: s032}
+          29: s029, 30: s030, 31: s031, 32: s032,
+          33: s033, 34: s034, 35: s035, 36: s036}
 CN = "〇一二三四五六七八九"
 
 
@@ -627,6 +663,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    33: dict(key="辵", py="chuò", xiang="彳止相间", jie="乍行乍止",
+            tong="迹 · 邁 · 進 · 返 · 逃 · 追 · 遲 · 速", note="迟与速并立，正因行止相间",
+            concl="行者，非一贯之动，乃行止相间之谓"),
+    34: dict(key="彳", py="chì", xiang="三折相连", jie="小步",
+            tong="徒 · 徐 · 很 · 循 · 微 · 往 · 復", note="慢不是走不动的将就，是愿意细看的选择",
+            concl="彳者，非行之缓，乃愿细之谓"),
+    35: dict(key="廴", py="yǐn", xiang="一弧引长", jie="引",
+            tong="廷 · 建 · 延", note="长不是堆短，是把一截往外拉；廷先有地才有人",
+            concl="廴者，非积短为长，乃引之使长"),
+    36: dict(key="㢟", py="chān", xiang="长引加一足", jie="安步",
+            tong="（单文部，无属文）", note="引而不止是远，引而能止是安",
+            concl="远者，非疾之谓，乃引而能止之谓"),
     29: dict(key="步", py="bù", xiang="两足相背", jie="行",
             tong="歲", note="立时两足并，行时两足分；步是重心之移",
             concl="步者，非足之动，乃重心之移"),
