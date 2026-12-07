@@ -306,8 +306,37 @@ def s014(im):
         clump(d, cx, gy, n=8, h=86, lean_amp=1.2)
     caption(im, ["眾艸也"])
 
+
+def s015(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    cx, cy = 380, 208
+    ink(d, [(cx, cy - 64), (cx, cy + 64)], w=6.6, head=False)
+    for k in (-1, 1):
+        ink(d, [(cx + k * 26, cy - 26), (cx + k * 30, cy - 6)], w=3.4, head=True)
+        ink(d, [(cx + k * 26, cy - 26), (cx + k * 30, cy - 6)], w=3.4, head=True)
+    caption(im, ["物之微也"])
+
+
+def bez(p0, p1, p2, n=14):
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        x = (1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0]
+        y = (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]
+        pts.append((x, y))
+    return pts
+
+
+def s016(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((368, 172), (322, 232), (224, 296)), w=5.6, head=False)
+    ink(d, bez((392, 172), (438, 232), (536, 296)), w=5.6, head=False)
+    caption(im, ["別也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
-          7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014}
+          7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
+          15: s015, 16: s016}
 CN = "〇一二三四五六七八九"
 
 
@@ -378,6 +407,12 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    15: dict(key="小", py="xiǎo", xiang="一竖两点分张", jie="微",
+            tong="少 · 尐", note="先有界，才看得见大小；分在先，小在后",
+            concl="小者，非少之谓，乃分而后见之谓"),
+    16: dict(key="八", py="bā", xiang="两笔相背", jie="別",
+            tong="分 · 公 · 半 · 必", note="相背才是分，相向便是合",
+            concl="八者，分之动，非分之果"),
     14: dict(key="茻", py="mǎng", xiang="四屮相向", jie="极众",
              tong="莽 · 葬", note="厚到能藏、能埋、能没人迹",
              concl="始一终众，其序不乱"),
