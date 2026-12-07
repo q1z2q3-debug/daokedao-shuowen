@@ -18,7 +18,7 @@ KAI = "/usr/share/fonts/truetype/arphic/ukai.ttc"
 SERIF = "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc"
 
 # 上古字形的通行正字（页面上写正字，篆形另见正文）
-ZHENG = {"丄": "上", "丨": "丨", "屮": "屮", "艸": "艸", "蓐": "蓐", "茻": "茻", "玨": "珏"}
+ZHENG = {"𧮫": "腭", "丄": "上", "丨": "丨", "屮": "屮", "艸": "艸", "蓐": "蓐", "茻": "茻", "玨": "珏"}
 
 
 def dash_line(d, p0, p1, dash=14, gap=10, col=DASH, w=2):

@@ -675,6 +675,50 @@ def s044(im):
     caption(im, ["中有二編"])
 
 
+
+def s045(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for j, cy in enumerate((168, 232)):
+        for i, cx in enumerate((346, 414)):
+            ink(d, [(cx - 26, cy - 24), (cx + 26, cy - 24), (cx + 26, cy + 24), (cx - 26, cy + 24), (cx - 26, cy - 24)],
+                w=3.4, head=False)
+    ink(d, [(300, 286), (460, 286)], w=1.2, alpha=75, head=False)
+    caption(im, ["眾口也"])
+
+
+def s046(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(318, 236), (442, 236), (442, 296), (318, 296), (318, 236)], w=3.6, head=False)
+    ink(d, [(380, 226), (380, 296)], w=4.4, head=False)
+    ink(d, [(380, 244), (406, 260)], w=2.4, head=False)
+    ink(d, [(380, 276), (352, 292)], w=2.4, head=False)
+    ink(d, [(380, 226), (392, 212)], w=1.8, alpha=140, head=False)
+    caption(im, ["所以言也", "別味也"])
+
+
+def s047(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(300, 202), (460, 202)], w=4.6, head=False)
+    ink(d, [(380, 300), (380, 150)], w=5.2, head=False)
+    ink(d, [(380, 150), (364, 168)], w=2.6, head=False)
+    ink(d, [(380, 150), (396, 168)], w=1.8, alpha=150, head=False)
+    ink(d, [(316, 286), (444, 292)], w=1.2, alpha=70, head=False)
+    caption(im, ["犯也"])
+
+
+def s048(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    hw, hh, cy = 66, 50, 246
+    ink(d, [(380 - hw, cy + hh), (380 + hw, cy + hh)], w=4.0, head=False)
+    ink(d, [(380 + hw, cy + hh), (380 + hw, cy - hh)], w=4.0, head=False)
+    ink(d, [(380 + hw, cy - hh), (380 - hw, cy - hh)], w=4.0, head=False)
+    ink(d, [(380 - hw, cy - hh), (380 - hw, cy + hh)], w=4.0, head=False)
+    for i in range(4):
+        y = cy - hh + 12 + i * 12
+        ink(d, bez((380 - hw + 10, y), (380, y + 8), (380 + hw - 10, y)), w=1.8, alpha=160 - i * 22, head=False)
+    caption(im, ["口上阿也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -684,7 +728,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           29: s029, 30: s030, 31: s031, 32: s032,
           33: s033, 34: s034, 35: s035, 36: s036,
           37: s037, 38: s038, 39: s039, 40: s040,
-          41: s041, 42: s042, 43: s043, 44: s044}
+          41: s041, 42: s042, 43: s043, 44: s044,
+          45: s045, 46: s046, 47: s047, 48: s048}
 CN = "〇一二三四五六七八九"
 
 
@@ -759,6 +804,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    45: dict(key="㗊", py="jí", xiang="四口围方", jie="滿",
+            tong="器 · 囂 · 歰", note="四口齐开谁也听不清；读若戢，满而后收",
+            concl="㗊者，非声之盛，乃声之尽"),
+    46: dict(key="舌", py="shé", xiang="干入于口", jie="判",
+            tong="𦧇 · 舐", note="言与味同出一舌，都要细、都要准",
+            concl="舌者，非口之属，乃口之判"),
+    47: dict(key="干", py="gān", xiang="一竖破横", jie="犯",
+            tong="𢆉", note="入是自上容受，反入是自下冲撞；方向一反，义就反",
+            concl="干者，非兵之谓，乃自下犯上之谓"),
+    48: dict(key="𧮫", py="jué", xiang="口上纹理", jie="理",
+            tong="（单文部，无属文）", note="一片上腭也有纹，有纹就可别、可名、可立部",
+            concl="细者，非不足道，乃道之所存"),
     41: dict(key="疋", py="shū", xiang="腓肠加止", jie="别形",
             tong="𤴓 · 疏", note="同是一足，取景不同，部就不同",
             concl="部者，以形分，不以义分"),
