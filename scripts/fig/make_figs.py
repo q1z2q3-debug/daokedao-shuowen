@@ -967,8 +967,8 @@ def s069(im):
     for i, x in enumerate((366, 380, 396)):
         ink(d, bez((x, 330), (x - 7, 300), (x + 5, 276)), w=2.0, alpha=150, head=True)
     # 手：自上按下，治食
-    _hand_down(d, 352, 158, 0.92, 1, spread=5)
-    _hand_down(d, 408, 158, 0.92, -1, spread=5)
+    _hand(d, 348, 200, 0.86, 1, spread=5)
+    _hand(d, 412, 200, 0.86, -1, spread=5)
     # 侧：薪木
     ink(d, bez((462, 316), (492, 268), (486, 222)), w=2.6, alpha=140, head=False)
     ink(d, [(476, 288), (500, 274)], w=1.8, alpha=110, head=False)
