@@ -42,7 +42,7 @@ def build(no, ch, py=""):
     dash_line(d, (m, cy), (S - m, cy))
     dash_line(d, (cx, m), (cx, S - m))
     ch0 = ZHENG.get(ch, ch)
-    GLYPH = {"㓞": "qia.png", "𠦒": "pan2.png", "𢆶": "you2.png", "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png",
+    GLYPH = {"沝": "shui2.png","㓞": "qia.png", "𠦒": "pan2.png", "𢆶": "you2.png", "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png",
          "𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𧮫": "kuo.png", "𠦃": "sa.png", "䇂": "qian.png",
              "菐": "bo.png", "𠬞": "gong.png", "𠬜": "pan.png",
              "䢅": "chen.png", "䰜": "li2.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}

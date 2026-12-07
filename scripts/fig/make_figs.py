@@ -4356,6 +4356,163 @@ def s403(im):
     caption(im, ["丈夫也 一以象簪"])
 
 
+def _big(d, cx, cy, a=184, k=1.0):
+    """简笔大形（正面人形张臂），cy 为胯点。"""
+    ink(d, [(cx, cy - 76 * k), (cx, cy)], w=2.0, alpha=a, head=False)
+    ink(d, bez((cx, cy - 56 * k), (cx - 26 * k, cy - 40 * k), (cx - 38 * k, cy - 28 * k)), w=1.9, alpha=a - 4, head=False)
+    ink(d, bez((cx, cy - 56 * k), (cx + 26 * k, cy - 40 * k), (cx + 38 * k, cy - 28 * k)), w=1.9, alpha=a - 4, head=False)
+    ink(d, bez((cx, cy), (cx - 20 * k, cy + 30 * k), (cx - 30 * k, cy + 46 * k)), w=1.8, alpha=a - 8, head=False)
+    ink(d, bez((cx, cy), (cx + 20 * k, cy + 30 * k), (cx + 30 * k, cy + 46 * k)), w=1.8, alpha=a - 8, head=False)
+
+def s404(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _big(d, 384, 272, a=184, k=0.92)
+    ink(d, [(336, 322), (432, 322)], w=2.0, alpha=172, head=False)
+    caption(im, ["住也 从大立一之上"])
+
+def s405(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _big(d, 344, 286, a=176, k=0.78)
+    _big(d, 424, 286, a=176, k=0.78)
+    ink(d, [(298, 338), (470, 338)], w=1.7, alpha=162, head=False)
+    caption(im, ["併也 从二立"])
+
+def s406(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 头骨之顶，中留未合之隙
+    ink(d, bez((352, 316), (352, 240), (384, 222)), w=1.9, alpha=180, head=False)
+    ink(d, bez((416, 316), (416, 240), (384, 222)), w=1.9, alpha=180, head=False)
+    ink(d, [(340, 320), (428, 320)], w=1.8, alpha=172, head=False)
+    ink(d, bez((336, 244), (356, 230), (372, 232)), w=1.7, alpha=164, head=False)
+    ink(d, bez((432, 244), (412, 230), (396, 232)), w=1.7, alpha=164, head=False)
+    ell(d, 384, 236, 3, 8, w=1.6, alpha=150)
+    caption(im, ["頭會 匘蓋也 象形"])
+
+def _xin(d, cx, cy, s=1.0, a=184):
+    # 心形：左右二弧抱中一点
+    ink(d, bez((cx - 22 * s, cy - 16 * s), (cx - 30 * s, cy + 6 * s), (cx - 8 * s, cy + 18 * s)), w=1.8, alpha=a, head=False)
+    ink(d, bez((cx + 22 * s, cy - 16 * s), (cx + 30 * s, cy + 6 * s), (cx + 8 * s, cy + 18 * s)), w=1.8, alpha=a, head=False)
+    ink(d, bez((cx - 22 * s, cy - 16 * s), (cx, cy - 26 * s), (cx + 22 * s, cy - 16 * s)), w=1.7, alpha=a - 6, head=False)
+    ink(d, [(cx, cy - 14 * s), (cx, cy + 12 * s)], w=1.5, alpha=a - 10, head=False)
+
+def s407(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((356, 264), (356, 222), (384, 208)), w=1.8, alpha=178, head=False)
+    ink(d, bez((412, 264), (412, 222), (384, 208)), w=1.8, alpha=178, head=False)
+    ink(d, [(350, 268), (418, 268)], w=1.7, alpha=170, head=False)
+    _xin(d, 384, 312, s=1.2, a=186)
+    caption(im, ["容也 从心 囟聲"])
+
+
+def s408(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _xin(d, 384, 300, s=1.5, a=188)
+    ell(d, 384, 300, 3, 5, w=1.6, alpha=170)
+    caption(im, ["人心 土藏 象形"])
+
+
+def s409(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _xin(d, 384, 236, s=0.9, a=178)
+    _xin(d, 350, 316, s=0.9, a=178)
+    _xin(d, 418, 316, s=0.9, a=178)
+    caption(im, ["心疑也 从三心"])
+
+def _water(d, cx, cy, k=1.0, a=184, flip=False):
+    sgn = -1 if flip else 1
+    ink(d, bez((cx - 4 * k, cy - 62 * k), (cx + 16 * k, cy - 30 * k), (cx + 2 * k, cy)), w=1.9, alpha=a, head=False)
+    ink(d, bez((cx + 2 * k, cy), (cx - 12 * k, cy + 30 * k), (cx - 2 * k, cy + 62 * k)), w=1.9, alpha=a, head=False)
+    for y in (-48, -18, 14, 44):
+        x0 = cx - 18 * k + sgn * 4
+        ink(d, bez((x0, cy + y * k), (x0 - 10 * k + sgn * 4, cy + (y + 6) * k), (x0 - 4 * k + sgn * 4, cy + (y + 15) * k)), w=1.6, alpha=a - 14, head=False)
+
+def s410(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _water(d, 392, 256, k=1.0, a=186)
+    caption(im, ["準也 北方之行 象眾水並流"])
+
+def s411(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _water(d, 356, 262, k=0.82, a=178)
+    _water(d, 412, 262, k=0.82, a=178)
+    caption(im, ["二水也"])
+
+def s412(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _water(d, 330, 264, k=0.82, a=176)
+    ink(d, bez((378, 312), (416, 300), (454, 300)), w=1.8, alpha=170, head=False)
+    ink(d, [(392, 218), (392, 300)], w=2.0, alpha=182, head=False)
+    ell(d, 392, 208, 8, 8, w=1.7, alpha=180)
+    ink(d, bez((392, 232), (372, 246), (362, 256)), w=1.6, alpha=174, head=False)
+    ink(d, bez((392, 232), (412, 246), (422, 256)), w=1.6, alpha=174, head=False)
+    ink(d, bez((392, 300), (382, 290), (376, 300)), w=1.5, alpha=166, head=False)
+    ink(d, bez((392, 300), (402, 290), (408, 300)), w=1.5, alpha=166, head=False)
+    caption(im, ["水厓 頻蹙不前而止"])
+
+
+def s413(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, y in enumerate((232, 268, 304)):
+        w0 = 11 - i
+        ink(d, bez((384 - w0, y), (382, y + 9), (384 + w0, y)), w=1.7, alpha=182 - i * 6, head=False)
+        ink(d, bez((384 + w0, y), (386, y - 9), (384 - w0, y)), w=1.5, alpha=166 - i * 6, head=False)
+    ink(d, [(352, 322), (420, 322)], w=1.5, alpha=152, head=False)
+    caption(im, ["水小流也"])
+
+
+def s414(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x in (356, 384, 412):
+        ink(d, bez((x, 226), (x + 4, 270), (x, 314)), w=1.8, alpha=178, head=False)
+    ink(d, [(344, 220), (424, 220)], w=1.5, alpha=160, head=False)
+    ink(d, [(340, 320), (428, 320)], w=1.5, alpha=160, head=False)
+    caption(im, ["水流澮澮也 方百里為巜"])
+
+def s415(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, x in enumerate((356, 384, 412)):
+        ink(d, bez((x, 214), (x + 6, 260), (x, 316)), w=1.9, alpha=184 - i * 4, head=False)
+    caption(im, ["貫穿通流水也"])
+
+def s416(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((354, 318), (354, 268), (384, 250)), w=1.8, alpha=178, head=False)
+    ink(d, bez((414, 318), (414, 268), (384, 250)), w=1.8, alpha=178, head=False)
+    ink(d, [(344, 322), (424, 322)], w=1.6, alpha=168, head=False)
+    for x in (368, 384, 400):
+        ink(d, bez((x, 248), (x + 3, 282), (x, 316)), w=1.6, alpha=172, head=False)
+    caption(im, ["水原也 象水流出成川形"])
+
+def s417(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx in (352, 384, 416):
+        ink(d, bez((cx - 14, 310), (cx - 14, 276), (cx, 264)), w=1.5, alpha=172, head=False)
+        ink(d, bez((cx + 14, 310), (cx + 14, 276), (cx, 264)), w=1.5, alpha=172, head=False)
+        ink(d, bez((cx, 264), (cx + 3, 292), (cx, 316)), w=1.5, alpha=176, head=False)
+    caption(im, ["三泉也 闕"])
+
+def s418(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _water(d, 384, 262, k=1.08, a=186)
+    caption(im, ["長也 象水巠理之長"])
+
+
+def s419(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _water(d, 384, 258, k=1.05, a=182, flip=True)
+    caption(im, ["水之衺流別也 从反永"])
+
+def s420(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 两山夹水，水自口出
+    ink(d, bez((338, 322), (348, 250), (376, 226)), w=1.7, alpha=164, head=False)
+    ink(d, bez((430, 322), (420, 250), (392, 226)), w=1.7, alpha=164, head=False)
+    for x in (372, 384, 396):
+        ink(d, bez((x, 240), (x + 3, 278), (x, 316)), w=1.7, alpha=180, head=False)
+    ink(d, [(330, 326), (438, 326)], w=1.5, alpha=152, head=False)
+    caption(im, ["泉出通川為谷"])
+
+
 SCENES = {
 
 
@@ -4426,7 +4583,10 @@ SCENES = {
           382: s382, 383: s383, 384: s384, 385: s385, 386: s386,
           387: s387, 388: s388, 389: s389, 390: s390, 391: s391, 392: s392, 393: s393,
           394: s394, 395: s395, 396: s396, 397: s397, 398: s398, 399: s399, 400: s400,
-          401: s401, 402: s402, 403: s403}
+          401: s401, 402: s402, 403: s403,
+          404: s404, 405: s405, 406: s406, 407: s407, 408: s408, 409: s409,
+          410: s410, 411: s411, 412: s412, 413: s413, 414: s414, 415: s415,
+          416: s416, 417: s417, 418: s418, 419: s419, 420: s420}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
@@ -5442,6 +5602,43 @@ FIG2.update({
           note="大部重出此课：前课写其形，此课写其在天地之间——上天下地，人立其中，故曰人亦大", concl="大者，非形之謂，乃三才之中"),
 403: dict(key="夫", py="fū", xiang="大而加簪", jie="成", tong="（不列屬字）",
           note="丈夫也：一以象簪，冠而后簪，人二十而冠——夫者，成人之谓", concl="夫者，非男之謂，乃冠而成人"),
+})
+
+FIG2.update({
+404: dict(key="立", py="lì", xiang="大在一上", jie="住", tong="端 · 竢 · 竦",
+          note="住也：人立于地上，故立非「起」之对，是「住」之实——一立，则有其位", concl="立者，非起之謂，乃住"),
+405: dict(key="竝", py="bìng", xiang="二立相并", jie="併", tong="（不列屬字）",
+          note="併也：二立并而不倚，故「并」非合而为一，是「两存而并行」", concl="竝者，非合之謂，乃併"),
+406: dict(key="囟", py="xìn", xiang="头骨之顶未合", jie="通", tong="（不列屬字）",
+          note="头会脑盖：婴儿颅顶未合，故囟为「未合之处」——人身唯一留隙之地", concl="囟者，非頂之謂，乃頭會匘蓋"),
+407: dict(key="思", py="sī", xiang="囟在心之上", jie="容", tong="慮",
+          note="容也：思不在脑而在心，囟在上为通，心在下为受——通而后能容", concl="思者，非想之謂，乃容"),
+408: dict(key="心", py="xīn", xiang="心之形", jie="藏", tong="性 · 情 · 志 · 忠",
+          note="人心土藏：心居身之中，为一身之主；主者不显，而后百骸听命", concl="心者，非思之謂，乃一身之藏"),
+409: dict(key="惢", py="suǒ", xiang="三心相叠", jie="疑", tong="（不列屬字）",
+          note="心疑也：一心为心，三心为疑——多心则疑，此会意之最直者", concl="惢者，非心之謂，乃心疑"),
+410: dict(key="水", py="shuǐ", xiang="众水并流", jie="準", tong="河 · 江 · 海 · 決",
+          note="準也：水取其平，平则可为准；北方之行，中有微阳之气", concl="水者，非流之謂，乃準"),
+411: dict(key="沝", py="zhuǐ", xiang="二水并流", jie="二", tong="（不列屬字）",
+          note="二水也：一水为水，二水为沝——许书以「重」立形，此与炎、焱同法", concl="沝者，非水之謂，乃二水"),
+412: dict(key="瀕", py="bīn", xiang="水厓人止", jie="附", tong="（不列屬字）",
+          note="水厓，人所宾附：人至水边而止，故濒为「将及未及」之地", concl="瀕者，非岸之謂，乃水厓人所附"),
+413: dict(key="𡿨", py="quǎn", xiang="小流涓涓", jie="涓", tong="（不列屬字）",
+          note="水小流也：一细流屈曲而下，是沟洫之始，亦即畎之本", concl="𡿨者，非流之謂，乃水小流"),
+414: dict(key="巜", py="kuài", xiang="田間三沟", jie="澮", tong="（不列屬字）",
+          note="水流浍浍：𡿨小而巜大，同一水之二态；因以名井田之制", concl="巜者，非溝之謂，乃水流澮澮"),
+415: dict(key="川", py="chuān", xiang="三流貫通", jie="貫", tong="州",
+          note="贯穿通流水也：川者非水之名，是水之「通」——三流并列而相贯", concl="川者，非水之謂，乃貫穿通流"),
+416: dict(key="泉", py="quán", xiang="水自穴出", jie="原", tong="（不列屬字）",
+          note="水原也：泉为水之始，出而后成川——源者不择地，择其出", concl="泉者，非水之謂，乃水原"),
+417: dict(key="灥", py="xún", xiang="三泉并出", jie="聚", tong="（不列屬字）",
+          note="三泉也：一泉为泉，三泉为灥——水之始而众，故其字重", concl="灥者，非泉之謂，乃三泉"),
+418: dict(key="永", py="yǒng", xiang="水理之长", jie="長", tong="羕",
+          note="长也：永取水之经理绵长，故永非久之名，是水之「不尽」", concl="永者，非久之謂，乃水理之長"),
+419: dict(key="𠂢", py="pài", xiang="反永之流", jie="別", tong="（不列屬字）",
+          note="水之衺流别也：反永则斜出，斜出则别派——一反之，义即由「长」转为「分」", concl="𠂢者，非流之謂，乃水之衺流別"),
+420: dict(key="谷", py="gǔ", xiang="两山夹水", jie="通", tong="谿 · 壑",
+          note="泉出通川为谷：谷非山之凹，是水之能「出」；两山之间，水得一路而通", concl="谷者，非山之謂，乃泉出通川"),
 })
 
 

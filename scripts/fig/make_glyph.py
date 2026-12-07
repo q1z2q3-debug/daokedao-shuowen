@@ -69,6 +69,7 @@ def build():
     build_si2()
     build_yi3()
     build_zhi3()
+    build_shui2()
 
 
 def build_kuo():
@@ -770,6 +771,23 @@ def build_zhi3():
     im.save(os.path.join(OUT, "zhi3.png"), optimize=True)
     print("glyph zhi3.png saved")
 
+
+
+def build_shui2():
+    """沝：二水并流——篆意二水相并，宋体误作「林」故造。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    for cx in (120, 280):
+        pts = [(cx * k, 82 * k), ((cx + 20) * k, 152 * k),
+               ((cx - 6) * k, 226 * k), ((cx + 12) * k, 322 * k)]
+        d.line(pts, fill=INK, width=int(13 * k), joint="curve")
+        # 傍出之二点
+        d.line([((cx + 40) * k, 116 * k), ((cx + 30) * k, 168 * k)], fill=INK, width=int(10 * k))
+        d.line([((cx - 36) * k, 214 * k), ((cx - 26) * k, 264 * k)], fill=INK, width=int(10 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "shui2.png"), optimize=True)
+    print("glyph shui2.png saved")
 
 if __name__ == "__main__":
     build()
