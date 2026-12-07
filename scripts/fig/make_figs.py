@@ -2372,6 +2372,162 @@ def s216(im):
     caption(im, ["艸葉也"])
 
 
+def s217(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(342, 214), (424, 210)], w=2.6, head=False)
+    for i, x in enumerate((404, 424, 444)):
+        ink(d, bez((x, 216), (x + 4, 244), (x + 10 - i * 3, 268 + i * 6)), w=2.0, alpha=195 - i * 22, head=False)
+    ink(d, [(342, 214), (330, 240)], w=2.0, alpha=180, head=False)
+    caption(im, ["艸木華葉𠂹"])
+
+
+def s218(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(342, 262), (424, 258)], w=2.6, head=False)
+    for i, x in enumerate((406, 426, 444)):
+        ink(d, bez((x, 258), (x + 2, 230), (x + 8 - i * 3, 206 - i * 6)), w=2.0, alpha=195 - i * 22, head=False)
+    ink(d, [(342, 262), (330, 240)], w=2.0, alpha=180, head=False)
+    caption(im, ["艸木華葉𠌶"])
+
+
+def s219(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 296), (382, 250)], w=2.4, head=False)
+    ink(d, [(382, 276), (356, 264)], w=1.9, alpha=180, head=False)
+    ink(d, [(382, 276), (408, 264)], w=1.9, alpha=180, head=False)
+    for i, (dx, dy) in enumerate(((-22, 0), (0, -16), (22, 0), (10, 8), (-10, 8))):
+        ink(d, bez((382 + dx * 0.4, 250), (382 + dx * 0.8, 250 + dy * 0.6), (382 + dx, 250 + dy)), w=1.9, alpha=190, head=False)
+    caption(im, ["榮也"])
+
+
+def s220(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 296), (382, 216)], w=2.8, head=False)
+    ink(d, bez((382, 216), (376, 202), (356, 204)), w=2.6, head=False)
+    ink(d, [(356, 204), (348, 216)], w=1.9, alpha=180, head=False)
+    caption(im, ["木之曲頭"])
+
+
+def s221(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(360, 288), (360, 210)], w=2.4, head=False)
+    ink(d, bez((360, 210), (356, 198), (338, 200)), w=2.2, head=False)
+    ink(d, [(392, 210), (416, 288)], w=2.2, head=False)
+    ink(d, [(392, 210), (378, 226)], w=1.7, alpha=170, head=False)
+    ink(d, [(362, 264), (374, 264), (374, 276), (362, 276), (362, 264)], w=1.5, alpha=150, head=False)
+    caption(im, ["留止也"])
+
+
+def s222(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(326, 274), (438, 270)], w=2.6, head=False)
+    for x in (356, 386, 416):
+        ink(d, bez((x, 268), (x - 14, 246), (x, 236)), w=1.9, alpha=190, head=False)
+        ink(d, bez((x, 268), (x + 14, 246), (x, 236)), w=1.9, alpha=190, head=False)
+        ink(d, [(x, 268), (x, 256)], w=1.5, alpha=160, head=False)
+    caption(im, ["鳥在木上曰巢"])
+
+
+def s223(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 190), (382, 292)], w=2.8, head=False)
+    ink(d, [(382, 236), (404, 236)], w=2.2, head=False)
+    for i, (y, r) in enumerate(((252, 3.2), (272, 2.6), (288, 2.0))):
+        ink(d, [(406, y), (406 + r * 2, y)], w=r * 2, alpha=200 - i * 20, head=False)
+    caption(im, ["木汁"])
+
+
+def s224(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 196), (382, 292)], w=2.6, head=False)
+    ell(d, 382, 244, 46, 62, w=2.4)
+    caption(im, ["縛也"])
+
+
+def s225(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((340, 216), (382, 234), (424, 216)), w=2.4, head=False)
+    ink(d, bez((340, 216), (382, 258), (424, 216)), w=2.4, head=False)
+    ink(d, bez((340, 290), (382, 272), (424, 290)), w=2.4, head=False)
+    ink(d, [(332, 214), (348, 214)], w=2.2, head=False)
+    ink(d, [(416, 214), (432, 214)], w=2.2, head=False)
+    ink(d, [(332, 292), (348, 292)], w=2.2, head=False)
+    ink(d, [(416, 292), (432, 292)], w=2.2, head=False)
+    caption(im, ["橐也"])
+
+
+def s226(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 382, 250, 66, 58, w=2.8)
+    caption(im, ["回也"])
+
+
+def s227(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 240), (352, 296), (412, 296), (412, 240), (352, 240)], w=2.2, head=False)
+    ink(d, [(364, 258), (400, 258)], w=1.8, alpha=185, head=False)
+    ink(d, [(352, 296), (342, 312)], w=1.8, alpha=170, head=False)
+    ink(d, [(412, 296), (422, 312)], w=1.8, alpha=170, head=False)
+    ink(d, [(366, 200), (366, 226), (398, 226), (398, 200), (366, 200)], w=2.0, head=False)
+    caption(im, ["物數也"])
+
+
+def s228(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((382, 208), (346, 236), (346, 282)), w=2.2, head=False)
+    ink(d, bez((382, 208), (418, 236), (418, 282)), w=2.2, head=False)
+    ink(d, [(346, 282), (418, 282)], w=2.4, head=False)
+    ink(d, [(362, 236), (402, 236)], w=1.8, alpha=185, head=False)
+    ink(d, [(366, 256), (398, 256)], w=1.8, alpha=185, head=False)
+    ink(d, [(352, 284), (344, 306)], w=1.9, head=False)
+    ink(d, [(412, 284), (420, 306)], w=1.9, head=False)
+    caption(im, ["海介蟲也"])
+
+
+def s229(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 382, 226, 46, 36, w=2.4)
+    ink(d, [(370, 268), (370, 286), (396, 286)], w=2.2, head=False)
+    ink(d, [(360, 288), (404, 288)], w=2.2, head=False)
+    ink(d, [(354, 264), (368, 276)], w=1.8, alpha=170, head=False)
+    caption(im, ["國也"])
+
+
+def s230(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x in (330, 414):
+        ink(d, [(x, 208), (x + 44, 208), (x + 44, 256), (x, 256), (x, 208)], w=2.2, head=False)
+        ink(d, [(x + 14, 266), (x + 14, 282), (x + 32, 282)], w=1.8, alpha=170, head=False)
+    caption(im, ["鄰道也"])
+
+
+def s231(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 382, 250, 60, 58, w=2.8)
+    ink(d, [(352, 250), (412, 250)], w=2.2, head=False)
+    caption(im, ["實也"])
+
+
+def s232(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(326, 292), (438, 292)], w=2.8, head=False)
+    ell(d, 382, 244, 44, 42, w=2.6)
+    ink(d, [(360, 244), (404, 244)], w=2.0, head=False)
+    caption(im, ["明也"])
+
+
+def s233(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(326, 300), (438, 300)], w=2.6, head=False)
+    ell(d, 382, 258, 38, 36, w=2.4)
+    ink(d, [(360, 258), (404, 258)], w=1.8, head=False)
+    for i in range(3):
+        ink(d, [(354 - i * 8, 238 - i * 12), (368 - i * 6, 226 - i * 12)], w=1.8, alpha=170 - i * 25, head=False)
+        ink(d, [(410 + i * 8, 238 - i * 12), (396 + i * 6, 226 - i * 12)], w=1.8, alpha=170 - i * 25, head=False)
+    ink(d, [(382, 216), (382, 190)], w=1.8, alpha=160, head=False)
+    caption(im, ["日始出光倝倝"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -2402,7 +2558,9 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           188: s188, 189: s189, 190: s190, 191: s191, 192: s192, 193: s193,
           194: s194, 195: s195, 196: s196, 197: s197, 198: s198, 199: s199, 200: s200, 201: s201, 202: s202, 203: s203, 204: s204,
           205: s205, 206: s206, 207: s207, 208: s208, 209: s209, 210: s210,
-          211: s211, 212: s212, 213: s213, 214: s214, 215: s215, 216: s216}
+          211: s211, 212: s212, 213: s213, 214: s214, 215: s215, 216: s216, 217: s217, 218: s218, 219: s219, 220: s220, 221: s221,
+          222: s222, 223: s223, 224: s224, 225: s225, 226: s226, 227: s227,
+          228: s228, 229: s229, 230: s230, 231: s231, 232: s232, 233: s233}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png"}
 CN = "〇一二三四五六七八九"
@@ -3001,6 +3159,44 @@ FIG2.update({
           note="訓進不訓活：活是已生之態，進是方生之勢；生的證據是頂破了土", concl="生者，非活之謂，乃出土而進"),
 216: dict(key="乇", py="zhé", xiang="垂葉貫地", jie="葉", tong="託 · 托",
           note="一葉有穗有根有地，天地俱在一片葉裏；看葉而知根，是古人觀物的習慣", concl="乇者，非葉之謂，乃垂穗而根"),
+})
+
+
+FIG2.update({
+217: dict(key="𠂹", py="chuí", xiang="枝端葉下垂", jie="下", tong="（後作垂）",
+          note="枝不能承，因華實已重；垂者物之將成之相", concl="𠂹者，非垂之謂，乃華葉之下向"),
+218: dict(key="𠌶", py="huā", xiang="枝端葉上挑", jie="上", tong="華",
+          note="向上是力氣：須枝能承，葉乃張而華見；上不是姿態是支撐之果", concl="𠌶者，非華之謂，乃華葉之上出"),
+219: dict(key="華", py="huá", xiang="草上華張", jie="榮", tong="（後作花 · 华）",
+          note="花者一朵，華者一株之盛；華夏之稱正取此盛", concl="華者，非花之謂，乃榮之謂"),
+220: dict(key="𥝌", py="jī", xiang="木頂曲下", jie="止", tong="稽",
+          note="止不是意志是形勢：長到某處力盡勢窮，頭自曲而下垂", concl="𥝌者，非曲之謂，乃止不能上"),
+221: dict(key="稽", py="jī", xiang="曲頭加尤", jie="留", tong="（會計之所本）",
+          note="同一止，一為力盡，一為有心；不停則不見，不究則不知", concl="稽者，非留之謂，乃留而能考"),
+222: dict(key="巢", py="cháo", xiang="木上三鳥", jie="構", tong="窠（在穴）",
+          note="穴是天給的，巢是鳥做的；居者就地，構者聚材", concl="巢者，非居之謂，乃木上之居"),
+223: dict(key="桼", py="qī", xiang="木割汁下", jie="汁", tong="漆",
+          note="漆之得不靠人巧，靠樹肯給；割一次須待數年——用物及源最早的注腳", concl="桼者，非漆之謂，乃木之汁"),
+224: dict(key="束", py="shù", xiang="木在圍中", jie="約", tong="㯻 · 柬",
+          note="約不是減少，是使有界；一堆散木不可數，一束之木可數", concl="束者，非縛之謂，乃圍而約之"),
+225: dict(key="㯻", py="gǔn", xiang="兩端束、中腹鼓", jie="橐", tong="（捆 · 混）",
+          note="布無定形，束之則成形，形既成乃能受物", concl="㯻者，非囊之謂，乃束而後成"),
+226: dict(key="囗", py="wéi", xiang="一圈閉合", jie="回", tong="國 · 園 · 圈 · 囚",
+          note="一畫閉合即成內外，內外既分則有主客有守攻；分別只在有無門", concl="囗者，非圍之謂，乃回帀之形"),
+227: dict(key="員", py="yuán", xiang="貝上小口", jie="數", tong="（韵）",
+          note="能數清的東西才是物；數不是抽象，須有一個可數的單位", concl="員者，非數之謂，乃物數之定"),
+228: dict(key="貝", py="bèi", xiang="殼內二紋", jie="介", tong="財 · 貨 · 貴 · 賤 · 贈 · 賞",
+          note="難得、可數、不朽，三德俱備遂為財貨之祖；錢的樣子變了，字的根沒變", concl="貝者，非貨之謂，乃海介之蟲"),
+229: dict(key="邑", py="yì", xiang="城下一跪者", jie="制", tong="邦 · 都 · 鄙 · 郊 · 郵",
+          note="城非土堆，是授權之形；有節者為邑，無節者為野", concl="邑者，非城之謂，乃尊卑所居"),
+230: dict(key="𨛜", py="xiàng", xiang="二邑夾道", jie="鄰", tong="鄉 · 饗",
+          note="近者空間之短，鄰者有路可往；失其道則名存實亡", concl="𨛜者，非鄰之謂，乃二邑之道"),
+231: dict(key="日", py="rì", xiang="圓中一橫", jie="實", tong="旦 · 明 · 昌 · 時 · 早 · 昔",
+          note="萬物皆有虧，唯日不虧；以此為一切測量之基準", concl="日者，非光之謂，乃實而不虧"),
+232: dict(key="旦", py="dàn", xiang="日在地平上", jie="見", tong="倝",
+          note="日未上則不見，既上則見；界在日不在日，在地平", concl="旦者，非晨之謂，乃日見於地"),
+233: dict(key="倝", py="gàn", xiang="旦上光四射", jie="光", tong="乾 · 翰 · 韓",
+          note="一片光無法以單筆寫盡，故疊言倝倝；乾自此出，後為天之義", concl="倝者，非光之謂，乃始出之光"),
 })
 
 
