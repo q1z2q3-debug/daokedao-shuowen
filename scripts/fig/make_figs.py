@@ -5054,6 +5054,195 @@ def s471(im):
     caption(im, ["一名蝮 博三寸 首大如擘指 象其臥形"])
 
 
+def _snake(d, cx, cy, k=1.0, a=170, flip=False):
+    x = -1 if flip else 1
+    ink(d, bez((cx - 30*k*x, cy + 2*k), (cx - 6*k*x, cy - 12*k), (cx + 14*k*x, cy + 4*k)),
+        w=1.8, alpha=a, head=False)
+    ink(d, bez((cx + 14*k*x, cy + 4*k), (cx + 26*k*x, cy + 8*k), (cx + 30*k*x, cy - 6*k)),
+        w=1.6, alpha=a-4, head=False)
+    ink(d, [(cx - 30*k*x, cy + 2*k), (cx - 40*k*x, cy - 2*k)], w=1.6, alpha=a-6, head=False)
+    ell(d, cx - 33*k*x, cy + 1*k, 3.2*k, 2.6*k, w=1.2, alpha=a-10)
+
+
+def s472(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _snake(d, 368, 276, 1.0, 174)
+    _snake(d, 404, 276, 1.0, 168, flip=True)
+    ink(d, [(336, 306), (436, 306)], w=1.4, alpha=148, head=False)
+    caption(im, ["蟲之總名也 从二虫 讀若昆"])
+
+def s473(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _snake(d, 384, 246, 0.9, 174)
+    _snake(d, 366, 288, 0.9, 168, flip=True)
+    _snake(d, 402, 288, 0.9, 164)
+    ink(d, [(336, 310), (436, 310)], w=1.4, alpha=146, head=False)
+    caption(im, ["有足謂之蟲 無足謂之豸 从三虫"])
+
+def s474(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 凡：外框
+    ink(d, [(344, 236), (424, 236)], w=1.9, alpha=178, head=False)
+    ink(d, [(352, 236), (352, 320)], w=1.7, alpha=168, head=False)
+    ink(d, [(416, 236), (416, 320)], w=1.7, alpha=168, head=False)
+    ink(d, [(352, 320), (416, 320)], w=1.6, alpha=162, head=False)
+    # 中虫
+    ink(d, bez((368, 298), (382, 270), (398, 286)), w=1.6, alpha=172, head=False)
+    ink(d, bez((398, 286), (408, 296), (402, 308)), w=1.5, alpha=164, head=False)
+    ink(d, [(336, 336), (440, 336)], w=1.4, alpha=146, head=False)
+    caption(im, ["八風也 風動蟲生 故蟲八日而化"])
+
+def s475(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 蛇曲垂尾
+    ink(d, bez((340, 262), (372, 236), (404, 258)), w=2.0, alpha=180, head=False)
+    ink(d, bez((404, 258), (430, 276), (426, 306)), w=1.9, alpha=172, head=False)
+    ink(d, bez((426, 306), (404, 322), (386, 306)), w=1.6, alpha=162, head=False)
+    ink(d, [(340, 262), (330, 254)], w=1.5, alpha=156, head=False)
+    ell(d, 342, 268, 4, 3, w=1.2, alpha=148)
+    caption(im, ["虫也 象冤曲垂尾形 上古草居患它"])
+
+def s476(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 龟：背甲、头、四足、尾
+    ink(d, bez((352, 292), (384, 240), (416, 292)), w=2.0, alpha=182, head=False)
+    ink(d, bez((352, 292), (384, 318), (416, 292)), w=1.8, alpha=172, head=False)
+    ink(d, bez((366, 262), (384, 274), (402, 262)), w=1.4, alpha=156, head=False)
+    ink(d, [(424, 292), (438, 288)], w=1.6, alpha=158, head=False)
+    ell(d, 440, 286, 4, 3, w=1.2, alpha=150)
+    for x in (360, 378, 396, 412):
+        ink(d, [(x, 316), (x, 330)], w=1.4, alpha=152, head=False)
+    caption(im, ["舊也 外骨內肉者也 象足甲尾之形"])
+
+def s477(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 黽：蛙，大口鼓腹
+    ink(d, [(344, 250), (424, 250)], w=1.9, alpha=180, head=False)
+    ink(d, bez((344, 250), (352, 292), (368, 306)), w=1.8, alpha=172, head=False)
+    ink(d, bez((424, 250), (416, 292), (400, 306)), w=1.8, alpha=172, head=False)
+    ink(d, [(368, 306), (400, 306)], w=1.5, alpha=158, head=False)
+    for x in (352, 384, 416):
+        ink(d, [(x, 306), (x - 6, 330)], w=1.4, alpha=150, head=False)
+    ink(d, [(372, 274), (372, 292)], w=1.3, alpha=146, head=False)
+    ink(d, [(396, 274), (396, 292)], w=1.3, alpha=146, head=False)
+    caption(im, ["鼃黽也 象形 黽頭與它頭同"])
+
+def s478(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx, cy in ((366, 288), (402, 288)):
+        ink(d, bez((cx - 12, cy), (cx, cy - 20), (cx + 12, cy)), w=1.7, alpha=172, head=False)
+        ink(d, bez((cx - 12, cy), (cx, cy + 20), (cx + 12, cy)), w=1.7, alpha=168, head=False)
+    ink(d, [(336, 320), (436, 320)], w=1.4, alpha=146, head=False)
+    caption(im, ["凡物無乳者卵生 象形"])
+
+def s479(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(344, 262), (424, 262)], w=2.0, alpha=182, head=False)
+    ink(d, [(344, 302), (424, 302)], w=2.0, alpha=182, head=False)
+    caption(im, ["地之數也 从偶一"])
+
+def s480(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(344, 306), (424, 306)], w=2.0, alpha=182, head=False)
+    ink(d, [(344, 268), (424, 268)], w=1.8, alpha=174, head=False)
+    ink(d, [(384, 268), (384, 250)], w=1.7, alpha=168, head=False)
+    ink(d, [(384, 250), (372, 240)], w=1.4, alpha=152, head=False)
+    ink(d, [(384, 250), (396, 240)], w=1.4, alpha=152, head=False)
+    caption(im, ["地之吐生萬物者也 二象地之下地之中"])
+
+def s481(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cy, sc in ((318, 1.0), (278, 0.8), (244, 0.6)):
+        w2 = 44 * sc
+        ink(d, [(384 - w2, cy), (384 + w2, cy)], w=1.9, alpha=178, head=False)
+        ink(d, [(384 - w2, cy - 18 * sc), (384 + w2, cy - 18 * sc)], w=1.6, alpha=164, head=False)
+        ink(d, [(384 - w2 + 8, cy - 18 * sc), (384 - w2 + 8, cy)], w=1.4, alpha=152, head=False)
+    caption(im, ["土高也 从三土"])
+
+def s482(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(348, 300), (420, 300)], w=1.9, alpha=178, head=False)
+    ink(d, bez((352, 300), (384, 268), (416, 300)), w=1.8, alpha=170, head=False)
+    ink(d, [(384, 268), (384, 246)], w=1.5, alpha=158, head=False)
+    ink(d, [(348, 308), (420, 308)], w=1.5, alpha=150, head=False)
+    ink(d, [(370, 250), (398, 250)], w=1.4, alpha=152, head=False)
+    caption(im, ["黏土也 从土从黃省"])
+
+def s483(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 田
+    ink(d, [(348, 244), (420, 244)], w=1.7, alpha=170, head=False)
+    ink(d, [(348, 244), (348, 296)], w=1.7, alpha=170, head=False)
+    ink(d, [(420, 244), (420, 296)], w=1.7, alpha=170, head=False)
+    ink(d, [(348, 296), (420, 296)], w=1.7, alpha=170, head=False)
+    ink(d, [(384, 244), (384, 296)], w=1.5, alpha=160, head=False)
+    ink(d, [(348, 270), (420, 270)], w=1.5, alpha=160, head=False)
+    # 土
+    ink(d, [(348, 334), (420, 334)], w=1.9, alpha=178, head=False)
+    ink(d, [(384, 334), (384, 308)], w=1.6, alpha=162, head=False)
+    ink(d, [(368, 314), (400, 314)], w=1.4, alpha=152, head=False)
+    caption(im, ["居也 从田从土"])
+
+def s484(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 238), (428, 238)], w=1.9, alpha=178, head=False)
+    ink(d, [(340, 316), (428, 316)], w=1.9, alpha=178, head=False)
+    ink(d, [(340, 238), (340, 316)], w=1.9, alpha=178, head=False)
+    ink(d, [(428, 238), (428, 316)], w=1.9, alpha=178, head=False)
+    ink(d, [(384, 238), (384, 316)], w=1.6, alpha=164, head=False)
+    ink(d, [(340, 277), (428, 277)], w=1.6, alpha=164, head=False)
+    caption(im, ["陳也 樹穀曰田 象四囗十 阡陌之制"])
+
+def s485(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x0 in (336, 392):
+        ink(d, [(x0, 252), (x0 + 44, 252)], w=1.7, alpha=172, head=False)
+        ink(d, [(x0, 252), (x0, 304)], w=1.7, alpha=172, head=False)
+        ink(d, [(x0 + 44, 252), (x0 + 44, 304)], w=1.7, alpha=172, head=False)
+        ink(d, [(x0, 304), (x0 + 44, 304)], w=1.7, alpha=172, head=False)
+        ink(d, [(x0 + 22, 252), (x0 + 22, 304)], w=1.4, alpha=158, head=False)
+        ink(d, [(x0, 278), (x0 + 44, 278)], w=1.4, alpha=158, head=False)
+    caption(im, ["比田也 从二田"])
+
+def s486(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 田
+    ink(d, [(348, 268), (420, 268)], w=1.7, alpha=172, head=False)
+    ink(d, [(348, 332), (420, 332)], w=1.7, alpha=172, head=False)
+    ink(d, [(348, 268), (348, 332)], w=1.7, alpha=172, head=False)
+    ink(d, [(420, 268), (420, 332)], w=1.7, alpha=172, head=False)
+    ink(d, [(384, 268), (384, 332)], w=1.4, alpha=158, head=False)
+    ink(d, [(348, 300), (420, 300)], w=1.4, alpha=158, head=False)
+    # 炗：光上出
+    ink(d, [(384, 268), (384, 240)], w=1.5, alpha=160, head=False)
+    ink(d, [(384, 240), (366, 226)], w=1.4, alpha=152, head=False)
+    ink(d, [(384, 240), (402, 226)], w=1.4, alpha=152, head=False)
+    ink(d, [(384, 226), (384, 214)], w=1.4, alpha=152, head=False)
+    caption(im, ["地之色也 从田从炗 炗亦聲"])
+
+def s487(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 244), (412, 244)], w=1.7, alpha=172, head=False)
+    ink(d, [(340, 296), (412, 296)], w=1.7, alpha=172, head=False)
+    ink(d, [(340, 244), (340, 296)], w=1.7, alpha=172, head=False)
+    ink(d, [(412, 244), (412, 296)], w=1.7, alpha=172, head=False)
+    ink(d, [(376, 244), (376, 296)], w=1.4, alpha=158, head=False)
+    ink(d, [(340, 270), (412, 270)], w=1.4, alpha=158, head=False)
+    # 力：筋形
+    ink(d, bez((420, 240), (422, 288), (406, 314)), w=1.9, alpha=176, head=False)
+    ink(d, bez((406, 314), (418, 322), (432, 306)), w=1.7, alpha=166, head=False)
+    ink(d, [(420, 240), (412, 232)], w=1.4, alpha=152, head=False)
+    caption(im, ["丈夫也 从田从力 言男用力於田也"])
+
+def s488(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((360, 236), (374, 288), (402, 314)), w=2.1, alpha=182, head=False)
+    ink(d, bez((402, 314), (420, 326), (438, 306)), w=1.9, alpha=174, head=False)
+    ink(d, [(360, 236), (350, 226)], w=1.5, alpha=158, head=False)
+    ink(d, [(336, 340), (444, 340)], w=1.4, alpha=146, head=False)
+    caption(im, ["筋也 象人筋之形 治功曰力 能圉大災"])
+
+
 SCENES = {
 
 
@@ -5136,7 +5325,10 @@ SCENES = {
           450: s450, 451: s451, 452: s452, 453: s453, 454: s454,
           455: s455, 456: s456, 457: s457, 458: s458, 459: s459, 460: s460,
           461: s461, 462: s462, 463: s463, 464: s464, 465: s465, 466: s466,
-          467: s467, 468: s468, 469: s469, 470: s470, 471: s471}
+          467: s467, 468: s468, 469: s469, 470: s470, 471: s471,
+          472: s472, 473: s473, 474: s474, 475: s475, 476: s476, 477: s477,
+          478: s478, 479: s479, 480: s480, 481: s481, 482: s482, 483: s483,
+          484: s484, 485: s485, 486: s486, 487: s487, 488: s488}
 GLYPH_IMG = {"𩔞": "yi5.png", "𡐦": "duo2.png", "𠄒": "chui3.png","𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
@@ -6300,6 +6492,43 @@ FIG2.update({
           note="捕鸟毕也，象丝网上下其竿柄：一网一柄，是「率」之初形——今之「率领」，从「持网而驱」来", concl="率者，非循之謂，乃捕鳥畢"),
 471: dict(key="虫", py="huǐ", xiang="蝮蛇卧曲", jie="蝮", tong="（部屬最眾）",
           note="一名蝮，博三寸，首大如擘指，象其卧形：虫为蛇之古文，非今之「昆虫」——一字之义，历千年而移", concl="虫者，非蟲之謂，乃蝮"),
+})
+
+FIG2.update({
+472: dict(key="䖵", py="kūn", xiang="二虫并", jie="蟲", tong="（不列屬字）",
+          note="虫之总名也，从二虫：一虫为蝮，二虫为总名——数一加，义一扩，此「叠形为总」之法", concl="䖵者，非二之謂，乃蟲之總名"),
+473: dict(key="蟲", py="chóng", xiang="三虫", jie="有足", tong="（部屬眾）",
+          note="有足谓之虫，无足谓之豸：许慎以「足」界二部，不以大小、不以飞爬——一界划得极准", concl="蟲者，非小之謂，乃有足之稱"),
+474: dict(key="風", py="fēng", xiang="凡中有虫", jie="八風", tong="（部屬數）",
+          note="风动虫生，故虫八日而化：以「虫八日化」说风从虫之故——古人以物候解字形，此为最著一例", concl="風者，非氣之謂，乃八風而動蟲"),
+475: dict(key="它", py="tā", xiang="蛇曲垂尾", jie="患", tong="（部屬二：龜、黽）",
+          note="上古草居患它，故相问「无它乎」：今人问「无恙」，古人问「无蛇」——一句问候，藏着草居之惧", concl="它者，非他之謂，乃虫而垂尾"),
+476: dict(key="龜", py="guī", xiang="背甲四足", jie="舊", tong="（不列屬字）",
+          note="龟训「旧」：龟寿长久，故为「旧」——一物之寿，成一时之称，又成「龟卜」之信", concl="龜者，非介之謂，乃舊"),
+477: dict(key="黽", py="měng", xiang="蛙鼓腹", jie="鼃", tong="（部屬數）",
+          note="黾头与它头同：许书屡言「某头与某头同」，是其「取象同源」之记法——首同则族同", concl="黽者，非蛙之謂，乃鼃黽"),
+478: dict(key="卵", py="luǎn", xiang="二卵", jie="生", tong="（部屬一）",
+          note="凡物无乳者卵生：以「有乳无乳」界生类，比「胎生卵生」之今语更早——许慎的生物学", concl="卵者，非丸之謂，乃無乳者之生"),
+479: dict(key="二", py="èr", xiang="二横相偶", jie="地數", tong="（部屬數）",
+          note="地之数也，从偶一：一为天，二为地——数字之部，皆以「天地」立义，非以「计数」立义", concl="二者，非數之謂，乃地之數"),
+480: dict(key="土", py="tǔ", xiang="地上出物", jie="吐生", tong="（部屬最眾）",
+          note="地之吐生万物者也：不说「土能生」而说「吐生」——一「吐」字，把地写成有口的活物", concl="土者，非壤之謂，乃地之吐生萬物"),
+481: dict(key="垚", py="yáo", xiang="三土相叠", jie="高", tong="（不列屬字）",
+          note="土高也，从三土：三土为垚，与「三木为森、三水为淼」同法——叠而至极，即为新义", concl="垚者，非土之謂，乃土高"),
+482: dict(key="堇", py="jǐn", xiang="土上黃省", jie="黏", tong="（部屬數）",
+          note="黏土也：堇为黏土，故「堇」有「胶着」之义——今「仅」「谨」从此，皆取「黏而不散」", concl="堇者，非黃之謂，乃黏土"),
+483: dict(key="里", py="lǐ", xiang="田上有土", jie="居", tong="（部屬數）",
+          note="居也，从田从土：有田有土而后可居——「里」非里程，是先民「可居之地」的最小单位", concl="里者，非路之謂，乃田土可居"),
+484: dict(key="田", py="tián", xiang="阡陌四口十", jie="陳", tong="（部屬眾）",
+          note="陈也，树谷曰田：田训「陈」，取谷陈于地之象；「阡陌之制」四字，把井田画进一字", concl="田者，非地之謂，乃樹穀而陳"),
+485: dict(key="畕", py="jiāng", xiang="二田相比", jie="比", tong="（不列屬字）",
+          note="比田也，从二田：二田相邻曰畕——「疆」字从此，故畕为「界」之初形", concl="畕者，非二之謂，乃比田"),
+486: dict(key="黃", py="huáng", xiang="田上出光", jie="地色", tong="（部屬數）",
+          note="地之色也，从田从炗：黄为土色，故从田；炗为古文光，故从光——色生于土，而明生于光", concl="黃者，非色之謂，乃地之色"),
+487: dict(key="男", py="nán", xiang="田与力", jie="用力於田", tong="（部屬數）",
+          note="丈夫也，从田从力，言男用力于田也：一「男」字，是「力」与「田」的合约——性别之义，先在劳作", concl="男者，非性之謂，乃用力於田"),
+488: dict(key="力", py="lì", xiang="人筋之形", jie="筋", tong="（部屬眾）",
+          note="筋也，象人筋之形：力非抽象之「能」，是身上一条可画的筋——治功曰力，能圉大灾", concl="力者，非能之謂，乃筋"),
 })
 
 

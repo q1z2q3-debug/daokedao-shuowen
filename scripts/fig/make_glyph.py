@@ -43,6 +43,7 @@ def build():
     build_chui3()
     build_yi6()
     build_yi7()
+    build_kun2()
     build_mo()
     build_pan2()
     build_you2()
@@ -83,6 +84,7 @@ def build():
     build_chui3()
     build_yi6()
     build_yi7()
+    build_kun2()
 
 
 def build_kuo():
@@ -937,6 +939,27 @@ def build_yi7():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "yi7.png"), optimize=True)
     print("glyph yi7.png saved")
+
+
+
+
+def build_kun2():
+    """䖵：二虫并——宋体误作「蚳」形，属「不能显示得对」，故造定形。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    def bw(v):
+        return int(v * k)
+    for cx in (130, 270):
+        box = [bw(cx - 30), bw(104), bw(cx + 30), bw(168)]
+        d.rectangle(box, outline=INK, width=bw(10))
+        d.line([bw(cx), bw(168), bw(cx), bw(292)], fill=INK, width=bw(11))
+        d.line([bw(cx), bw(292), bw(cx - 34), bw(322)], fill=INK, width=bw(11))
+        d.line([bw(cx), bw(292), bw(cx + 34), bw(322)], fill=INK, width=bw(11))
+        d.ellipse([bw(cx - 7), bw(228), bw(cx + 7), bw(242)], fill=INK)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "kun2.png"), optimize=True)
+    print("glyph kun2.png saved")
 
 
 
