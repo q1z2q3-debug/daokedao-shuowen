@@ -627,6 +627,54 @@ def s040(im):
     caption(im, ["人之足也", "在下"])
 
 
+
+def s041(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((368, 156), (330, 196), (352, 232)), w=4.2, head=False)
+    ink(d, bez((392, 156), (444, 198), (416, 234)), w=4.2, head=False)
+    ink(d, [(352, 232), (368, 232)], w=3.0, head=False)
+    ink(d, [(350, 246), (416, 246)], w=3.4, head=False)
+    for dx in (-14, 0, 14):
+        ink(d, [(380 + dx, 246), (380 + dx + (6 if dx < 0 else (-6 if dx > 0 else 0)), 292)], w=3.0, head=False)
+    ink(d, [(320, 306), (444, 306)], w=1.3, alpha=80, head=False)
+    caption(im, ["上象腓腸", "下从止"])
+
+
+def s042(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx, cy in ((380, 176), (334, 236), (426, 236)):
+        ink(d, [(cx - 26, cy - 22), (cx + 26, cy - 22), (cx + 26, cy + 22), (cx - 26, cy + 22), (cx - 26, cy - 22)],
+            w=3.6, head=False)
+    caption(im, ["眾庶也"])
+
+
+def s043(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    base, top = 290, 158
+    for i in range(5):
+        x = 300 + i * 40
+        h = 84 + i * 14
+        ink(d, [(x, base), (x, base - h)], w=3.0, head=False)
+        ink(d, [(x + 10, base), (x + 10, base - h + 6)], w=3.0, head=False)
+        ink(d, [(x - 1, base - h - 4), (x + 11, base - h - 4)], w=2.0, alpha=190, head=False)
+        ink(d, [(x - 3, base - h + 16), (x + 2, base - h + 16)], w=1.4, alpha=110, head=False)
+    ink(d, [(288, 300), (520, 300)], w=4.0, head=False)
+    caption(im, ["以和眾聲"])
+
+
+def s044(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    xs = [318, 348, 378, 408, 438]
+    for i, x in enumerate(xs):
+        top = 160 if i % 2 == 0 else 174
+        ink(d, [(x, top), (x, 300)], w=3.2, head=False)
+    ink(d, [(300, 200), (456, 200)], w=3.4, head=False)
+    ink(d, [(300, 272), (456, 272)], w=3.4, head=False)
+    ink(d, [(292, 200), (302, 200)], w=1.8, alpha=130, head=False)
+    ink(d, [(454, 272), (464, 272)], w=1.8, alpha=130, head=False)
+    caption(im, ["中有二編"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -635,7 +683,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           25: s025, 26: s026, 27: s027, 28: s028,
           29: s029, 30: s030, 31: s031, 32: s032,
           33: s033, 34: s034, 35: s035, 36: s036,
-          37: s037, 38: s038, 39: s039, 40: s040}
+          37: s037, 38: s038, 39: s039, 40: s040,
+          41: s041, 42: s042, 43: s043, 44: s044}
 CN = "〇一二三四五六七八九"
 
 
@@ -710,6 +759,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    41: dict(key="疋", py="shū", xiang="腓肠加止", jie="别形",
+            tong="𤴓 · 疏", note="同是一足，取景不同，部就不同",
+            concl="部者，以形分，不以义分"),
+    42: dict(key="品", py="pǐn", xiang="三口成列", jie="眾",
+            tong="喦 · 嵒", note="众是可数的：多而有序，才有等第",
+            concl="品者，非多之谓，乃多而成列之谓"),
+    43: dict(key="龠", py="yuè", xiang="编管有孔", jie="龢",
+            tong="龢 · 龤", note="众管同声不必调，正因高低不同才需和",
+            concl="和者，非同之谓，乃异而相调之谓"),
+    44: dict(key="冊", py="cè", xiang="简札二编", jie="编",
+            tong="嗣", note="字是简，部是绳；无绳只是字堆",
+            concl="文者，非字之积，乃编而后成"),
     37: dict(key="行", py="xíng", xiang="一纵一横", jie="通",
             tong="街 · 衙 · 衝 · 術 · 衢", note="路不是一个人走出来的，是两个方向的人相遇之处",
             concl="行者，非足之能，乃路之通"),
