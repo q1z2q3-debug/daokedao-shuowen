@@ -62,6 +62,7 @@ def build():
     build_guo()
     build_pin()
     build_mao2()
+    build_gu2()
 
 
 def build_kuo():
@@ -625,6 +626,28 @@ def build_mao2():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "mao2.png"), optimize=True)
     print("glyph mao2.png saved")
+
+
+def build_gu2():
+    """𠑹：廱蔽——中一儿形，左右各一蔽，目在而光不入。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    # 左蔽（匚，开口向右）
+    d.line([(86 * k, 140 * k), (150 * k, 140 * k)], fill=INK, width=int(10 * k))
+    d.line([(86 * k, 140 * k), (86 * k, 312 * k)], fill=INK, width=int(11 * k))
+    d.line([(86 * k, 312 * k), (150 * k, 312 * k)], fill=INK, width=int(10 * k))
+    # 右蔽（匚，开口向左）
+    d.line([(314 * k, 140 * k), (250 * k, 140 * k)], fill=INK, width=int(10 * k))
+    d.line([(314 * k, 140 * k), (314 * k, 312 * k)], fill=INK, width=int(11 * k))
+    d.line([(314 * k, 312 * k), (250 * k, 312 * k)], fill=INK, width=int(10 * k))
+    # 中儿
+    stroke(d, bezpts((216, 190), (200, 250), (186, 306)), 11, 6, k)
+    d.line([(216 * k, 306 * k), (216 * k, 190 * k)], fill=INK, width=int(11 * k))
+    d.line([(216 * k, 190 * k), (240 * k, 178 * k)], fill=INK, width=int(9 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "gu2.png"), optimize=True)
+    print("glyph gu2.png saved")
 
 
 if __name__ == "__main__":
