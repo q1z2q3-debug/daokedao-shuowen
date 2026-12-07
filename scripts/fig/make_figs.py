@@ -2208,6 +2208,170 @@ def s199(im):
     caption(im, ["對臥也"])
 
 
+def _wood(d, x, y, sc=1.0, alpha=200):
+    ink(d, [(x, y), (x, y + 84 * sc)], w=2.6 * sc, head=False)
+    ink(d, [(x, y + 24 * sc), (x - 22 * sc, y + 52 * sc)], w=2.0 * sc, alpha=alpha, head=False)
+    ink(d, [(x, y + 22 * sc), (x + 22 * sc, y + 50 * sc)], w=2.0 * sc, alpha=alpha, head=False)
+    ink(d, [(x, y + 84 * sc), (x - 12 * sc, y + 100 * sc)], w=1.7 * sc, alpha=alpha - 30, head=False)
+    ink(d, [(x, y + 84 * sc), (x + 12 * sc, y + 100 * sc)], w=1.7 * sc, alpha=alpha - 30, head=False)
+
+
+def s200(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((330, 288), (386, 302), (440, 266)), w=2.6, head=False)
+    ink(d, bez((360, 292), (358, 274), (370, 268)), w=1.6, alpha=160, head=False)
+    ink(d, bez((396, 278), (392, 260), (404, 254)), w=1.6, alpha=160, head=False)
+    ink(d, [(440, 266), (440, 238)], w=2.2, head=False)
+    for i, (dx, dy) in enumerate(((0, -14), (12, -6), (-12, -6), (0, -22))):
+        ink(d, [(430 + dx * 0.4, 238), (432 + dx, 238 + dy * 0.6)], w=1.8, alpha=180, head=False)
+    ink(d, [(330, 288), (324, 300)], w=1.6, alpha=160, head=False)
+    caption(im, ["蔓地連華"])
+
+
+def s201(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 382, 256, 62, 52, w=2.6)
+    ink(d, [(366, 236), (356, 282)], w=2.4, head=False)
+    ink(d, [(400, 236), (412, 282)], w=2.4, head=False)
+    caption(im, ["相背也"])
+
+
+def s202(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 186), (380, 306)], w=2.4, head=False)
+    for i, y in enumerate((214, 246, 278)):
+        ink(d, bez((352, y), (380, y + 12), (408, y)), w=2.2, alpha=200 - i * 20, head=False)
+    ink(d, [(352, 214), (342, 236)], w=1.8, alpha=170, head=False)
+    caption(im, ["韋束之次弟"])
+
+
+def s203(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 210), (352, 300)], w=2.6, head=False)
+    ink(d, [(382, 210), (404, 296)], w=2.6, head=False)
+    ink(d, [(352, 300), (330, 268)], w=2.0, alpha=180, head=False)
+    caption(im, ["從後至"])
+
+
+def s204(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 210), (362, 300)], w=2.6, head=False)
+    ink(d, [(384, 210), (406, 296)], w=2.6, head=False)
+    ink(d, [(420, 268), (444, 268)], w=2.2, head=False)
+    caption(im, ["以後灸之"])
+
+
+def s205(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(328, 264), (446, 264)], w=2.8, head=False)
+    ink(d, [(380, 262), (356, 196)], w=2.6, head=False)
+    ink(d, [(396, 262), (422, 196)], w=2.6, head=False)
+    caption(im, ["磔也"])
+
+
+def s206(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _wood(d, 382, 196, 1.0, 210)
+    caption(im, ["冒地而生"])
+
+
+def s207(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 196), (382, 300)], w=2.6, head=False)
+    ink(d, [(382, 222), (356, 250)], w=2.0, head=False)
+    ink(d, [(382, 220), (408, 248)], w=2.0, head=False)
+    ell(d, 382, 232, 26, 26, w=2.2)
+    caption(im, ["動也"])
+
+
+def s208(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _wood(d, 340, 200, 0.85, 190)
+    _wood(d, 424, 200, 0.85, 190)
+    caption(im, ["平土有叢木"])
+
+
+def s209(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 262), (434, 262)], w=2.6, head=False)
+    ink(d, [(382, 296), (382, 208)], w=2.8, head=False)
+    ink(d, [(382, 208), (366, 194)], w=1.8, alpha=180, head=False)
+    caption(im, ["艸木之初"])
+
+
+def s210(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 150), (382, 286)], w=2.8, head=False)
+    for y in (216, 184, 152):
+        ink(d, [(382, y), (354, y + 22)], w=2.0, alpha=195, head=False)
+        ink(d, [(382, y), (410, y + 22)], w=2.0, alpha=195, head=False)
+    ink(d, [(382, 286), (370, 300)], w=1.7, alpha=160, head=False)
+    ink(d, [(382, 286), (394, 300)], w=1.7, alpha=160, head=False)
+    ink(d, bez((344, 138), (382, 122), (420, 138)), w=1.8, alpha=150, head=False)
+    caption(im, ["日所登"])
+
+
+def s211(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 290), (434, 290)], w=2.6, head=False)
+    ink(d, [(382, 290), (404, 216)], w=2.8, head=False)
+    ink(d, [(392, 246), (418, 240)], w=1.9, alpha=180, head=False)
+    ink(d, [(398, 228), (416, 214)], w=1.9, alpha=170, head=False)
+    caption(im, ["出也"])
+
+
+def s212(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 216), (434, 216)], w=2.6, head=False)
+    ink(d, [(382, 216), (360, 290)], w=2.8, head=False)
+    ink(d, [(372, 256), (346, 262)], w=1.9, alpha=180, head=False)
+    ink(d, [(366, 274), (348, 288)], w=1.9, alpha=170, head=False)
+    caption(im, ["周也"])
+
+
+def s213(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(322, 306), (442, 306)], w=2.6, head=False)
+    ink(d, [(354, 302), (354, 274), (410, 274), (410, 302)], w=2.2, head=False)
+    ink(d, [(362, 272), (362, 240), (402, 240), (402, 272)], w=2.2, head=False)
+    ink(d, [(382, 238), (382, 216)], w=2.2, head=False)
+    caption(im, ["進也"])
+
+
+def s214(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(360, 186), (360, 300)], w=2.6, head=False)
+    ink(d, [(360, 186), (340, 210)], w=1.9, alpha=190, head=False)
+    ink(d, [(360, 186), (380, 210)], w=1.9, alpha=190, head=False)
+    ink(d, [(360, 234), (404, 200)], w=2.4, head=False)
+    ink(d, [(404, 200), (416, 208)], w=1.8, alpha=170, head=False)
+    ink(d, [(360, 300), (348, 312)], w=1.7, alpha=160, head=False)
+    ink(d, [(360, 300), (372, 312)], w=1.7, alpha=160, head=False)
+    caption(im, ["木別生條"])
+
+
+def s215(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(332, 262), (434, 262)], w=2.6, head=False)
+    ink(d, [(382, 262), (382, 206)], w=2.8, head=False)
+    ink(d, [(382, 222), (364, 204)], w=1.9, alpha=185, head=False)
+    ink(d, [(382, 222), (400, 204)], w=1.9, alpha=185, head=False)
+    ink(d, [(364, 200), (400, 200)], w=1.8, alpha=170, head=False)
+    ink(d, [(382, 262), (382, 300)], w=1.8, alpha=160, head=False)
+    caption(im, ["進也"])
+
+
+def s216(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((410, 194), (392, 210), (370, 232)), w=2.4, head=False)
+    ink(d, bez((370, 232), (378, 248), (392, 244)), w=1.8, alpha=170, head=False)
+    ink(d, [(344, 262), (424, 262)], w=2.4, head=False)
+    ink(d, [(382, 262), (382, 292)], w=2.2, head=False)
+    ink(d, [(382, 292), (366, 312)], w=1.8, alpha=170, head=False)
+    ink(d, [(382, 292), (398, 312)], w=1.8, alpha=170, head=False)
+    caption(im, ["艸葉也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -2236,7 +2400,9 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           171: s171, 172: s172, 173: s173, 174: s174, 175: s175, 176: s176,
           177: s177, 178: s178, 179: s179, 180: s180, 181: s181, 182: s182, 183: s183, 184: s184, 185: s185, 186: s186, 187: s187,
           188: s188, 189: s189, 190: s190, 191: s191, 192: s192, 193: s193,
-          194: s194, 195: s195, 196: s196, 197: s197, 198: s198, 199: s199}
+          194: s194, 195: s195, 196: s196, 197: s197, 198: s198, 199: s199, 200: s200, 201: s201, 202: s202, 203: s203, 204: s204,
+          205: s205, 206: s206, 207: s207, 208: s208, 209: s209, 210: s210,
+          211: s211, 212: s212, 213: s213, 214: s214, 215: s215, 216: s216}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png"}
 CN = "〇一二三四五六七八九"
@@ -2797,6 +2963,44 @@ FIG2.update({
           note="慢不是無力，是有物牽之；往復之行，本就帶着舊路的重量", concl="夊者，非遲之謂，乃曳而後行"),
 199: dict(key="舛", py="chuǎn", xiang="二脛相背", jie="背", tong="舞 · 桀 · 韋",
           note="相背仍在同一席上；舞者之步兩足常相反，正因相反才成節奏", concl="舛者，非背之謂，乃相背而相成"),
+})
+
+
+FIG2.update({
+200: dict(key="舜", py="shùn", xiang="蔓地生華", jie="蔓", tong="蕣",
+          note="草多伏、木多立；伏者不爭高，而華自連；一枝向東一枝向西，根卻在一處", concl="舜者，非草之謂，乃蔓地而連華"),
+201: dict(key="韋", py="wéi", xiang="圍中相背", jie="束", tong="韜 · 韤 · 韝",
+          note="剛者折物，柔者正物；折者一時，正者可久——愈柔愈能及物之曲折", concl="韋者，非皮之謂，乃相背而可束"),
+202: dict(key="弟", py="dì", xiang="繩繞三道", jie="次", tong="梯 · 涕",
+          note="一繞為一，再繞為二；先後分明而彼此無貴賤，尊卑是後起之義", concl="弟者，非兄弟之謂，乃次第之謂"),
+203: dict(key="夂", py="zhǐ", xiang="脛後有推", jie="後", tong="夊（遲行）",
+          note="有物在後則不得不前；凡被時代推着走的人，皆在此字中", concl="夂者，非至之謂，乃自後而至"),
+204: dict(key="久", py="jiǔ", xiang="脛後有距", jie="距", tong="疚 · 玖",
+          note="灸一處，痕留數日；故知久者不數日月，視其痕在否", concl="久者，非長之謂，乃後有距之謂"),
+205: dict(key="桀", py="jié", xiang="二足立木", jie="立", tong="傑",
+          note="刑者人分之，俊者人仰之；同一高度，一為被釘，一為被望", concl="桀者，非暴之謂，乃磔木之上"),
+206: dict(key="木", py="mù", xiang="枝干根三段", jie="冒", tong="本 · 末 · 朱 · 果",
+          note="木不生于地表而生於地內，故其生必先冒：土須被頂開才有干", concl="木者，非材之謂，乃冒地而生"),
+207: dict(key="東", py="dōng", xiang="日居木中", jie="動", tong="棟",
+          note="方位不是點而是事件：日從木間升，天乃明；不動則無東西", concl="東者，非方之謂，乃日在木中"),
+208: dict(key="林", py="lín", xiang="二木並立", jie="叢", tong="楚 · 森 · 鬱",
+          note="山上之木再多也只是木；平土之叢才稱林——林之意義在與人的距離", concl="林者，非木之謂，乃平土之叢"),
+209: dict(key="才", py="cái", xiang="一莖穿地", jie="初", tong="材 · 在",
+          note="能力的意思是「還能長」；已盡成者當稱材，不當稱才", concl="才者，非能之謂，乃木之初"),
+210: dict(key="叒", py="ruò", xiang="三木層疊", jie="登", tong="桑",
+          note="凡不能解釋的現象，先給它一個可畫的形狀——桑字之下是最早的一次天文建模", concl="叒者，非木之謂，乃日所登"),
+211: dict(key="之", py="zhī", xiang="草出於地", jie="往", tong="（動 · 代 · 助）",
+          note="出而未定所赴只是出，既出而有赴才為之；故「之」後必帶賓語", concl="之者，非往之謂，乃枝莖益大而有所之"),
+212: dict(key="帀", py="zā", xiang="倒之", jie="周", tong="師",
+          note="去者倒為回，回者遍及四方而復；只往而不返者，雖遠不周", concl="帀者，非周之謂，乃反之而周"),
+213: dict(key="出", py="chū", xiang="節節上頂", jie="達", tong="茁",
+          note="出是長出來的，不是走出來的；節節頂上去，謂之出", concl="出者，非出之謂，乃滋而上達"),
+214: dict(key="𣎵", py="pò", xiang="旁枝別出", jie="別", tong="（後為聲符）",
+          note="旁枝非不正，只是別；一木之茂正在旁枝之多", concl="𣎵者，非枝之謂，乃木之別生"),
+215: dict(key="生", py="shēng", xiang="出土而根在下", jie="進", tong="產 · 甡",
+          note="訓進不訓活：活是已生之態，進是方生之勢；生的證據是頂破了土", concl="生者，非活之謂，乃出土而進"),
+216: dict(key="乇", py="zhé", xiang="垂葉貫地", jie="葉", tong="託 · 托",
+          note="一葉有穗有根有地，天地俱在一片葉裏；看葉而知根，是古人觀物的習慣", concl="乇者，非葉之謂，乃垂穗而根"),
 })
 
 
