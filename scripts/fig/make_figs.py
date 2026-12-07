@@ -13,7 +13,7 @@ F1 = os.path.join(ROOT, "docs/assets/fig1")
 F2 = os.path.join(ROOT, "docs/assets/fig2")
 SS = 3
 W, H = 760, 400
-KW = 1.35
+KW = 0.95
 
 PAPER = (245, 238, 222)
 INK = (52, 48, 44)
@@ -45,6 +45,10 @@ def skyline(im, n):
             y = peak + amp * math.sin((x + rnd.randint(0, 12)) / 90.0) + rnd.randint(-5, 5)
             pts.append((x * SS, y * SS))
         d.line(pts, fill=(96, 92, 86) + (a,), width=int(1.6 * SS))
+    # 四角淡赭老化
+    for k in range(90):
+        a = int(10 * (1 - k / 90.0))
+        d.rectangle([k * SS, k * SS, W * SS - k * SS, H * SS - k * SS], outline=(196, 168, 132) + (a,))
     # 地纹
     for i in range(0, 46):
         y = (356 + rnd.randint(0, 34)) * SS
@@ -73,25 +77,31 @@ def paper(n):
     return img
 
 
-def ink(d, pts, w=3.0, col=INK, alpha=255, jitter=0.0):
-    """一笔墨线：多点插值，宽度两端略收，模拟毛笔。"""
-    pts = [(x * SS, y * SS) for x, y in pts]
+def ink(d, pts, w=3.0, col=INK, alpha=255, jitter=0.0, head=True):
+    """一笔墨线：折线密采样，笔压两端收锋中段饱满，端点圆头。"""
+    raw = [(x * SS, y * SS) for x, y in pts]
     if jitter:
-        pts = [(x + random.uniform(-jitter, jitter), y + random.uniform(-jitter, jitter)) for x, y in pts]
+        raw = [(x + random.uniform(-jitter, jitter) * SS, y + random.uniform(-jitter, jitter) * SS) for x, y in raw]
+    # 密采样
+    dense = []
+    for i in range(len(raw) - 1):
+        ax, ay = raw[i]; bx, by = raw[i + 1]
+        L = math.hypot(bx - ax, by - ay) or 1
+        steps = max(2, int(L / (5 * SS)))
+        for t in range(steps):
+            dense.append((ax + (bx - ax) * t / steps, ay + (by - ay) * t / steps))
+    dense.append(raw[-1])
     ww = w * SS * KW
-    n = len(pts)
-    for i in range(n - 1):
-        t0, t1 = i / max(n - 1, 1), (i + 1) / max(n - 1, 1)
-        # 起笔收锋、中段饱满、收笔回锋：笔压曲线
-        def press(t):
-            if t < 0.06: return 0.28 + 3.2 * t
-            if t > 0.94: return 0.28 + 3.2 * (1 - t)
-            return 1.0 - 0.18 * abs(0.5 - t)
-        w0 = ww * press(t0); w1 = ww * press(t1)
-        seg = [pts[i], pts[i + 1]]
-        d.line(seg, fill=col + (alpha,) if len(col) == 3 else col, width=max(1, int((w0 + w1) / 2)))
-        d.ellipse([pts[i][0] - w0 / 2, pts[i][1] - w0 / 2, pts[i][0] + w0 / 2, pts[i][1] + w0 / 2],
-                  fill=col + (alpha,) if len(col) == 3 else col)
+    c = col + (alpha,) if len(col) == 3 else col
+
+    wid = max(1, int(ww * 0.86))
+    d.line(dense, fill=c, width=wid, joint="curve")
+    # 收锋：两端各叠三枚递减圆
+    if head:
+        for q, sgn in ((dense[0], 1), (dense[-1], -1)):
+            for k, f in enumerate((0.62, 0.42, 0.24)):
+                r = ww * f
+                d.ellipse([q[0] - r, q[1] - r, q[0] + r, q[1] + r], fill=c)
 
 
 def seal(img, n):
@@ -132,11 +142,14 @@ def s001(im):
 
 def s002(im):
     d = ImageDraw.Draw(im, "RGBA")
-    gy = 300
+    gy = 268
     ink(d, [(70, gy), (300, gy + 1), (560, gy - 1), (700, gy)], w=4.2, jitter=0.5)
     ink(d, [(300, 176), (420, 175)], w=5.0, jitter=0.4)          # 短画
     # 矮丘
-    d.line([(470 * SS, gy * SS), (530 * SS, 246 * SS), (590 * SS, gy * SS)], fill=RED + (110,), width=int(2 * SS))
+    arc = [((470 + i * 5) * SS, (gy - 34 * math.sin(math.pi * i / 24.0)) * SS) for i in range(25)]
+    d.line(arc, fill=RED + (105,), width=int(1.8 * SS), joint="curve")
+    for gx in (96, 640):
+        grass(im, gx, gy - 6, 4, 70)
     caption(im, ["高也", "指事也"])
 
 
