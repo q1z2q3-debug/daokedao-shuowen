@@ -743,8 +743,8 @@ def s050(im):
 def s051(im):
     d = ImageDraw.Draw(im, "RGBA")
     ink(d, [(380 - 52, 168), (380 + 52, 168), (380 + 52, 246), (380 - 52, 246), (380 - 52, 168)], w=4.0, head=False)
-    ink(d, bez((446, 206), (500, 240), (470, 316)), w=3.6, head=False)
-    ink(d, bez((512, 210), (456, 246), (488, 314)), w=3.2, alpha=200, head=False)
+    ink(d, bez((436, 196), (512, 244), (452, 322)), w=4.2, head=False)
+    ink(d, bez((524, 200), (444, 248), (500, 320)), w=3.4, alpha=190, head=False)
     caption(im, ["曲也"])
 
 
