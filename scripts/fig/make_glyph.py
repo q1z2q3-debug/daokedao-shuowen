@@ -33,6 +33,7 @@ def build():
     build_bo()
     build_gong()
     build_pan()
+    build_chen()
 
 
 def build_kuo():
@@ -166,6 +167,22 @@ def build_pan():
     im.save(os.path.join(OUT, "pan.png"), optimize=True)
     print("glyph pan.png saved")
 
+
+
+def build_chen():
+    """䢅（晨）：上为叉手（𦥑），下为辰。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    hand(d, 156, 214, 1.15, 1, k)
+    hand(d, 244, 214, 1.15, -1, k)
+    d.line([(44 * k, 252 * k), (356 * k, 252 * k)], fill=INK, width=int(13 * k))
+    d.line([(58 * k, 252 * k), (22 * k, 348 * k)], fill=INK, width=int(11 * k))
+    d.line([(200 * k, 260 * k), (200 * k, 360 * k)], fill=INK, width=int(12 * k))
+    d.line([(112 * k, 318 * k), (288 * k, 318 * k)], fill=INK, width=int(10 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "chen.png"), optimize=True)
+    print("glyph chen.png saved")
 
 if __name__ == "__main__":
     build()

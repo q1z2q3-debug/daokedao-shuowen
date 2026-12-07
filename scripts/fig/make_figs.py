@@ -856,13 +856,13 @@ def s060(im):
 
 
 
-def _hand(d, x, y, s=1.0, flip=1):
+def _hand(d, x, y, s=1.0, flip=1, spread=9.0):
     """一手之形：腕在下，掌弧向上，三指自掌端张开。flip=1 右掌，-1 左掌。"""
     P = (x + flip * 8 * s, y - 54 * s)
     ink(d, bez((x, y), (x + flip * 14 * s, y - 30 * s), P), w=3.4 * s, head=False)
     for i in range(3):
         bx = P[0] + flip * (i - 1) * 7 * s
-        tip = (P[0] + flip * (i - 1) * 9 * s + flip * 4 * s, y - 96 * s)
+        tip = (P[0] + flip * (i - 1) * spread * s + flip * 4 * s, y - 96 * s)
         ink(d, bez((bx, P[1] + 2 * s), ((bx + tip[0]) / 2 + flip * 2 * s, (P[1] + tip[1]) / 2), tip),
             w=2.6 * s, head=True)
 
@@ -901,6 +901,49 @@ def s064(im):
     caption(im, ["同也"])
 
 
+
+def s065(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 上：畀之所予（一方物），下：两手分而授之
+    ink(d, [(344, 150), (416, 150), (416, 216), (344, 216), (344, 150)], w=3.6, head=False)
+    ink(d, [(380, 122), (380, 150)], w=2.6, alpha=140, head=False)
+    _hand(d, 318, 362, 1.42, 1, spread=5)
+    _hand(d, 442, 362, 1.42, -1, spread=5)
+    caption(im, ["分也"])
+
+
+def s066(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 一物在上，四手共举
+    ink(d, [(326, 196), (434, 196)], w=4.2, head=False)
+    ink(d, [(326, 196), (326, 222)], w=2.8, alpha=150, head=False)
+    ink(d, [(434, 196), (434, 222)], w=2.8, alpha=150, head=False)
+    _hand(d, 348, 342, 1.30, 1, spread=6)
+    _hand(d, 412, 342, 1.30, -1, spread=6)
+    _hand(d, 306, 366, 1.10, 1, spread=5)
+    _hand(d, 454, 366, 1.10, -1, spread=5)
+    caption(im, ["共舉也"])
+
+
+def s067(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand(d, 330, 340, 1.6, 1, spread=16)
+    _hand(d, 430, 340, 1.6, -1, spread=16)
+    caption(im, ["叉手也"])
+
+
+def s068(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand(d, 344, 262, 1.0, 1, spread=12)
+    _hand(d, 416, 262, 1.0, -1, spread=12)
+    # 下：辰——一横覆之，一撇斜下，中竖与一短横
+    ink(d, [(318, 278), (442, 278)], w=3.8, head=False)
+    ink(d, [(328, 278), (302, 314)], w=3.0, alpha=170, head=False)
+    ink(d, [(380, 284), (380, 340)], w=3.2, head=False)
+    ink(d, [(348, 312), (412, 312)], w=2.4, alpha=170, head=False)
+    caption(im, ["早昧爽也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -915,7 +958,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           49: s049, 50: s050, 51: s051, 52: s052,
           53: s053, 54: s054, 55: s055, 56: s056,
           57: s057, 58: s058, 59: s059, 60: s060,
-          61: s061, 62: s062, 63: s063, 64: s064}
+          61: s061, 62: s062, 63: s063, 64: s064,
+          65: s065, 66: s066, 67: s067, 68: s068}
 CN = "〇一二三四五六七八九"
 
 
@@ -990,6 +1034,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    65: dict(key="異", py="yì", xiang="畀物两手", jie="分",
+            tong="（本部无属文）", note="分不是断，是予；予者必有受，故分中有接",
+            concl="異者，非別之謂，乃分而有予之謂"),
+    66: dict(key="舁", py="yú", xiang="四手举物", jie="共舉",
+            tong="與 · 輿", note="一手能执，兩手能持，四手才举；举者须众力同起",
+            concl="舁者，非舉之謂，乃眾手同承一物之謂"),
+    67: dict(key="𦥑", py="jú", xiang="两手叉指", jie="叉",
+            tong="（本部无属文）", note="叉是交而各守其位；绞是交而成一结，二者形近而义远",
+            concl="叉者，非交之謂，乃交而各守其位之謂"),
+    68: dict(key="䢅", py="chén", xiang="叉手承辰", jie="早",
+            tong="（本部无属文）晨 · 晨宇自此", note="早昧爽者，天未明而人已起；晨之名，起于事之初",
+            concl="晨者，非早之謂，乃執事之始之謂"),
     61: dict(key="菐", py="pú", xiang="草盛手理", jie="理",
             tong="僕", note="杂，不是错，是手还没到；凡乱处都备着一双能理的手",
             concl="菐者，非雜之謂，乃手理其叢之謂"),
