@@ -183,7 +183,10 @@ def main():
 
     # 总目
     items = "".join('<p><a href="k/%03d.html">第%03d课 %s</a></p>' % (c["no"], c["no"], c["key"]) for c in chs)
-    mulu = '<h1>五百四十部总目</h1><p style="text-align:center;color:#7C6D5C;font-size:13px">弟一篇十四部 · v%s</p><hr><div class="toc">%s</div>' % (VER, items)
+    _a, _b = chs[0], chs[-1]
+    _scope = ("弟%s篇至弟%s篇 · 共 %d 部" % (cn_num(_a["pian"]), cn_num(_b["pian"]), len(chs))
+              if _a["pian"] != _b["pian"] else "弟%s篇 · 共 %d 部" % (cn_num(_a["pian"]), len(chs)))
+    mulu = '<h1>五百四十部总目</h1><p style="text-align:center;color:#7C6D5C;font-size:13px">%s · v%s</p><hr><div class="toc">%s</div>' % (_scope, VER, items)
     open(os.path.join(DOCS, "mulu.html"), "w", encoding="utf-8").write(
         SHELL.format(title="总目 · 说文解字", desc="五百四十部总目", canonical=SITE + "/mulu.html",
                      css=CSS, body=mulu, foot="润泽说 道可道之说文解字 · v" + VER))
@@ -197,10 +200,14 @@ def main():
                          css=CSS, body=body, foot="润泽说 道可道之说文解字 · 前言 · v" + VER))
 
     # 待补
-    pend = [c for c in chs if not os.path.exists(os.path.join(K, "%03d.html" % c["no"]))]
+    _all = json.load(open(os.path.join(BOOK, "540.json"), encoding="utf-8"))["items"]
+    pend = [c for c in _all if not os.path.exists(os.path.join(K, "%03d.html" % int(c["no"])))]
     if pend:
-        lst = "".join('<p>第%03d课 %s</p>' % (c["no"], c["key"]) for c in pend)
-        dbody = '<h1>待补之课</h1><p style="text-align:center;color:#7C6D5C">共 %d 课未落</p><hr>%s' % (len(pend), lst)
+        lst = "".join('<p>第%03d课 %s <span style="color:#8A7C6A">弟%s篇</span></p>'
+                      % (int(c["no"]), c["char"], c["pian"]) for c in pend)
+        dbody = ('<h1>待补之课</h1><p style="text-align:center;color:#7C6D5C">'
+                 '已落 %d 部 · 尚待 %d 部（总五百四十部）</p><hr>%s'
+                 % (540 - len(pend), len(pend), lst))
     else:
         dbody = '<h1>全部落齐</h1><p style="text-align:center;color:#7C6D5C">弟一篇十四部已全部落盘</p>'
     open(os.path.join(DOCS, "daihu.html"), "w", encoding="utf-8").write(
