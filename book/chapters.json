@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 5,
- "count": 250,
+ "count": 267,
  "chapters": [
   {
    "no": 1,
@@ -2002,6 +2002,142 @@
    "pian": 5,
    "title": "鼎",
    "file": "k/250.md"
+  },
+  {
+   "no": 251,
+   "key": "克",
+   "py": "kè",
+   "pian": 7,
+   "title": "克",
+   "file": "k/251.md"
+  },
+  {
+   "no": 252,
+   "key": "彔",
+   "py": "lù",
+   "pian": 7,
+   "title": "彔",
+   "file": "k/252.md"
+  },
+  {
+   "no": 253,
+   "key": "禾",
+   "py": "hé",
+   "pian": 7,
+   "title": "禾",
+   "file": "k/253.md"
+  },
+  {
+   "no": 254,
+   "key": "秝",
+   "py": "lì",
+   "pian": 7,
+   "title": "秝",
+   "file": "k/254.md"
+  },
+  {
+   "no": 255,
+   "key": "黍",
+   "py": "shǔ",
+   "pian": 7,
+   "title": "黍",
+   "file": "k/255.md"
+  },
+  {
+   "no": 256,
+   "key": "香",
+   "py": "xiāng",
+   "pian": 7,
+   "title": "香",
+   "file": "k/256.md"
+  },
+  {
+   "no": 257,
+   "key": "米",
+   "py": "mǐ",
+   "pian": 7,
+   "title": "米",
+   "file": "k/257.md"
+  },
+  {
+   "no": 258,
+   "key": "毇",
+   "py": "huǐ",
+   "pian": 7,
+   "title": "毇",
+   "file": "k/258.md"
+  },
+  {
+   "no": 259,
+   "key": "臼",
+   "py": "jiù",
+   "pian": 7,
+   "title": "臼",
+   "file": "k/259.md"
+  },
+  {
+   "no": 260,
+   "key": "凶",
+   "py": "xiōng",
+   "pian": 7,
+   "title": "凶",
+   "file": "k/260.md"
+  },
+  {
+   "no": 261,
+   "key": "𣎳",
+   "py": "pìn",
+   "pian": 7,
+   "title": "𣎳",
+   "file": "k/261.md"
+  },
+  {
+   "no": 262,
+   "key": "𣏟",
+   "py": "pài",
+   "pian": 7,
+   "title": "𣏟",
+   "file": "k/262.md"
+  },
+  {
+   "no": 263,
+   "key": "麻",
+   "py": "má",
+   "pian": 7,
+   "title": "麻",
+   "file": "k/263.md"
+  },
+  {
+   "no": 264,
+   "key": "尗",
+   "py": "shū",
+   "pian": 7,
+   "title": "尗",
+   "file": "k/264.md"
+  },
+  {
+   "no": 265,
+   "key": "耑",
+   "py": "duān",
+   "pian": 7,
+   "title": "耑",
+   "file": "k/265.md"
+  },
+  {
+   "no": 266,
+   "key": "韭",
+   "py": "jiǔ",
+   "pian": 7,
+   "title": "韭",
+   "file": "k/266.md"
+  },
+  {
+   "no": 267,
+   "key": "瓜",
+   "py": "guā",
+   "pian": 7,
+   "title": "瓜",
+   "file": "k/267.md"
   }
  ]
 }

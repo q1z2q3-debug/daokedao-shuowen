@@ -134,6 +134,7 @@ def main():
             "𥝌": "../assets/glyph/qu3.png",
             "𨛜": "../assets/glyph/xiang.png",
             "𩫏": "../assets/glyph/guo.png",
+            "𣎳": "../assets/glyph/pin.png",
         }
         for k_, v_ in GLYPH_INLINE.items():
             body = body.replace(k_, '<img src="%s" alt="%s" '

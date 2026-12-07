@@ -60,6 +60,7 @@ def build():
     build_qu3()
     build_xiang()
     build_guo()
+    build_pin()
 
 
 def build_kuo():
@@ -594,6 +595,21 @@ def build_guo():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "guo.png"), optimize=True)
     print("glyph guo.png saved")
+
+
+def build_pin():
+    """𣎳：分枲莖皮——一莖在上，其下二分，皮自莖剝開。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(200 * k, 84 * k), (200 * k, 210 * k)], fill=INK, width=int(12 * k))
+    stroke(d, bezpts((200, 210), (150, 286), (108, 344)), 12, 6, k)
+    stroke(d, bezpts((200, 210), (250, 286), (292, 344)), 12, 6, k)
+    d.line([(108 * k, 344 * k), (94 * k, 312 * k)], fill=INK, width=int(8 * k))
+    d.line([(292 * k, 344 * k), (306 * k, 312 * k)], fill=INK, width=int(8 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "pin.png"), optimize=True)
+    print("glyph pin.png saved")
 
 
 if __name__ == "__main__":

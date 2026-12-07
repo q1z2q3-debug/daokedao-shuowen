@@ -2697,7 +2697,189 @@ def s250(im):
     caption(im, ["三足兩耳"])
 
 
-SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
+def s251(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(318, 178), (442, 178)], w=2.4, head=False)
+    ink(d, [(318, 178), (330, 206)], w=2.0, alpha=185, head=False)
+    ink(d, [(442, 178), (430, 206)], w=2.0, alpha=185, head=False)
+    ink(d, [(380, 196), (380, 316)], w=2.8, head=False)
+    for y in (230, 262, 292):
+        ink(d, [(362, y), (398, y)], w=1.7, alpha=180, head=False)
+    caption(im, ["肩也"])
+
+
+def s252(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 176), (380, 318)], w=2.8, head=False)
+    for i, y in enumerate((208, 238, 268, 296)):
+        ink(d, [(352 + (i % 2) * 6, y), (406, y)], w=1.8 - (i % 2) * 0.3, alpha=190 - i * 12, head=False)
+    caption(im, ["刻木錄錄"])
+
+
+def s253(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 316), (380, 160)], w=2.8, head=False)
+    ink(d, bez((380, 250), (344, 262), (322, 286)), w=2.0, alpha=185, head=False)
+    ink(d, bez((380, 236), (416, 248), (438, 272)), w=2.0, alpha=185, head=False)
+    for i, dy in enumerate((-8, 0, 8)):
+        ink(d, bez((380 + dy, 162), (374 + dy, 196), (366 + dy, 226)), w=2.0, alpha=200 - i * 20, head=False)
+    ink(d, [(380, 316), (364, 336)], w=1.7, alpha=160, head=False)
+    ink(d, [(380, 316), (396, 336)], w=1.7, alpha=160, head=False)
+    caption(im, ["嘉穀也"])
+
+
+def s254(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x in (336, 424):
+        ink(d, [(x, 306), (x, 176)], w=2.4, head=False)
+        ink(d, bez((x, 252), (x - 26, 264), (x - 42, 284)), w=1.8, alpha=180, head=False)
+        ink(d, bez((x, 240), (x + 26, 252), (x + 42, 272)), w=1.8, alpha=180, head=False)
+        for dy in (-8, 0, 8):
+            ink(d, bez((x + dy, 178), (x + dy - 4, 206), (x + dy - 10, 232)), w=1.8, alpha=195, head=False)
+        ink(d, [(x, 306), (x - 12, 324)], w=1.5, alpha=158, head=False)
+        ink(d, [(x, 306), (x + 12, 324)], w=1.5, alpha=158, head=False)
+    caption(im, ["稀疏適"])
+
+
+def s255(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 306), (380, 168)], w=2.6, head=False)
+    ink(d, bez((380, 244), (348, 256), (330, 276)), w=1.9, alpha=182, head=False)
+    ink(d, bez((380, 232), (412, 244), (430, 264)), w=1.9, alpha=182, head=False)
+    for i, x in enumerate((356, 380, 404)):
+        ink(d, bez((x, 170), (x - 6 + i * 6, 200), (x - 14 + i * 14, 218)), w=1.9, alpha=195 - i * 15, head=False)
+    for x in (364, 380, 396):
+        ink(d, [(x - 4, 292), (x + 4, 292)], w=1.5, alpha=150, head=False)
+    caption(im, ["禾屬而黏"])
+
+
+def s256(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, x in enumerate((358, 380, 402)):
+        ink(d, bez((x, 168), (x - 6 + i * 6, 196), (x - 12 + i * 12, 214)), w=1.9, alpha=195 - i * 15, head=False)
+    ink(d, [(380, 168), (380, 224)], w=2.0, alpha=185, head=False)
+    ink(d, [(346, 232), (346, 292), (414, 292), (414, 232), (346, 232)], w=2.2, head=False)
+    ink(d, [(352, 262), (408, 262)], w=2.3, head=False)
+    ink(d, [(380, 190), (380, 228)], w=1.9, alpha=180, head=False)
+    caption(im, ["芳也"])
+
+
+def s257(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(342, 246), (418, 246)], w=2.4, head=False)
+    ink(d, [(380, 208), (380, 288)], w=2.4, head=False)
+    for dx, dy in ((-24, -24), (24, -24), (-24, 24), (24, 24)):
+        ink(d, bez((380 + dx, 246 + dy), (380 + dx * 0.72, 246 + dy * 0.72), (380 + dx * 0.5, 246 + dy * 0.5)), w=2.0, alpha=190, head=False)
+    caption(im, ["粟實也"])
+
+
+def s258(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(326, 244), (386, 244)], w=2.2, head=False)
+    ink(d, [(356, 214), (356, 276)], w=2.2, head=False)
+    for dx, dy in ((-14, -14), (14, -14), (-14, 14), (14, 14)):
+        ink(d, bez((356 + dx, 244 + dy), (356 + dx * 0.7, 244 + dy * 0.7), (356 + dx * 0.45, 244 + dy * 0.45)), w=1.8, alpha=182, head=False)
+    ink(d, [(432, 186), (432, 268)], w=2.4, head=False)
+    ink(d, [(418, 268), (446, 268)], w=2.2, head=False)
+    caption(im, ["一斛舂為八斗"])
+
+
+def s259(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((344, 214), (330, 266), (356, 302)), w=2.3, head=False)
+    ink(d, bez((416, 214), (430, 266), (404, 302)), w=2.3, head=False)
+    ink(d, [(344, 214), (416, 214)], w=1.8, alpha=175, head=False)
+    ell(d, 380, 258, 8, 8, w=1.8, alpha=180)
+    caption(im, ["舂也"])
+
+
+def s260(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(320, 268), (442, 268)], w=2.4, head=False)
+    ink(d, [(348, 268), (348, 226), (412, 226), (412, 268)], w=2.2, head=False)
+    ink(d, [(364, 246), (396, 258)], w=1.7, alpha=175, head=False)
+    ink(d, [(396, 246), (364, 258)], w=1.7, alpha=175, head=False)
+    caption(im, ["象地穿"])
+
+
+def s261(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 182), (380, 250)], w=2.4, head=False)
+    ink(d, bez((380, 250), (350, 296), (334, 318)), w=2.1, alpha=190, head=False)
+    ink(d, bez((380, 250), (410, 296), (426, 318)), w=2.1, alpha=190, head=False)
+    ink(d, [(334, 318), (324, 296)], w=1.6, alpha=165, head=False)
+    ink(d, [(426, 318), (436, 296)], w=1.6, alpha=165, head=False)
+    caption(im, ["分枲莖皮"])
+
+
+def s262(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x, sgn in ((352, -1), (408, 1)):
+        ink(d, [(x, 306), (x, 180)], w=1.9, alpha=195, head=False)
+        ink(d, bez((x, 246), (x + sgn * 20, 258), (x + sgn * 32, 278)), w=1.5, alpha=170, head=False)
+        ink(d, bez((x, 232), (x + sgn * 20, 244), (x + sgn * 32, 262)), w=1.5, alpha=170, head=False)
+        ink(d, [(x, 306), (x - 10, 322)], w=1.4, alpha=155, head=False)
+        ink(d, [(x, 306), (x + 10, 322)], w=1.4, alpha=155, head=False)
+    caption(im, ["微纖為功"])
+
+
+def s263(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(320, 190), (442, 190)], w=2.4, head=False)
+    ink(d, [(322, 192), (306, 216)], w=2.0, alpha=180, head=False)
+    ink(d, [(396, 172), (404, 190)], w=1.8, alpha=175, head=False)
+    for x, sgn in ((356, -1), (406, 1)):
+        ink(d, [(x, 306), (x, 216)], w=1.9, alpha=190, head=False)
+        ink(d, bez((x, 262), (x + sgn * 16, 274), (x + sgn * 26, 292)), w=1.5, alpha=168, head=False)
+        ink(d, bez((x, 250), (x + sgn * 16, 262), (x + sgn * 26, 280)), w=1.5, alpha=168, head=False)
+    caption(im, ["在屋下"])
+
+
+def s264(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((322, 240), (380, 268), (438, 240)), w=2.3, head=False)
+    ink(d, bez((322, 240), (380, 214), (438, 240)), w=2.3, head=False)
+    for x in (360, 400):
+        ell(d, x, 241, 11, 10, w=1.8, alpha=185)
+    ink(d, [(322, 240), (306, 214)], w=1.6, alpha=160, head=False)
+    caption(im, ["豆也"])
+
+
+def s265(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 262), (424, 262)], w=2.2, head=False)
+    ink(d, bez((372, 266), (360, 300), (346, 330)), w=1.8, alpha=172, head=False)
+    ink(d, bez((388, 266), (400, 300), (414, 330)), w=1.8, alpha=172, head=False)
+    ink(d, bez((362, 258), (346, 226), (330, 198)), w=2.1, alpha=198, head=False)
+    ink(d, bez((398, 258), (414, 226), (430, 198)), w=2.1, alpha=198, head=False)
+    ink(d, [(346, 330), (338, 312)], w=1.5, alpha=160, head=False)
+    ink(d, [(414, 330), (422, 312)], w=1.5, alpha=160, head=False)
+    caption(im, ["初生之題"])
+
+
+def s266(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(320, 300), (440, 300)], w=2.3, head=False)
+    for bx in (346, 380, 414):
+        for dx in (-9, 0, 9):
+            ink(d, bez((bx + dx, 298), (bx + dx * 1.2, 246), (bx + dx * 1.5, 196)), w=1.7, alpha=190, head=False)
+    caption(im, ["一種而久"])
+
+
+def s267(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((318, 194), (368, 210), (414, 196)), w=2.2, head=False)
+    ink(d, [(414, 196), (418, 214)], w=1.6, alpha=170, head=False)
+    ink(d, bez((418, 216), (386, 250), (392, 300)), w=2.3, head=False)
+    ink(d, bez((420, 216), (452, 254), (444, 300)), w=2.3, head=False)
+    ink(d, bez((392, 300), (418, 316), (444, 300)), w=2.1, alpha=195, head=False)
+    for x, dy in ((404, 250), (418, 246), (432, 250)):
+        ink(d, bez((x, dy), (x - 2, dy + 24), (x, dy + 46)), w=1.5, alpha=158, head=False)
+    caption(im, ["㼌也"])
+
+
+SCENES = {
+1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
           17: s017, 18: s018, 19: s019, 20: s020,
@@ -2732,9 +2914,12 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           228: s228, 229: s229, 230: s230, 231: s231, 232: s232, 233: s233, 234: s234, 235: s235, 236: s236,
           237: s237, 238: s238, 239: s239, 240: s240, 241: s241, 242: s242,
           243: s243, 244: s244, 245: s245, 246: s246, 247: s247, 248: s248,
-          249: s249, 250: s250}
+          249: s249, 250: s250,
+          251: s251, 252: s252, 253: s253, 254: s254, 255: s255, 256: s256,
+          257: s257, 258: s258, 259: s259, 260: s260, 261: s261, 262: s262,
+          263: s263, 264: s264, 265: s265, 266: s266, 267: s267}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -3410,7 +3595,46 @@ FIG2.update({
 })
 
 
+FIG2.update({
+251: dict(key="克", py="kè", xiang="屋下刻木", jie="任", tong="（不列屬字）",
+          note="「能」的本義是擔得起：不是打贏，是扛住；先能任而後能勝", concl="克者，非勝之謂，乃肩之謂"),
+252: dict(key="彔", py="lù", xiang="木上刻痕", jie="刻", tong="錄 · 祿 · 綠",
+          note="記錄之始是刻不是寫：刻入木三分，改不掉；凡被錄者都已刻在木上", concl="彔者，非錄之謂，乃刻木而見其跡"),
+253: dict(key="禾", py="hé", xiang="一株垂穗", jie="時", tong="秦 · 稱 · 程 · 種",
+          note="谷之名為禾，因它生得準時：二月生八月熟，恰在四時之中", concl="禾者，非穀之謂，乃得時之中"),
+254: dict(key="秝", py="lì", xiang="二禾留隙", jie="適", tong="（歷 · 曆）",
+          note="疏密之間有一個可數的度；不以密為勤，留其隙而各得其養", concl="秝者，非稀之謂，乃二禾之間有其適"),
+255: dict(key="黍", py="shǔ", xiang="散穗而下三點", jie="黏", tong="黎 · 黏",
+          note="黏是可用的性質不是缺陷：散者易炊而難聚，黏者難炊而能合", concl="黍者，非禾之謂，乃黏者"),
+256: dict(key="香", py="xiāng", xiang="上黍下甘", jie="芳", tong="馨",
+          note="香是穀氣不是花氣：古人聞香先想到飯熟；香在器，馨在室", concl="香者，非氣之謂，乃黍甘相合"),
+257: dict(key="米", py="mǐ", xiang="十字四點", jie="實", tong="粱 · 粒 · 精 · 氣",
+          note="米是「去」出來的：不在多，在淨；全者可以久藏，精者可以即食", concl="米者，非粟之謂，乃去殼之實"),
+258: dict(key="毇", py="huǐ", xiang="米與杵", jie="數", tong="（不列屬字）",
+          note="加工是有賬的：一斛得八斗，所損不是損耗，是度；每一分精都對應一分失", concl="毇者，非舂之謂，乃舂而有定數"),
+259: dict(key="臼", py="jiù", xiang="凹槽中一點", jie="受", tong="舂",
+          note="臼的全部意義是「凹」：掘地為臼，是把器變成處", concl="臼者，非器之謂，乃受舂之處"),
+260: dict(key="凶", py="xiōng", xiang="地穿成坑", jie="陷", tong="兇",
+          note="凶不是「壞」是「會掉下去」：凡讓人踏空的處所都是凶", concl="凶者，非惡之謂，乃地穿而陷"),
+261: dict(key="𣎳", py="pìn", xiang="莖下二分", jie="分", tong="（不列屬字）",
+          note="有用的東西常在裏面，須剝出來；皮與骨不分，則同棄", concl="𣎳者，非枲之謂，乃取其莖皮"),
+262: dict(key="𣏟", py="pài", xiang="二細莖並立", jie="微", tong="麻",
+          note="功不必在巨：一繩之微可系千鈞；世人重可見之形，器用之利常在不可見之微", concl="𣏟者，非麻之謂，乃微纖為功"),
+263: dict(key="麻", py="má", xiang="廣下二麻", jie="治", tong="靡",
+          note="野裏長的不算麻，屋下剝的才算；草木之名一加「广」，就成了工之名", concl="麻者，非草之謂，乃人所治於屋下"),
+264: dict(key="尗", py="shū", xiang="莢中二粒", jie="莢", tong="（不列屬字）",
+          note="豆之可貴在能自裹：有莢之實可以久藏，故為百穀之備", concl="尗者，非豆之謂，乃豆生之形"),
+265: dict(key="耑", py="duān", xiang="根芽俱在", jie="端", tong="（喘 · 湍）",
+          note="端不是「一頭」是「初生那一點」；今言端多指末，古義正相反", concl="耑者，非端之謂，乃初生之題"),
+266: dict(key="韭", py="jiǔ", xiang="地上三叢", jie="久", tong="（不列屬字）",
+          note="「久」不是「老」是「可再生」：一割一長，割而不絕，故能久", concl="韭者，非菜之謂，乃一種而久"),
+267: dict(key="瓜", py="guā", xiang="蔓上垂瓜", jie="垂", tong="瓞 · 瓣",
+          note="瓜不懸則不熟，人不待則不得：一物之成須有一段「掛着不動」的時間", concl="瓜者，非實之謂，乃蔓上之垂"),
+})
+
+
 def build(n):
+
 
     img = paper(n)
     skyline(img, n)
