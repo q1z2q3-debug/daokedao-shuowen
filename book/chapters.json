@@ -1,0 +1,119 @@
+{
+ "version": "0.1.0",
+ "total_pian": 14,
+ "count": 14,
+ "chapters": [
+  {
+   "no": 1,
+   "key": "一",
+   "py": "yī",
+   "pian": 1,
+   "title": "一",
+   "file": "k/001.md"
+  },
+  {
+   "no": 2,
+   "key": "丄",
+   "py": "shàng",
+   "pian": 1,
+   "title": "丄",
+   "file": "k/002.md"
+  },
+  {
+   "no": 3,
+   "key": "示",
+   "py": "shì",
+   "pian": 1,
+   "title": "示",
+   "file": "k/003.md"
+  },
+  {
+   "no": 4,
+   "key": "三",
+   "py": "sān",
+   "pian": 1,
+   "title": "三",
+   "file": "k/004.md"
+  },
+  {
+   "no": 5,
+   "key": "王",
+   "py": "wáng",
+   "pian": 1,
+   "title": "王",
+   "file": "k/005.md"
+  },
+  {
+   "no": 6,
+   "key": "玉",
+   "py": "yù",
+   "pian": 1,
+   "title": "玉",
+   "file": "k/006.md"
+  },
+  {
+   "no": 7,
+   "key": "玨",
+   "py": "jué",
+   "pian": 1,
+   "title": "玨",
+   "file": "k/007.md"
+  },
+  {
+   "no": 8,
+   "key": "气",
+   "py": "qì",
+   "pian": 1,
+   "title": "气",
+   "file": "k/008.md"
+  },
+  {
+   "no": 9,
+   "key": "士",
+   "py": "shì",
+   "pian": 1,
+   "title": "士",
+   "file": "k/009.md"
+  },
+  {
+   "no": 10,
+   "key": "丨",
+   "py": "gǔn",
+   "pian": 1,
+   "title": "丨",
+   "file": "k/010.md"
+  },
+  {
+   "no": 11,
+   "key": "屮",
+   "py": "chè",
+   "pian": 1,
+   "title": "屮",
+   "file": "k/011.md"
+  },
+  {
+   "no": 12,
+   "key": "艸",
+   "py": "cǎo",
+   "pian": 1,
+   "title": "艸",
+   "file": "k/012.md"
+  },
+  {
+   "no": 13,
+   "key": "蓐",
+   "py": "rù",
+   "pian": 1,
+   "title": "蓐",
+   "file": "k/013.md"
+  },
+  {
+   "no": 14,
+   "key": "茻",
+   "py": "mǎng",
+   "pian": 1,
+   "title": "茻",
+   "file": "k/014.md"
+  }
+ ]
+}
