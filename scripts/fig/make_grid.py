@@ -18,7 +18,7 @@ KAI = "/usr/share/fonts/truetype/arphic/ukai.ttc"
 SERIF = "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc"
 
 # 上古字形的通行正字（页面上写正字，篆形另见正文）
-ZHENG = {"𧮫": "腭", "丄": "上", "丨": "丨", "屮": "屮", "艸": "艸", "蓐": "蓐", "茻": "茻", "玨": "珏"}
+ZHENG = {"丄": "上", "丨": "丨", "屮": "屮", "艸": "艸", "蓐": "蓐", "茻": "茻", "玨": "珏"}
 
 
 def dash_line(d, p0, p1, dash=14, gap=10, col=DASH, w=2):
@@ -42,6 +42,14 @@ def build(no, ch, py=""):
     dash_line(d, (m, cy), (S - m, cy))
     dash_line(d, (cx, m), (cx, S - m))
     ch0 = ZHENG.get(ch, ch)
+    GLYPH = {"𧮫": "kuo.png"}
+    if ch in GLYPH:
+        g = Image.open(os.path.join(ROOT, "docs/assets/glyph", GLYPH[ch]).replace("tian", "glyph"))
+        g = g.convert("RGBA").resize((int(S * 0.66), int(S * 0.66)), Image.LANCZOS)
+        img = img.convert("RGBA")
+        img.paste(g, (int((S - g.width) / 2), int((S - g.height) / 2)), g)
+        img.convert("RGB").save(os.path.join(OUT, "%03d.png" % no), optimize=True)
+        return ch
     # 字号按字宽自适应：一、三之类窄字略放大
     size = 196
     path = KAI

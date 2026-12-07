@@ -719,6 +719,48 @@ def s048(im):
     caption(im, ["口上阿也"])
 
 
+
+def s049(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    hw, hh, cy = 54, 40, 152
+    ink(d, [(380 - hw, cy - hh), (380 + hw, cy - hh)], w=4.0, head=False)
+    ink(d, [(380 + hw, cy - hh), (380 + hw, cy + hh)], w=4.0, head=False)
+    ink(d, [(380 + hw, cy + hh), (380 - hw, cy + hh)], w=4.0, head=False)
+    ink(d, [(380 - hw, cy + hh), (380 - hw, cy - hh)], w=4.0, head=False)
+    ink(d, [(380, cy + hh), (380, 236)], w=3.4, head=False)
+    ink(d, bez((380, 236), (372, 274), (338, 292)), w=3.4, head=False)
+    ink(d, bez((380, 236), (388, 274), (422, 292)), w=1.8, alpha=110, head=False)
+    caption(im, ["語已詞也"])
+
+
+def s050(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380 - 62, 168), (380 + 62, 168), (380 + 62, 292), (380 - 62, 292), (380 - 62, 168)], w=4.2, head=False)
+    ink(d, [(380 - 30, 214), (380 + 30, 214), (380 + 30, 268), (380 - 30, 268), (380 - 30, 214)], w=2.6, head=False)
+    caption(im, ["言之訥也"])
+
+
+def s051(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380 - 52, 168), (380 + 52, 168), (380 + 52, 246), (380 - 52, 246), (380 - 52, 168)], w=4.0, head=False)
+    ink(d, bez((446, 206), (500, 240), (470, 316)), w=3.6, head=False)
+    ink(d, bez((512, 210), (456, 246), (488, 314)), w=3.2, alpha=200, head=False)
+    caption(im, ["曲也"])
+
+
+def s052(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    A, lam, cy = 22.0, 104.0, 240.0
+    for phase in (0.0, math.pi):
+        pts = []
+        for i in range(241):
+            x = 300 + i * 0.62
+            t = (x - 300) * 2 * math.pi / lam + phase
+            pts.append((x, cy + A * math.sin(t)))
+        ink(d, pts, w=4.0, head=False)
+    caption(im, ["相糾繚也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -729,7 +771,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           33: s033, 34: s034, 35: s035, 36: s036,
           37: s037, 38: s038, 39: s039, 40: s040,
           41: s041, 42: s042, 43: s043, 44: s044,
-          45: s045, 46: s046, 47: s047, 48: s048}
+          45: s045, 46: s046, 47: s047, 48: s048,
+          49: s049, 50: s050, 51: s051, 52: s052}
 CN = "〇一二三四五六七八九"
 
 
@@ -804,6 +847,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    49: dict(key="只", py="zhǐ", xiang="口下气垂", jie="語已",
+            tong="（单文部，无属文）", note="说完不是无，是气改了方向：由平出转为下垂",
+            concl="已者，非无之谓，乃气落之谓"),
+    50: dict(key="㕯", py="nè", xiang="口内藏内", jie="訥",
+            tong="（单文部，无属文）", note="讷不是卡住，是往回收；急处惧处敬处话都往里",
+            concl="訥者，非无言之谓，乃言而未出之谓"),
+    51: dict(key="句", py="gōu", xiang="口带曲钩", jie="曲",
+            tong="拘 · 笱 · 鉤", note="直只能顶，曲才能兜；三字共点不在材质，在曲",
+            concl="句者，非折之谓，乃曲而能留之谓"),
+    52: dict(key="丩", py="jiū", xiang="两线相绞", jie="糾",
+            tong="𠧪", note="同向两线永远绞不成结；异向才绞得住",
+            concl="糾者，非亂之謂，乃異向而相結之謂"),
     45: dict(key="㗊", py="jí", xiang="四口围方", jie="滿",
             tong="器 · 囂 · 歰", note="四口齐开谁也听不清；读若戢，满而后收",
             concl="㗊者，非声之盛，乃声之尽"),
