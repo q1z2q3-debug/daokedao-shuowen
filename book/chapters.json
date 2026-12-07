@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
- "total_pian": 4,
- "count": 131,
+ "total_pian": 5,
+ "count": 148,
  "chapters": [
   {
    "no": 1,
@@ -1050,6 +1050,142 @@
    "pian": 4,
    "title": "歹",
    "file": "k/131.md"
+  },
+  {
+   "no": 132,
+   "key": "死",
+   "py": "sǐ",
+   "pian": 4,
+   "title": "死",
+   "file": "k/132.md"
+  },
+  {
+   "no": 133,
+   "key": "冎",
+   "py": "guǎ",
+   "pian": 4,
+   "title": "冎",
+   "file": "k/133.md"
+  },
+  {
+   "no": 134,
+   "key": "骨",
+   "py": "gǔ",
+   "pian": 4,
+   "title": "骨",
+   "file": "k/134.md"
+  },
+  {
+   "no": 135,
+   "key": "肉",
+   "py": "ròu",
+   "pian": 4,
+   "title": "肉",
+   "file": "k/135.md"
+  },
+  {
+   "no": 136,
+   "key": "筋",
+   "py": "jīn",
+   "pian": 4,
+   "title": "筋",
+   "file": "k/136.md"
+  },
+  {
+   "no": 137,
+   "key": "刀",
+   "py": "dāo",
+   "pian": 4,
+   "title": "刀",
+   "file": "k/137.md"
+  },
+  {
+   "no": 138,
+   "key": "刃",
+   "py": "rèn",
+   "pian": 4,
+   "title": "刃",
+   "file": "k/138.md"
+  },
+  {
+   "no": 139,
+   "key": "㓞",
+   "py": "qià",
+   "pian": 4,
+   "title": "㓞",
+   "file": "k/139.md"
+  },
+  {
+   "no": 140,
+   "key": "丯",
+   "py": "jiè",
+   "pian": 4,
+   "title": "丯",
+   "file": "k/140.md"
+  },
+  {
+   "no": 141,
+   "key": "耒",
+   "py": "lěi",
+   "pian": 4,
+   "title": "耒",
+   "file": "k/141.md"
+  },
+  {
+   "no": 142,
+   "key": "角",
+   "py": "jiǎo",
+   "pian": 4,
+   "title": "角",
+   "file": "k/142.md"
+  },
+  {
+   "no": 143,
+   "key": "竹",
+   "py": "zhú",
+   "pian": 5,
+   "title": "竹",
+   "file": "k/143.md"
+  },
+  {
+   "no": 144,
+   "key": "箕",
+   "py": "jī",
+   "pian": 5,
+   "title": "箕",
+   "file": "k/144.md"
+  },
+  {
+   "no": 145,
+   "key": "丌",
+   "py": "jī",
+   "pian": 5,
+   "title": "丌",
+   "file": "k/145.md"
+  },
+  {
+   "no": 146,
+   "key": "左",
+   "py": "zuǒ",
+   "pian": 5,
+   "title": "左",
+   "file": "k/146.md"
+  },
+  {
+   "no": 147,
+   "key": "工",
+   "py": "gōng",
+   "pian": 5,
+   "title": "工",
+   "file": "k/147.md"
+  },
+  {
+   "no": 148,
+   "key": "㠭",
+   "py": "zhǎn",
+   "pian": 5,
+   "title": "㠭",
+   "file": "k/148.md"
   }
  ]
 }

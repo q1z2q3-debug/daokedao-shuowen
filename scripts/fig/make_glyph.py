@@ -44,6 +44,7 @@ def build():
     build_piao()
     build_can2()
     build_zhuan()
+    build_qia()
 
 
 def build_kuo():
@@ -341,6 +342,21 @@ def build_zhuan():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "zhuan.png"), optimize=True)
     print("glyph zhuan.png saved")
+
+
+def build_qia():
+    """㓞：刻也——左为散草（丯），右为刀直入其間。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    for i in range(4):
+        x = 48 + i * 34
+        stroke(d, bezpts((x, 344), (x + 16, 240), (x + 30 + i * 4, 126 + i * 12)), 10, 3, k)
+    stroke(d, bezpts((300, 92), (292, 200), (268, 300)), 13, 8, k)
+    d.line([(268 * k, 300 * k), (330 * k, 318 * k)], fill=INK, width=int(12 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "qia.png"), optimize=True)
+    print("glyph qia.png saved")
 
 
 if __name__ == "__main__":

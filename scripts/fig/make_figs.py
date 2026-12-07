@@ -1551,6 +1551,156 @@ def s131(im):
     caption(im, ["列骨之殘"])
 
 
+def s132(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(332, 196), (332, 274)], w=2.8, head=False)
+    ink(d, [(332, 196), (386, 196)], w=2.2, alpha=200, head=False)
+    ink(d, bez((432, 188), (420, 236), (424, 280)), w=2.8, head=False)
+    ink(d, [(416, 286), (444, 286)], w=2.2, head=False)
+    caption(im, ["人所離也"])
+
+
+def s133(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((336, 214), (380, 190), (424, 214)), w=2.8, head=False)
+    for i, x in enumerate((352, 376, 400, 420)):
+        ink(d, [(x, 214), (x - 6 + i * 4, 278)], w=2.2, alpha=200, head=False)
+    caption(im, ["剔肉置骨"])
+
+
+def s134(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 196), (420, 196), (420, 272), (340, 272), (340, 196)], w=2.6, head=False)
+    ink(d, [(356, 224), (404, 224)], w=2.0, alpha=190, head=False)
+    ink(d, [(356, 248), (404, 248)], w=2.0, alpha=170, head=False)
+    caption(im, ["肉之覈也"])
+
+
+def s135(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(338, 202), (426, 202), (420, 270), (344, 270), (338, 202)], w=2.6, head=False)
+    ink(d, [(352, 216), (376, 256)], w=1.8, alpha=170, head=False)
+    ink(d, [(384, 214), (404, 252)], w=1.8, alpha=170, head=False)
+    caption(im, ["胾肉"])
+
+
+def s136(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 200), (424, 206), (418, 268), (342, 262), (336, 200)], w=2.6, head=False)
+    ink(d, [(352, 262), (398, 212)], w=2.6, head=False)
+    ink(d, [(368, 264), (412, 216)], w=2.2, alpha=190, head=False)
+    ink(d, [(440, 214), (452, 214)], w=1.8, alpha=160, head=False)
+    ink(d, [(440, 244), (452, 244)], w=1.8, alpha=160, head=False)
+    caption(im, ["肉之力也"])
+
+
+def s137(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((298, 268), (378, 246), (456, 264)), w=2.6, head=False)
+    ink(d, bez((298, 268), (380, 300), (456, 264)), w=2.4, head=False)
+    ink(d, [(298, 268), (268, 276)], w=3.2, head=False)
+    ink(d, [(268, 264), (258, 290)], w=2.6, head=False)
+    caption(im, ["兵也"])
+
+
+def s138(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((298, 268), (378, 246), (456, 264)), w=2.4, head=False)
+    ink(d, bez((298, 268), (380, 302), (456, 264)), w=4.4, head=False)
+    ink(d, [(298, 268), (268, 276)], w=3.2, head=False)
+    ink(d, [(268, 264), (258, 290)], w=2.6, head=False)
+    caption(im, ["刀堅也"])
+
+
+def s139(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, x in enumerate((330, 360, 392)):
+        ink(d, bez((x, 276), (x + 12, 234), (x + 20 + i * 3, 196)), w=2.2, alpha=190, head=False)
+    ink(d, bez((440, 176), (426, 216), (412, 252)), w=2.8, head=False)
+    caption(im, ["刻也"])
+
+
+def s140(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, x in enumerate((326, 352, 380, 408, 434)):
+        ink(d, bez((x, 282), (x + 10 + i * 3, 238), (x + 16 + i * 5, 192 - i * 4)), w=2.2, alpha=200 - i * 12, head=False)
+    caption(im, ["艸蔡也"])
+
+
+def s141(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 194), (380, 194), (382, 268)], w=2.8, head=False)
+    ink(d, [(382, 268), (418, 268)], w=2.6, head=False)
+    ink(d, [(418, 268), (424, 286)], w=2.2, head=False)
+    ink(d, [(360, 214), (360, 240)], w=1.8, alpha=170, head=False)
+    caption(im, ["手耕曲木"])
+
+
+def s142(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((356, 286), (390, 236), (420, 178)), w=3.0, head=False)
+    for i in range(3):
+        ink(d, [(374 - i * 2, 258 - i * 22), (400 - i * 4, 244 - i * 22)], w=1.8, alpha=170 - i * 20, head=False)
+    caption(im, ["獸角也"])
+
+
+def s143(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x0 in (352, 408):
+        ink(d, [(x0, 220), (x0, 286)], w=2.8, head=False)
+        for k in (246, 272):
+            ink(d, [(x0 - 6, k), (x0 + 6, k)], w=2.0, alpha=190, head=False)
+        ink(d, bez((x0 + 4, 262), (x0 + 16, 264), (x0 + 20, 278)), w=2.2, head=False)
+        ink(d, bez((x0 + 4, 240), (x0 + 16, 242), (x0 + 20, 256)), w=2.2, head=False)
+    caption(im, ["冬生艸也"])
+
+
+def s144(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(318, 200), (436, 200)], w=2.6, head=False)
+    ink(d, [(318, 200), (334, 258), (420, 258), (436, 200)], w=2.6, head=False)
+    ink(d, [(350, 258), (346, 282)], w=2.2, head=False)
+    ink(d, [(404, 258), (408, 282)], w=2.2, head=False)
+    ink(d, [(436, 200), (456, 214)], w=2.2, head=False)
+    caption(im, ["簸也"])
+
+
+def s145(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 216), (446, 216)], w=3.0, head=False)
+    ink(d, [(348, 216), (340, 280)], w=2.4, head=False)
+    ink(d, [(428, 216), (436, 280)], w=2.4, head=False)
+    caption(im, ["下基也"])
+
+
+def s146(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand3(d, 356, 262, 1, 0.95)
+    ink(d, [(430, 216), (474, 216)], w=2.4, head=False)
+    ink(d, [(452, 216), (452, 262)], w=2.4, head=False)
+    ink(d, [(430, 262), (474, 262)], w=2.4, head=False)
+    caption(im, ["手相左助"])
+
+
+def s147(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(338, 202), (424, 202)], w=2.8, head=False)
+    ink(d, [(338, 262), (424, 262)], w=2.8, head=False)
+    ink(d, [(380, 202), (380, 262)], w=2.6, head=False)
+    caption(im, ["巧飾也"])
+
+
+def s148(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for dy in (0, 58):
+        for dx in (0, 62):
+            x, y = 322 + dx, 178 + dy
+            ink(d, [(x, y), (x + 46, y)], w=2.0, head=False)
+            ink(d, [(x + 23, y), (x + 23, y + 38)], w=1.8, head=False)
+            ink(d, [(x, y + 38), (x + 46, y + 38)], w=2.0, head=False)
+    caption(im, ["極巧視之"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -1571,9 +1721,11 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           73: s073, 74: s074, 75: s075, 76: s076,
           77: s077, 78: s078, 79: s079, 80: s080, 81: s081, 82: s082, 83: s083, 84: s084, 85: s085, 86: s086, 87: s087, 88: s088, 89: s089, 90: s090, 91: s091, 92: s092, 93: s093, 94: s094, 95: s095, 96: s096, 97: s097, 98: s098, 99: s099, 100: s100, 101: s101, 102: s102, 103: s103, 104: s104, 105: s105, 106: s106, 107: s107, 108: s108, 109: s109, 110: s110, 111: s111, 112: s112, 113: s113, 114: s114, 115: s115, 116: s116, 117: s117, 118: s118, 119: s119, 120: s120,
           121: s121, 122: s122, 123: s123, 124: s124, 125: s125, 126: s126, 127: s127,
-          128: s128, 129: s129, 130: s130, 131: s131}
+          128: s128, 129: s129, 130: s130, 131: s131, 132: s132, 133: s133, 134: s134, 135: s135, 136: s136,
+          137: s137, 138: s138, 139: s139, 140: s140, 141: s141, 142: s142,
+          143: s143, 144: s144, 145: s145, 146: s146, 147: s147, 148: s148}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -1980,6 +2132,44 @@ FIG2.update({
           note="通是把隔斷打通；破壞留缺口，洞穿有彼端", concl="𣦼者，非殘之謂，乃殘而穿之"),
 131: dict(key="歹", py="è", xiang="半冎之骨", jie="殘", tong="死 · 殂 · 殤 · 殯",
           note="死是「餘下」的狀態，不是「離去」的動作", concl="歹者，非死之謂，乃骨之殘"),
+})
+
+
+FIG2.update({
+132: dict(key="死", py="sǐ", xiang="殘骨與人並立", jie="離", tong="薨 · 歾 · 殪",
+          note="死非消失，是分離：兩處俱存而不相接", concl="死者，非盡之謂，乃離之謂"),
+133: dict(key="冎", py="guǎ", xiang="去肉之骨", jie="見骨", tong="別 · 骨",
+          note="骨不作完整之軀，只作支架：所存者，撐過一切的部分", concl="冎者，非骨之謂，乃去肉而見之謂"),
+134: dict(key="骨", py="gǔ", xiang="冎中有肉", jie="覈", tong="體 · 骾 · 骰",
+          note="去肉則成冎，有肉則成骨：同架兩境", concl="骨者，非堅之謂，乃肉之覈"),
+135: dict(key="肉", py="ròu", xiang="一方胾肉", jie="胾", tong="肌 · 肥 · 肖",
+          note="在身為肌，在案為肉；位置一變，名亦一變", concl="肉者，非體之謂，乃可食之謂"),
+136: dict(key="筋", py="jīn", xiang="肉中一束", jie="力", tong="腱",
+          note="力有形體，不是氣勢；竹中空而節堅，是紋理之強", concl="筋者，非力之謂，乃力之所由生"),
+137: dict(key="刀", py="dāo", xiang="一側出刃", jie="兵", tong="刺 · 割 · 刑 · 則",
+          note="兩面皆利者不成刀；有所鈍，才有所利", concl="刀者，非利之謂，乃一刃之謂"),
+138: dict(key="刃", py="rèn", xiang="刀上重一線", jie="堅處", tong="刅",
+          note="鋒利不是遍布，是集中；能入者，必極窄", concl="刃者，非刀之謂，乃刀之堅處"),
+139: dict(key="㓞", py="qià", xiang="刀入散草", jie="刻", tong="契 · 齧",
+          note="刻是留痕，不是斷絕；寫可擦，刻難滅", concl="㓞者，非刻之謂，乃刻而有界"),
+140: dict(key="丯", py="jiè", xiang="草散不齊", jie="亂", tong="（為聲為形，散在它部）",
+          note="天之散為野，手之散為拙；亂之當否在其有無可歸", concl="丯者，非亂之謂，乃草生之散"),
+141: dict(key="耒", py="lěi", xiang="曲木推草", jie="推", tong="耕 · 耤 · 耦",
+          note="掘者直下，推者斜入而前行；一曲字，即全部農學", concl="耒者，非耕之謂，乃手耕之木"),
+142: dict(key="角", py="jiǎo", xiang="外張內收", jie="抵", tong="解 · 觸 · 觴",
+          note="護與犯，共用一件東西；先認其形，再談其用", concl="角者，非骨之謂，乃能抵之謂"),
+143: dict(key="竹", py="zhú", xiang="二枝有節", jie="冬生", tong="簡 · 篇 · 籍 · 算",
+          note="中空故柔，有節故剛；一物之內，剛在其節", concl="竹者，非草之謂，乃冬生而有節"),
+144: dict(key="箕", py="jī", xiang="竹體三足", jie="簸", tong="簸",
+          note="分不必手挑：借風一過，糠自去而米自留", concl="箕者，非器之謂，乃簸而分"),
+145: dict(key="丌", py="jī", xiang="一橫二足", jie="薦", tong="典 · 奠",
+          note="承物者自身須穩；托舉者不顯其功", concl="丌者，非基之謂，乃荐物而承"),
+146: dict(key="左", py="zuǒ", xiang="手與工並", jie="助", tong="差",
+          note="助者主在其人，我在其側；代者我據其位", concl="左者，非位之謂，乃手之助"),
+147: dict(key="工", py="gōng", xiang="三筆平直", jie="矩", tong="巧 · 式 · 巨",
+          note="無矩之巧偶然得之，有矩之巧可以復得", concl="工者，非巧之謂，乃有矩之謂"),
+148: dict(key="㠭", py="zhǎn", xiang="四工並列", jie="察", tong="展",
+          note="極巧不在做，在辨：四重的檢驗，不是四倍的手藝", concl="㠭者，非巧之謂，乃極巧而視之"),
 })
 
 
