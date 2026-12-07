@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 3,
- "count": 80,
+ "count": 97,
  "chapters": [
   {
    "no": 1,
@@ -642,6 +642,142 @@
    "pian": 3,
    "title": "𦘒",
    "file": "k/080.md"
+  },
+  {
+   "no": 81,
+   "key": "聿",
+   "py": "yù",
+   "pian": 3,
+   "title": "聿",
+   "file": "k/081.md"
+  },
+  {
+   "no": 82,
+   "key": "畫",
+   "py": "huà",
+   "pian": 3,
+   "title": "畫",
+   "file": "k/082.md"
+  },
+  {
+   "no": 83,
+   "key": "隶",
+   "py": "dài",
+   "pian": 3,
+   "title": "隶",
+   "file": "k/083.md"
+  },
+  {
+   "no": 84,
+   "key": "臤",
+   "py": "qiān",
+   "pian": 3,
+   "title": "臤",
+   "file": "k/084.md"
+  },
+  {
+   "no": 85,
+   "key": "臣",
+   "py": "chén",
+   "pian": 3,
+   "title": "臣",
+   "file": "k/085.md"
+  },
+  {
+   "no": 86,
+   "key": "殳",
+   "py": "shū",
+   "pian": 3,
+   "title": "殳",
+   "file": "k/086.md"
+  },
+  {
+   "no": 87,
+   "key": "殺",
+   "py": "shā",
+   "pian": 3,
+   "title": "殺",
+   "file": "k/087.md"
+  },
+  {
+   "no": 88,
+   "key": "𠘧",
+   "py": "shū",
+   "pian": 3,
+   "title": "𠘧",
+   "file": "k/088.md"
+  },
+  {
+   "no": 89,
+   "key": "寸",
+   "py": "cùn",
+   "pian": 3,
+   "title": "寸",
+   "file": "k/089.md"
+  },
+  {
+   "no": 90,
+   "key": "皮",
+   "py": "pí",
+   "pian": 3,
+   "title": "皮",
+   "file": "k/090.md"
+  },
+  {
+   "no": 91,
+   "key": "㼱",
+   "py": "ruǎn",
+   "pian": 3,
+   "title": "㼱",
+   "file": "k/091.md"
+  },
+  {
+   "no": 92,
+   "key": "攴",
+   "py": "pū",
+   "pian": 3,
+   "title": "攴",
+   "file": "k/092.md"
+  },
+  {
+   "no": 93,
+   "key": "教",
+   "py": "jiāo",
+   "pian": 3,
+   "title": "教",
+   "file": "k/093.md"
+  },
+  {
+   "no": 94,
+   "key": "卜",
+   "py": "bǔ",
+   "pian": 3,
+   "title": "卜",
+   "file": "k/094.md"
+  },
+  {
+   "no": 95,
+   "key": "用",
+   "py": "yòng",
+   "pian": 3,
+   "title": "用",
+   "file": "k/095.md"
+  },
+  {
+   "no": 96,
+   "key": "爻",
+   "py": "yáo",
+   "pian": 3,
+   "title": "爻",
+   "file": "k/096.md"
+  },
+  {
+   "no": 97,
+   "key": "㸚",
+   "py": "lǐ",
+   "pian": 3,
+   "title": "㸚",
+   "file": "k/097.md"
   }
  ]
 }

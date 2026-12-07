@@ -35,6 +35,7 @@ def build():
     build_pan()
     build_chen()
     build_li2()
+    build_shu2()
 
 
 def build_kuo():
@@ -203,6 +204,19 @@ def build_li2():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "li2.png"), optimize=True)
     print("glyph li2.png saved")
+
+def build_shu2():
+    """𠘧：鸟之短羽——两笔短撇相背而下，端收锋，如未举之翼。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    stroke(d, bezpts((196, 128), (164, 168), (104, 244)), 12, 3, k)
+    stroke(d, bezpts((204, 128), (236, 168), (296, 244)), 12, 3, k)
+    stroke(d, bezpts((150, 262), (200, 276), (250, 262)), 6, 2, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "shu2.png"), optimize=True)
+    print("glyph shu2.png saved")
+
 
 if __name__ == "__main__":
     build()

@@ -1103,6 +1103,153 @@ def s080(im):
     caption(im, ["手之疌巧也"])
 
 
+def s081(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, 152), (380, 266)], w=3.2, head=False)
+    ink(d, [(371, 176), (389, 176)], w=2.2, head=False)
+    for dx in (-6, 0, 6):
+        ink(d, [(380 + dx, 176), (380 + dx * 1.5, 158)], w=1.8, alpha=190, head=False)
+    ink(d, [(296, 200), (350, 192)], w=2.2, alpha=150, head=False)
+    _hand3(d, 380, 264, 1, 1.0)
+    caption(im, ["所以書也"])
+
+
+def s082(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(310, 176), (438, 176), (438, 272), (310, 272), (310, 176)], w=2.8, head=False)
+    ink(d, [(374, 176), (374, 272)], w=2.2, alpha=200, head=False)
+    ink(d, [(310, 224), (438, 224)], w=2.2, alpha=200, head=False)
+    ink(d, [(470, 180), (470, 254)], w=3.0, head=False)
+    ink(d, [(470, 180), (458, 172)], w=2.2, head=False)
+    _hand3(d, 470, 268, 1, 1.0)
+    caption(im, ["界也"])
+
+
+def s083(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((470, 196), (418, 214), (356, 246)), w=3.2, head=False)
+    ink(d, bez((470, 196), (452, 190), (438, 194)), w=2.0, alpha=160, head=False)
+    _hand3(d, 346, 262, 1, 1.0)
+    caption(im, ["及也"])
+
+
+def s084(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(374, 238), (412, 238), (410, 280), (376, 282), (374, 238)], w=2.8, head=False)
+    ink(d, [(376, 260), (410, 260)], w=2.0, alpha=200, head=False)
+    ink(d, bez((392, 200), (396, 184), (400, 170)), w=3.0, head=False)
+    ink(d, bez((350, 218), (392, 202), (434, 218)), w=3.4, head=False)
+    for fx, tx in ((358, 354), (392, 392), (426, 430)):
+        ink(d, bez((fx, 216), ((fx + tx) / 2, 232), (tx, 246)), w=2.4, head=True)
+    caption(im, ["堅也"])
+
+
+def s085(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(372, 180), (412, 178), (410, 250), (374, 252), (372, 180)], w=2.8, head=False)
+    ink(d, [(374, 212), (410, 212)], w=2.0, alpha=200, head=False)
+    ink(d, [(392, 252), (392, 278)], w=2.6, head=False)
+    caption(im, ["牽也"])
+
+
+def s086(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(376, 148), (376, 258)], w=3.4, head=False)
+    for y in (176, 200, 224):
+        ink(d, [(368, y), (384, y)], w=1.8, alpha=170, head=False)
+    _hand3(d, 376, 272, 1, 0.92)
+    caption(im, ["以杸殊人"])
+
+
+def s087(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((452, 166), (416, 212), (388, 250)), w=3.4, head=False)
+    ink(d, [(336, 266), (424, 266)], w=2.8, head=False)
+    ink(d, [(388, 250), (392, 264)], w=2.2, alpha=150, head=False)
+    caption(im, ["戮也"])
+
+
+def s088(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((392, 214), (360, 250), (322, 292)), w=3.0, head=False)
+    ink(d, bez((398, 214), (430, 250), (468, 292)), w=3.0, head=False)
+    ink(d, bez((356, 250), (376, 262), (396, 250)), w=1.8, alpha=140, head=False)
+    caption(im, ["短羽飛𠘧𠘧"])
+
+
+def s089(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand3(d, 392, 232, 1, 1.05)
+    ink(d, [(330, 286), (452, 286)], w=2.6, alpha=210, head=False)
+    caption(im, ["十分也"])
+
+
+def s090(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(392, 188), (462, 196), (454, 268), (386, 262), (392, 188)], w=2.8, head=False)
+    ink(d, bez((404, 206), (418, 232), (410, 258)), w=1.8, alpha=150, head=False)
+    _hand3(d, 360, 274, 1, 0.95)
+    caption(im, ["剝取獸革"])
+
+
+def s091(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(388, 190), (462, 200), (456, 268), (386, 260), (388, 190)], w=2.8, head=False)
+    ink(d, bez((402, 206), (416, 232), (408, 258)), w=1.8, alpha=150, head=False)
+    ink(d, bez((456, 214), (440, 240), (446, 262)), w=1.8, alpha=150, head=False)
+    _hand3(d, 348, 264, 1, 0.95)
+    _hand3(d, 476, 268, -1, 0.95)
+    caption(im, ["柔韋也"])
+
+
+def s092(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(372, 208), (372, 258)], w=3.4, head=False)
+    ink(d, [(372, 208), (388, 196)], w=2.6, head=False)
+    _hand3(d, 372, 272, 1, 0.92)
+    caption(im, ["小擊也"])
+
+
+def s093(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(368, 186), (432, 186)], w=2.8, head=False)
+    ink(d, [(400, 186), (400, 150)], w=2.6, head=False)
+    ink(d, [(356, 240), (444, 240)], w=2.8, head=False)
+    ink(d, bez((400, 240), (392, 268), (396, 284)), w=2.6, head=False)
+    ink(d, [(384, 262), (414, 262)], w=2.0, alpha=190, head=False)
+    caption(im, ["上所施下所效"])
+
+
+def s094(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(378, 186), (378, 288)], w=3.2, head=False)
+    ink(d, [(378, 186), (376, 172)], w=2.2, alpha=160, head=False)
+    ink(d, [(348, 238), (420, 238)], w=2.6, head=False)
+    caption(im, ["灼剝龜也"])
+
+
+def s095(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(342, 190), (418, 190), (418, 268), (342, 268), (342, 190)], w=2.8, head=False)
+    ink(d, [(380, 156), (380, 288)], w=3.0, head=False)
+    caption(im, ["可施行也"])
+
+
+def s096(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(346, 196), (414, 284)], w=3.2, head=False)
+    ink(d, [(414, 196), (346, 284)], w=3.2, head=False)
+    caption(im, ["交也"])
+
+
+def s097(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for dy in (0, 56):
+        ink(d, [(350, 176 + dy), (410, 240 + dy)], w=3.0, head=False)
+        ink(d, [(410, 176 + dy), (350, 240 + dy)], w=3.0, head=False)
+    caption(im, ["二爻也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -1121,7 +1268,8 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           65: s065, 66: s066, 67: s067, 68: s068,
           69: s069, 70: s070, 71: s071, 72: s072,
           73: s073, 74: s074, 75: s075, 76: s076,
-          77: s077, 78: s078, 79: s079, 80: s080}
+          77: s077, 78: s078, 79: s079, 80: s080, 81: s081, 82: s082, 83: s083, 84: s084, 85: s085, 86: s086, 87: s087, 88: s088, 89: s089, 90: s090, 91: s091, 92: s092, 93: s093, 94: s094, 95: s095, 96: s096, 97: s097}
+GLYPH_IMG = {"𠘧": "shu2.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -1401,6 +1549,52 @@ FIG2 = {
 }
 
 
+FIG2.update({
+ 81: dict(key="聿", py="yù", xiang="手持筆桿", jie="書", tong="書 · 筆 · 律",
+          note="筆下有準，一畫既定，餘畫皆自此生", concl="聿者，非筆之謂，乃手之所以書之謂"),
+ 82: dict(key="畫", py="huà", xiang="田有四界", jie="界", tong="劃 · 晝",
+          note="界非牆，是可再分之限；先分後畫，色不奪界", concl="畫者，非圖之謂，乃界之謂"),
+ 83: dict(key="隶", py="dài", xiang="手執獸尾", jie="及", tong="隸 · 逮",
+          note="執尾則手有着，着而不制，故及而不奪", concl="隶者，非及之謂，乃自後而及之謂"),
+ 84: dict(key="臤", py="qiān", xiang="手按屈形", jie="堅", tong="緊 · 堅 · 賢",
+          note="硬者拒力，堅者受力；受而不潰，是為堅", concl="堅者，非剛之謂，乃手能握之謂"),
+ 85: dict(key="臣", py="chén", xiang="屈服之形", jie="任", tong="臧 · 臥",
+          note="目豎守中，身屈任重；屈其形而心不伏", concl="臣者，非服之謂，乃屈而能任之謂"),
+})
+
+
+FIG2.update({
+ 86: dict(key="殳", py="shū", xiang="杖積竹八觚", jie="擊", tong="杸 · 㱿",
+          note="力須有柄，棱多則受力勻；器之善在能傳力", concl="殳者，非兵之謂，乃以手授力之謂"),
+ 87: dict(key="殺", py="shā", xiang="杖下有一物", jie="戮", tong="弑",
+          note="殺從殳不從刀，重者使人見，速者使人不見", concl="殺者，非死之謂，乃戮而後定之謂"),
+ 88: dict(key="𠘧", py="shū", xiang="二筆短羽", jie="始飛", tong="（部小，一字而已）",
+          note="短羽亦羽，形未足而其動已真", concl="𠘧者，非飛之謂，乃飛之始之謂"),
+ 89: dict(key="寸", py="cùn", xiang="手卻一寸", jie="度", tong="寺 · 專 · 尉 · 府",
+          note="度自人身出，尺可亡而寸口常在", concl="寸者，非度之謂，乃以手自度之謂"),
+ 90: dict(key="皮", py="pí", xiang="手剝獸革", jie="剝", tong="鞄 · 鞣",
+          note="獸有革而無名，手一剝而名乃立", concl="皮者，非革之謂，乃剝而後見之謂"),
+})
+
+
+FIG2.update({
+ 91: dict(key="㼱", py="ruǎn", xiang="二革在手相背", jie="柔", tong="韋 · 鞣",
+          note="生革硬則折，揉之數百乃可屈伸；柔由工出", concl="柔者，非弱之謂，乃治而使柔之謂"),
+ 92: dict(key="攴", py="pū", xiang="手執小杖", jie="小擊", tong="政 · 改 · 效 · 故",
+          note="力大者折，力小者警；警則可改，折則不可再", concl="攴者，非擊之謂，乃小擊之謂"),
+ 93: dict(key="教", py="jiāo", xiang="上施下效", jie="效", tong="斅",
+          note="教以被教者為準；不能效者，雖善不名為教", concl="教者，非授之謂，乃使下效之謂"),
+ 94: dict(key="卜", py="bǔ", xiang="灼龜出兆", jie="兆", tong="卦 · 卟 · 貞",
+          note="問者有心，答者無口；火一灼而紋自出", concl="卜者，非問之謂，乃以兆答之謂"),
+ 95: dict(key="用", py="yòng", xiang="卜而中", jie="可", tong="甫 · 庸",
+          note="用非有，乃能；合而後施，不中而施則逆勢", concl="用者，非有之謂，乃可施之謂"),
+ 96: dict(key="爻", py="yáo", xiang="二乂相交", jie="交", tong="㸚 · 學古文",
+          note="變生於交錯，不生於增加；換一交才是變", concl="爻者，非交之謂，乃交而可變之謂"),
+ 97: dict(key="㸚", py="lǐ", xiang="二爻相疊", jie="再交", tong="爽 · 爾",
+          note="交至再乃生隙，隙者光之所入；繁非亂，繁而有隙則明", concl="㸚者，非二之謂，乃交而又交之謂"),
+})
+
+
 def build(n):
     img = paper(n)
     skyline(img, n)
@@ -1411,8 +1605,24 @@ def build(n):
     os.makedirs(F1, exist_ok=True)
     img.save(os.path.join(F1, "%03da-tu1.jpg" % n), quality=92, optimize=True)
     os.makedirs(F2, exist_ok=True)
-    open(os.path.join(F2, "%03d.svg" % n), "w", encoding="utf-8").write(
-        SVG.format(no=cn_no(n), **FIG2[n]))
+    svg = SVG.format(no=cn_no(n), **FIG2[n])
+    if FIG2[n]["key"] in GLYPH_IMG:
+        import base64
+        gp = os.path.join(ROOT, "docs/assets/glyph", GLYPH_IMG[FIG2[n]["key"]])
+        b64 = base64.b64encode(open(gp, "rb").read()).decode()
+        lines = svg.split("\n")
+        for i, ln in enumerate(lines):
+            if 'y="66"' in ln:
+                lines[i] = ('<image x="350" y="38" width="36" height="40" xlink:href='
+                            '"data:image/png;base64,%s"/>'
+                            '<text x="400" y="66" font-family="Noto Serif SC,serif" '
+                            'font-size="18" fill="#25211D" letter-spacing="2">%s</text>'
+                            % (b64, FIG2[n]["py"]))
+                break
+        svg = ("\n".join(lines)).replace('<svg xmlns="http://www.w3.org/2000/svg"',
+                                        '<svg xmlns="http://www.w3.org/2000/svg" '
+                                        'xmlns:xlink="http://www.w3.org/1999/xlink"', 1)
+    open(os.path.join(F2, "%03d.svg" % n), "w", encoding="utf-8").write(svg)
 
 
 if __name__ == "__main__":
