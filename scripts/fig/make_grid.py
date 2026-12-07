@@ -1,0 +1,63 @@
+# -*- coding: utf-8 -*-
+"""田字格：每课一字，楷书正字入格，置于「字形」段之前。
+
+产物：docs/assets/tian/NNN.png（300×300，纸底，外框实线、内十字虚线）
+用法：python3 scripts/fig/make_grid.py [课号 ...]
+"""
+import os, sys, json
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUT = os.path.join(ROOT, "docs/assets/tian")
+S = 300
+PAPER = (252, 250, 246)
+INK = (37, 33, 29)
+FRAME = (186, 178, 162)
+DASH = (206, 198, 182)
+KAI = "/usr/share/fonts/truetype/arphic/ukai.ttc"
+
+# 上古字形的通行正字（页面上写正字，篆形另见正文）
+ZHENG = {"丄": "上", "丨": "丨", "屮": "屮", "艸": "艸", "蓐": "蓐", "茻": "茻", "玨": "珏"}
+
+
+def dash_line(d, p0, p1, dash=14, gap=10, col=DASH, w=2):
+    x0, y0 = p0; x1, y1 = p1
+    L = ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5
+    n = int(L // (dash + gap)) + 1
+    for i in range(n):
+        t0 = i * (dash + gap) / L
+        t1 = min(1, (i * (dash + gap) + dash) / L)
+        d.line([(x0 + (x1 - x0) * t0, y0 + (y1 - y0) * t0),
+                (x0 + (x1 - x0) * t1, y0 + (y1 - y0) * t1)], fill=col, width=w)
+
+
+def build(no, ch, py=""):
+    os.makedirs(OUT, exist_ok=True)
+    img = Image.new("RGB", (S, S), PAPER)
+    d = ImageDraw.Draw(img)
+    m = 46
+    d.rectangle([m, m, S - m, S - m], outline=FRAME, width=2)
+    cx = cy = S // 2
+    dash_line(d, (m, cy), (S - m, cy))
+    dash_line(d, (cx, m), (cx, S - m))
+    ch0 = ZHENG.get(ch, ch)
+    # 字号按字宽自适应：一、三之类窄字略放大
+    size = 196
+    f = ImageFont.truetype(KAI, size, index=0)
+    bb = d.textbbox((0, 0), ch0, font=f)
+    w = bb[2] - bb[0]; h = bb[3] - bb[1]
+    if w and w < size * 0.55:
+        size = int(size * min(1.25, size * 0.66 / max(w, 1)))
+        f = ImageFont.truetype(KAI, size, index=0)
+    d.text((cx, cy + size * 0.06), ch0, font=f, fill=INK, anchor="mm")
+    img.save(os.path.join(OUT, "%03d.png" % no), optimize=True)
+    return ch0
+
+
+if __name__ == "__main__":
+    chs = json.load(open(os.path.join(ROOT, "book/chapters.json"), encoding="utf-8"))["chapters"]
+    want = [int(a) for a in sys.argv[1:]]
+    for c in chs:
+        if want and c["no"] not in want:
+            continue
+        print(c["no"], build(c["no"], c["key"], c.get("py", "")))

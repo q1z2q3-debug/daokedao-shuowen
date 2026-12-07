@@ -89,6 +89,17 @@ def main():
                      '<img src="../assets/fig2/%03d.svg" alt="图二" style="border:0"></div>'
                      '<figcaption>图二　义理</figcaption></figure>') % n
         body = conv(md)
+        # 田字格：字形段之前，一格一字
+        gt = os.path.join(DOCS, "assets/tian/%03d.png" % n)
+        if os.path.exists(gt):
+            zheng = {"丄": "上", "玨": "珏"}.get(c["key"], c["key"])
+            gfig = ('<figure style="margin:22px 0 26px"><img src="../assets/tian/%03d.png" alt="田字格" '
+                    'style="width:180px;max-width:180px;border:0;background:none">'
+                    '<figcaption>田字格　正字「%s」</figcaption></figure>') % (n, zheng)
+            if "</blockquote>" in body:
+                body = body.replace("</blockquote>", "</blockquote>" + gfig, 1)
+            else:
+                body = gfig + body
         if figs:
             body = body + "<hr>" + figs
         prev_n, next_n = n - 1, n + 1
