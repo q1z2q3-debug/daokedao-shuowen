@@ -45,6 +45,10 @@ def build():
     build_can2()
     build_zhuan()
     build_qia()
+    build_yan()
+    build_han()
+    build_han2()
+    build_tiao()
 
 
 def build_kuo():
@@ -357,6 +361,63 @@ def build_qia():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "qia.png"), optimize=True)
     print("glyph qia.png saved")
+
+
+def build_yan():
+    """㫃：旌旗之游——一杆直立，上端曲垂二游，端略外摆。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(150 * k, 66 * k), (150 * k, 350 * k)], fill=INK, width=int(12 * k))
+    d.line([(150 * k, 72 * k), (300 * k, 72 * k)], fill=INK, width=int(10 * k))
+    stroke(d, bezpts((286, 78), (306, 170), (286, 268)), 12, 5, k)
+    stroke(d, bezpts((256, 78), (272, 160), (252, 232)), 10, 4, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "yan.png"), optimize=True)
+    print("glyph yan.png saved")
+
+
+def build_han():
+    """𢎘：華未發——囊形含苞，中一笔直立未出。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    stroke(d, bezpts((150, 106), (86, 200), (150, 300)), 12, 7, k)
+    stroke(d, bezpts((250, 106), (314, 200), (250, 300)), 12, 7, k)
+    stroke(d, bezpts((150, 106), (200, 88), (250, 106)), 11, 4, k)
+    d.line([(200 * k, 130 * k), (200 * k, 286 * k)], fill=INK, width=int(9 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "han.png"), optimize=True)
+    print("glyph han.png saved")
+
+
+def build_han2():
+    """𣐺：草木𣐺盛——苞腹外鼓而口未启，中一短笔。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    stroke(d, bezpts((150, 96), (72, 200), (150, 314)), 12, 7, k)
+    stroke(d, bezpts((250, 96), (328, 200), (250, 314)), 12, 7, k)
+    stroke(d, bezpts((150, 96), (200, 76), (250, 96)), 11, 4, k)
+    d.ellipse([(178 * k), 176 * k, (222 * k), 262 * k], outline=INK, width=int(10 * k))
+    d.line([(200 * k, 118 * k), (200 * k, 168 * k)], fill=INK, width=int(7 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "han2.png"), optimize=True)
+    print("glyph han2.png saved")
+
+
+def build_tiao():
+    """𠧪：艸木實下垂——一横为莖，下悬三實。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(70 * k, 110 * k), (330 * k, 100 * k)], fill=INK, width=int(12 * k))
+    for x, dx in ((116, -10), (200, 0), (284, 10)):
+        d.line([(x * k, 108 * k), ((x + dx) * k, 178 * k)], fill=INK, width=int(7 * k))
+        d.ellipse([((x + dx - 30)) * k, 176 * k, ((x + dx + 30)) * k, 268 * k], outline=INK, width=int(11 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "tiao.png"), optimize=True)
+    print("glyph tiao.png saved")
 
 
 if __name__ == "__main__":

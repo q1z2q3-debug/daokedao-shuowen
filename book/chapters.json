@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 5,
- "count": 233,
+ "count": 250,
  "chapters": [
   {
    "no": 1,
@@ -1866,6 +1866,142 @@
    "pian": 5,
    "title": "倝",
    "file": "k/233.md"
+  },
+  {
+   "no": 234,
+   "key": "㫃",
+   "py": "yǎn",
+   "pian": 5,
+   "title": "㫃",
+   "file": "k/234.md"
+  },
+  {
+   "no": 235,
+   "key": "冥",
+   "py": "míng",
+   "pian": 5,
+   "title": "冥",
+   "file": "k/235.md"
+  },
+  {
+   "no": 236,
+   "key": "晶",
+   "py": "jīng",
+   "pian": 5,
+   "title": "晶",
+   "file": "k/236.md"
+  },
+  {
+   "no": 237,
+   "key": "月",
+   "py": "yuè",
+   "pian": 5,
+   "title": "月",
+   "file": "k/237.md"
+  },
+  {
+   "no": 238,
+   "key": "有",
+   "py": "yǒu",
+   "pian": 5,
+   "title": "有",
+   "file": "k/238.md"
+  },
+  {
+   "no": 239,
+   "key": "朙",
+   "py": "míng",
+   "pian": 5,
+   "title": "朙",
+   "file": "k/239.md"
+  },
+  {
+   "no": 240,
+   "key": "囧",
+   "py": "jiǒng",
+   "pian": 5,
+   "title": "囧",
+   "file": "k/240.md"
+  },
+  {
+   "no": 241,
+   "key": "夕",
+   "py": "xī",
+   "pian": 5,
+   "title": "夕",
+   "file": "k/241.md"
+  },
+  {
+   "no": 242,
+   "key": "多",
+   "py": "duō",
+   "pian": 5,
+   "title": "多",
+   "file": "k/242.md"
+  },
+  {
+   "no": 243,
+   "key": "毌",
+   "py": "guàn",
+   "pian": 5,
+   "title": "毌",
+   "file": "k/243.md"
+  },
+  {
+   "no": 244,
+   "key": "𢎘",
+   "py": "hán",
+   "pian": 5,
+   "title": "𢎘",
+   "file": "k/244.md"
+  },
+  {
+   "no": 245,
+   "key": "𣐺",
+   "py": "hàn",
+   "pian": 5,
+   "title": "𣐺",
+   "file": "k/245.md"
+  },
+  {
+   "no": 246,
+   "key": "𠧪",
+   "py": "tiáo",
+   "pian": 5,
+   "title": "𠧪",
+   "file": "k/246.md"
+  },
+  {
+   "no": 247,
+   "key": "齊",
+   "py": "qí",
+   "pian": 5,
+   "title": "齊",
+   "file": "k/247.md"
+  },
+  {
+   "no": 248,
+   "key": "朿",
+   "py": "cì",
+   "pian": 5,
+   "title": "朿",
+   "file": "k/248.md"
+  },
+  {
+   "no": 249,
+   "key": "片",
+   "py": "piàn",
+   "pian": 5,
+   "title": "片",
+   "file": "k/249.md"
+  },
+  {
+   "no": 250,
+   "key": "鼎",
+   "py": "dǐng",
+   "pian": 5,
+   "title": "鼎",
+   "file": "k/250.md"
   }
  ]
 }

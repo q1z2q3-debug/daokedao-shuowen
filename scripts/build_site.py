@@ -83,11 +83,11 @@ def main():
         f1 = os.path.join(DOCS, "assets/fig1/%03da-tu1.jpg" % n)
         f2 = os.path.join(DOCS, "assets/fig2/%03d.svg" % n)
         if os.path.exists(f1):
-            figs += '<figure><img src="../assets/fig1/%03da-tu1.jpg" alt="图一"><figcaption>图一　纸本</figcaption></figure>' % n
+            figs += '<figure><img src="../assets/fig1/%03da-tu1.jpg" alt="图一"><figcaption>图一 纸本</figcaption></figure>' % n
         if os.path.exists(f2):
             figs += ('<figure><div style="border:1px solid var(--line);background:#FCFAF6;padding:6px">'
                      '<img src="../assets/fig2/%03d.svg" alt="图二" style="border:0"></div>'
-                     '<figcaption>图二　义理</figcaption></figure>') % n
+                     '<figcaption>图二 义理</figcaption></figure>') % n
         body = conv(md)
         # 田字格：字形段之前，一格一字
         gt = os.path.join(DOCS, "assets/tian/%03d.png" % n)
@@ -95,7 +95,7 @@ def main():
             zheng = {"丄": "上", "玨": "珏", "𧮫": "（篆意定形）", "𠦃": "（篆意定形）", "䇂": "（篆意定形）", "𠬞": "（篆意定形）", "𠬜": "（篆意定形）", "䢅": "（篆意定形）", "䰜": "（篆意定形）"}.get(c["key"], c["key"])
             gfig = ('<figure style="margin:22px 0 26px"><img src="../assets/tian/%03d.png" alt="田字格" '
                     'style="width:180px;max-width:180px;border:0;background:none">'
-                    '<figcaption>田字格　正字「%s」</figcaption></figure>') % (n, zheng)
+                    '<figcaption>田字格 正字「%s」</figcaption></figure>') % (n, zheng)
             if "</blockquote>" in body:
                 body = body.replace("</blockquote>", "</blockquote>" + gfig, 1)
             else:
@@ -119,6 +119,10 @@ def main():
             "𠬜": "../assets/glyph/pan.png",
             "䢅": "../assets/glyph/chen.png",
             "䰜": "../assets/glyph/li2.png",
+            "㫃": "../assets/glyph/yan.png",
+            "𢎘": "../assets/glyph/han.png",
+            "𣐺": "../assets/glyph/han2.png",
+            "𠧪": "../assets/glyph/tiao.png",
         }
         for k_, v_ in GLYPH_INLINE.items():
             body = body.replace(k_, '<img src="%s" alt="%s" '
@@ -129,22 +133,22 @@ def main():
         prev_n, next_n = n - 1, n + 1
         pv = ('<a href="%03d.html">上一课</a>' % prev_n) if prev_n >= 1 else '<span>上一课</span>'
         nx = ('<a href="%03d.html">下一课</a>' % next_n) if next_n <= len(chs) else '<span>下一课</span>'
-        body = body + ('<hr><p style="text-align:center;font-size:15px">%s　·　<a href="index.html">目录</a>　·　%s</p>'
+        body = body + ('<hr><p style="text-align:center;font-size:15px">%s · <a href="index.html">目录</a> · %s</p>'
                        % (pv, nx))
         page = SHELL.format(
-            title="第%03d课　%s · 润泽说 道可道之说文解字" % (n, c["key"]),
+            title="第%03d课 %s · 润泽说 道可道之说文解字" % (n, c["key"]),
             desc="《说文》第五百四十部首之第%d部" % n,
             canonical="%s/k/%03d.html" % (SITE, n), css=CSS, body=body,
-            foot="润泽说　道可道之说文解字　·　弟%d篇第%d部　·　v%s" % (c["pian"], n, VER))
+            foot="润泽说 道可道之说文解字 · 弟%d篇第%d部 · v%s" % (c["pian"], n, VER))
         open(os.path.join(K, "%03d.html" % n), "w", encoding="utf-8").write(page)
         built += 1
 
     # 总目
-    items = "".join('<p><a href="k/%03d.html">第%03d课　%s</a></p>' % (c["no"], c["no"], c["key"]) for c in chs)
+    items = "".join('<p><a href="k/%03d.html">第%03d课 %s</a></p>' % (c["no"], c["no"], c["key"]) for c in chs)
     mulu = '<h1>五百四十部总目</h1><p style="text-align:center;color:#7C6D5C;font-size:13px">弟一篇十四部 · v%s</p><hr><div class="toc">%s</div>' % (VER, items)
     open(os.path.join(DOCS, "mulu.html"), "w", encoding="utf-8").write(
         SHELL.format(title="总目 · 说文解字", desc="五百四十部总目", canonical=SITE + "/mulu.html",
-                     css=CSS, body=mulu, foot="润泽说　道可道之说文解字　·　v" + VER))
+                     css=CSS, body=mulu, foot="润泽说 道可道之说文解字 · v" + VER))
 
     # 前言
     intro = os.path.join(BOOK, "叙.md")
@@ -152,32 +156,32 @@ def main():
         body = conv(open(intro, encoding="utf-8").read())
         open(os.path.join(DOCS, "intro.html"), "w", encoding="utf-8").write(
             SHELL.format(title="前言 · 说文解字", desc="为什么从「一」讲起", canonical=SITE + "/intro.html",
-                         css=CSS, body=body, foot="润泽说　道可道之说文解字　·　前言　·　v" + VER))
+                         css=CSS, body=body, foot="润泽说 道可道之说文解字 · 前言 · v" + VER))
 
     # 待补
     pend = [c for c in chs if not os.path.exists(os.path.join(K, "%03d.html" % c["no"]))]
     if pend:
-        lst = "".join('<p>第%03d课　%s</p>' % (c["no"], c["key"]) for c in pend)
+        lst = "".join('<p>第%03d课 %s</p>' % (c["no"], c["key"]) for c in pend)
         dbody = '<h1>待补之课</h1><p style="text-align:center;color:#7C6D5C">共 %d 课未落</p><hr>%s' % (len(pend), lst)
     else:
         dbody = '<h1>全部落齐</h1><p style="text-align:center;color:#7C6D5C">弟一篇十四部已全部落盘</p>'
     open(os.path.join(DOCS, "daihu.html"), "w", encoding="utf-8").write(
         SHELL.format(title="待补 · 说文解字", desc="待补之课", canonical=SITE + "/daihu.html",
-                     css=CSS, body=dbody, foot="润泽说　道可道之说文解字　·　v" + VER))
+                     css=CSS, body=dbody, foot="润泽说 道可道之说文解字 · v" + VER))
 
     # 首页
-    recent = "".join('<p><a href="k/%03d.html">第%03d课　%s</a></p>' % (c["no"], c["no"], c["key"])
+    recent = "".join('<p><a href="k/%03d.html">第%03d课 %s</a></p>' % (c["no"], c["no"], c["key"])
                      for c in chs if os.path.exists(os.path.join(K, "%03d.html" % c["no"])))
     body = ('<h1>道可道之说文解字</h1>'
             '<div style="text-align:center;color:#7C6D5C;font-size:13px;letter-spacing:1.5px">'
-            '润泽说　·　五百四十部　·　始一终亥　·　v%s</div>'
-            '<p style="text-align:center;font-size:14px"><a href="intro.html">前言</a>　·　'
-            '<a href="mulu.html">五百四十部总目</a>　·　<a href="daihu.html">待补</a>　·　'
+            '润泽说 · 五百四十部 · 始一终亥 · v%s</div>'
+            '<p style="text-align:center;font-size:14px"><a href="intro.html">前言</a> · '
+            '<a href="mulu.html">五百四十部总目</a> · <a href="daihu.html">待补</a> · '
             '已落 <em>%d</em> 课</p><hr><div class="toc">%s</div>') % (VER, built, recent)
     open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8").write(
         SHELL.format(title="润泽说 道可道之说文解字", desc="五百四十部逐部读：字形、说解、字群、义理",
                      canonical=SITE + "/", css=CSS, body=body,
-                     foot="润泽说　道可道之说文解字　·　v%s　·　CC BY-NC-SA 4.0" % VER))
+                     foot="润泽说 道可道之说文解字 · v%s · CC BY-NC-SA 4.0" % VER))
     print("built %d ke; version %s" % (built, VER))
 
 

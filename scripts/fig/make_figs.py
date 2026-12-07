@@ -2528,6 +2528,175 @@ def s233(im):
     caption(im, ["日始出光倝倝"])
 
 
+def _yue(d, cx, cy, r=44, w=2.6, alpha=200, flip=1):
+    ink(d, bez((cx, cy - r), (cx - flip * r * 0.95, cy), (cx, cy + r)), w=w, alpha=alpha, head=False)
+    ink(d, bez((cx, cy - r), (cx - flip * r * 0.42, cy), (cx, cy + r)), w=w * 0.8, alpha=alpha - 30, head=False)
+
+
+def s234(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(356, 180), (356, 300)], w=2.8, head=False)
+    ink(d, [(356, 182), (392, 182)], w=2.2, head=False)
+    for i, x in enumerate((372, 384, 394)):
+        ink(d, bez((x, 184), (x + 14, 226 + i * 10), (x + 6, 272 + i * 8)), w=2.0, alpha=195 - i * 20, head=False)
+    caption(im, ["旌旗之遊"])
+
+
+def s235(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((322, 206), (382, 178), (442, 206)), w=2.6, head=False)
+    ell(d, 382, 236, 26, 26, w=2.4)
+    ink(d, [(360, 236), (404, 236)], w=1.6, alpha=180, head=False)
+    ink(d, [(354, 270), (410, 270)], w=1.9, alpha=180, head=False)
+    ink(d, [(378, 286), (386, 286)], w=1.5, alpha=165, head=False)
+    ink(d, [(370, 276), (352, 304)], w=1.7, alpha=160, head=False)
+    ink(d, [(394, 276), (412, 304)], w=1.7, alpha=160, head=False)
+    caption(im, ["幽也"])
+
+
+def s236(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cy in (196, 246, 296):
+        ell(d, 382, cy, 24, 22, w=2.2)
+        ink(d, [(368, cy), (396, cy)], w=1.6, alpha=185, head=False)
+    caption(im, ["精光也"])
+
+
+def s237(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _yue(d, 396, 250, 52, 2.8, 210, 1)
+    ink(d, [(376, 236), (396, 236)], w=1.7, alpha=180, head=False)
+    ink(d, [(378, 264), (398, 264)], w=1.7, alpha=170, head=False)
+    caption(im, ["闕也"])
+
+
+def s238(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _yue(d, 396, 214, 34, 2.6, 205, 1)
+    ink(d, bez((362, 268), (396, 282), (430, 268)), w=2.4, head=False)
+    ink(d, [(362, 268), (358, 244)], w=1.6, alpha=168, head=False)
+    ink(d, [(430, 268), (434, 244)], w=1.6, alpha=168, head=False)
+    ink(d, [(396, 280), (396, 322)], w=1.9, alpha=178, head=False)
+    caption(im, ["不宜有也"])
+
+
+def s239(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(306, 210), (306, 286), (374, 286), (374, 210), (306, 210)], w=2.4, head=False)
+    ink(d, [(306, 248), (374, 248)], w=1.8, alpha=180, head=False)
+    ink(d, [(340, 210), (340, 286)], w=1.8, alpha=180, head=False)
+    _yue(d, 440, 248, 38, 2.6, 205, 1)
+    caption(im, ["照也"])
+
+
+def s240(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 208), (330, 294), (434, 294), (434, 208), (330, 208)], w=2.4, head=False)
+    ink(d, [(330, 236), (434, 236)], w=1.8, alpha=180, head=False)
+    ink(d, [(330, 266), (434, 266)], w=1.8, alpha=180, head=False)
+    ink(d, [(358, 208), (358, 294)], w=1.8, alpha=180, head=False)
+    ink(d, [(406, 208), (406, 294)], w=1.8, alpha=180, head=False)
+    caption(im, ["窗牖麗廔"])
+
+
+def s241(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _yue(d, 368, 250, 52, 2.8, 215, 1)
+    ink(d, bez((340, 206), (330, 232), (338, 258)), w=1.8, alpha=150, head=False)
+    caption(im, ["莫也"])
+
+
+def s242(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _yue(d, 372, 214, 36, 2.4, 205, 1)
+    _yue(d, 372, 288, 36, 2.4, 205, 1)
+    caption(im, ["重也"])
+
+
+def s243(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 224), (340, 288), (416, 288), (416, 224), (340, 224)], w=2.2, head=False)
+    ink(d, [(354, 246), (402, 246)], w=1.7, alpha=185, head=False)
+    ink(d, [(354, 268), (402, 268)], w=1.7, alpha=185, head=False)
+    ink(d, [(320, 256), (436, 256)], w=2.6, head=False)
+    caption(im, ["穿物持之"])
+
+
+def s244(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((358, 200), (334, 242), (358, 282)), w=2.4, head=False)
+    ink(d, bez((406, 200), (430, 242), (406, 282)), w=2.4, head=False)
+    ink(d, [(358, 200), (382, 190), (406, 200)], w=2.2, head=False)
+    ink(d, [(382, 210), (382, 272)], w=1.8, alpha=170, head=False)
+    caption(im, ["華未發"])
+
+
+def s245(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((356, 204), (322, 244), (356, 288)), w=2.4, head=False)
+    ink(d, bez((408, 204), (442, 244), (408, 288)), w=2.4, head=False)
+    ink(d, [(356, 204), (382, 194), (408, 204)], w=2.2, head=False)
+    ink(d, [(382, 216), (382, 250)], w=1.7, alpha=165, head=False)
+    ink(d, bez((374, 264), (382, 272), (390, 264)), w=1.6, alpha=140, head=False)
+    caption(im, ["艸木含苞"])
+
+
+def s246(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 208), (434, 204)], w=2.5, head=False)
+    for x, dx in ((352, -6), (382, 0), (412, 6)):
+        ink(d, [(x, 206), (x + dx, 236)], w=1.8, alpha=185, head=False)
+        ell(d, x + dx, 252, 14, 16, w=2.0, alpha=190)
+    caption(im, ["實下垂"])
+
+
+def s247(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for x in (346, 382, 418):
+        ink(d, [(x, 306), (x, 226)], w=2.3, head=False)
+        ink(d, [(x, 288), (x - 12, 300)], w=1.7, alpha=172, head=False)
+        ink(d, [(x, 288), (x + 12, 300)], w=1.7, alpha=172, head=False)
+        ink(d, bez((x, 226), (x - 14, 208), (x - 30, 214)), w=2.0, alpha=195, head=False)
+    ink(d, [(312, 196), (452, 196)], w=1.5, alpha=145, head=False)
+    caption(im, ["禾麥吐穗上平"])
+
+
+def s248(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 200), (382, 300)], w=2.6, head=False)
+    ink(d, [(382, 214), (404, 194)], w=2.2, head=False)
+    ink(d, [(382, 246), (358, 226)], w=2.2, head=False)
+    ink(d, [(382, 300), (370, 314)], w=1.7, alpha=165, head=False)
+    ink(d, [(382, 300), (394, 314)], w=1.7, alpha=165, head=False)
+    caption(im, ["木芒也"])
+
+
+def s249(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(360, 190), (360, 306)], w=2.6, head=False)
+    ink(d, [(360, 214), (410, 214)], w=2.0, alpha=190, head=False)
+    ink(d, [(360, 236), (392, 236)], w=1.8, alpha=175, head=False)
+    ink(d, [(360, 306), (348, 318)], w=1.7, alpha=160, head=False)
+    ink(d, [(360, 306), (372, 318)], w=1.7, alpha=160, head=False)
+    caption(im, ["判木也"])
+
+
+def s250(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(344, 232), (420, 232)], w=2.4, head=False)
+    ink(d, [(346, 232), (342, 190)], w=2.2, head=False)
+    ink(d, [(342, 190), (356, 186)], w=2.2, head=False)
+    ink(d, [(418, 232), (422, 190)], w=2.2, head=False)
+    ink(d, [(422, 190), (408, 186)], w=2.2, head=False)
+    ink(d, bez((346, 234), (332, 266), (354, 290)), w=2.2, head=False)
+    ink(d, bez((418, 234), (432, 266), (410, 290)), w=2.2, head=False)
+    ink(d, [(350, 258), (414, 258)], w=1.6, alpha=180, head=False)
+    ink(d, [(354, 290), (344, 322)], w=2.3, head=False)
+    ink(d, [(384, 290), (384, 322)], w=2.3, head=False)
+    ink(d, [(410, 290), (420, 322)], w=2.3, head=False)
+    caption(im, ["三足兩耳"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -2560,9 +2729,12 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           205: s205, 206: s206, 207: s207, 208: s208, 209: s209, 210: s210,
           211: s211, 212: s212, 213: s213, 214: s214, 215: s215, 216: s216, 217: s217, 218: s218, 219: s219, 220: s220, 221: s221,
           222: s222, 223: s223, 224: s224, 225: s225, 226: s226, 227: s227,
-          228: s228, 229: s229, 230: s230, 231: s231, 232: s232, 233: s233}
+          228: s228, 229: s229, 230: s230, 231: s231, 232: s232, 233: s233, 234: s234, 235: s235, 236: s236,
+          237: s237, 238: s238, 239: s239, 240: s240, 241: s241, 242: s242,
+          243: s243, 244: s244, 245: s245, 246: s246, 247: s247, 248: s248,
+          249: s249, 250: s250}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -3200,7 +3372,46 @@ FIG2.update({
 })
 
 
+FIG2.update({
+234: dict(key="㫃", py="yǎn", xiang="杆端垂游", jie="游", tong="旗 · 旌 · 旃 · 旐",
+          note="旗之所以為旗，在那幾條會動的布；游垂則無風，游張則有風", concl="㫃者，非旗之謂，乃游之垂"),
+235: dict(key="冥", py="míng", xiang="日入覆下", jie="幽", tong="（溟 · 瞑）",
+          note="暗不是感覺是曆數：十六日而月始虧；夜有其時，冥無其限", concl="冥者，非暗之謂，乃日數盡而月始虧"),
+236: dict(key="晶", py="jīng", xiang="三日相疊", jie="精", tong="曐 · 曑",
+          note="不是三倍之亮，是三重的純；燈可以很亮而不精，星可以很微而極精", concl="晶者，非光之謂，乃三日相疊之精"),
+237: dict(key="月", py="yuè", xiang="一彎含虛", jie="闕", tong="朔 · 望 · 期 · 朏",
+          note="日以實立，月以闕立；圓滿只是闕的一個時刻", concl="月者，非光之謂，乃闕之謂"),
+238: dict(key="有", py="yǒu", xiang="月下有手", jie="不宜", tong="囿 · 宥",
+          note="「有」本是說反常之詞（日食月食），後借為一切「有」；凡有皆當一問：本當有乎", concl="有者，非有之謂，乃不宜有"),
+239: dict(key="朙", py="míng", xiang="窗與月對", jie="照", tong="明",
+          note="明是「受」不是「發」：光為照者，囧為受者；光之事至此分三段：出、行、受", concl="朙者，非光之謂，乃月照窗牖"),
+240: dict(key="囧", py="jiǒng", xiang="窗格縱橫", jie="牖", tong="（窘迫之貌）",
+          note="明從縫裏進來：全通則光散，全隔則光絕，唯有格才使光成用", concl="囧者，非明之謂，乃牖之通光"),
+241: dict(key="夕", py="xī", xiang="月半見", jie="半", tong="多 · 夜",
+          note="月未全出為夕，已全出為夜；時間從「一半」認出", concl="夕者，非夜之謂，乃月半見"),
+242: dict(key="多", py="duō", xiang="二夕相疊", jie="重", tong="夥 · 奓",
+          note="重夕為多，重日為疊；多者時間的重複，不是空間的堆積", concl="多者，非數之謂，乃重夕"),
+243: dict(key="毌", py="guàn", xiang="一橫貫貝", jie="持", tong="貫",
+          note="能持者先能穿；一繩穿眾貝則成貫——與束同理：約而後可計", concl="毌者，非貫之謂，乃穿而持之"),
+244: dict(key="𢎘", py="hán", xiang="苞中含未出", jie="含", tong="函 · 涵",
+          note="未發之物比已發之物更滿：一開則散於外；含之愈久，發之愈盛", concl="𢎘者，非花之謂，乃含而未發"),
+245: dict(key="𣐺", py="hàn", xiang="苞鼓而口未啟", jie="盛", tong="（菡萏）",
+          note="荷未開者曰菡萏、已開者曰芙蓉；前者之評不在後者之下", concl="𣐺者，非盛之謂，乃草木含苞之盛"),
+246: dict(key="𠧪", py="tiáo", xiang="莖下垂實", jie="垂", tong="（條）",
+          note="花開向上取勢，果結向下承重；方向一轉即是一季", concl="𠧪者，非實之謂，乃垂實"),
+247: dict(key="齊", py="qí", xiang="三穗上平", jie="平", tong="劑 · 齋 · 齏",
+          note="齊是高處的等高，不是低處的相同；削低以求平不是齊，是伐", concl="齊者，非等之謂，乃穗上平"),
+248: dict(key="朿", py="cì", xiang="枝端出銳", jie="芒", tong="刺 · 棗",
+          note="尖是最省的防衛：一木不必有甲，一枝之端加一尖則獸不敢近", concl="朿者，非刺之謂，乃木之芒"),
+249: dict(key="片", py="piàn", xiang="木之半", jie="判", tong="版 · 牒 · 牘 · 牖",
+          note="整木不可寫，剖而為片則可為牘；文明之始多在此一刀", concl="片者，非半之謂，乃判木"),
+250: dict(key="鼎", py="dǐng", xiang="三足兩耳", jie="和", tong="鼐 · 鼒",
+          note="一足則傾、二足則搖、三足乃定；和不是態度是結構——先穩後調", concl="鼎者，非器之謂，乃和五味之寶"),
+})
+
+
 def build(n):
+
     img = paper(n)
     skyline(img, n)
     SCENES[n](img)
@@ -3215,15 +3426,31 @@ def build(n):
         import base64
         gp = os.path.join(ROOT, "docs/assets/glyph", GLYPH_IMG[FIG2[n]["key"]])
         b64 = base64.b64encode(open(gp, "rb").read()).decode()
+        uri = "data:image/png;base64," + b64
         lines = svg.split("\n")
+        py = FIG2[n]["py"]
         for i, ln in enumerate(lines):
             if 'y="66"' in ln:
-                lines[i] = ('<image x="350" y="38" width="36" height="40" xlink:href='
-                            '"data:image/png;base64,%s"/>'
-                            '<text x="400" y="66" font-family="Noto Serif SC,serif" '
-                            'font-size="18" fill="#25211D" letter-spacing="2">%s</text>'
-                            % (b64, FIG2[n]["py"]))
+                tot = 50 + 8 + 20 * len(py)
+                left = 380 - tot / 2.0
+                lines[i] = ('<image x="%.0f" y="16" width="50" height="56" xlink:href="%s"/>'
+                            '<text x="%.0f" y="64" font-family="Noto Serif SC,serif" '
+                            'font-size="20" fill="#25211D" letter-spacing="1">%s</text>'
+                            % (left, uri, left + 58, py))
                 break
+        concl = FIG2[n]["concl"]
+        if concl.startswith(FIG2[n]["key"]):
+            rest = concl[len(FIG2[n]["key"]):]
+            w_t = 17.6 * len(rest)
+            tot = 24 + 4 + w_t
+            left = 380 - tot / 2.0
+            for i, ln in enumerate(lines):
+                if 'y="300"' in ln:
+                    lines[i] = ('<image x="%.0f" y="282" width="24" height="24" xlink:href="%s"/>'
+                                '<text x="%.0f" y="300" font-family="Noto Serif SC,serif" '
+                                'font-size="17" fill="#994433" letter-spacing="2">%s</text>'
+                                % (left, uri, left + 28, rest))
+                    break
         svg = ("\n".join(lines)).replace('<svg xmlns="http://www.w3.org/2000/svg"',
                                         '<svg xmlns="http://www.w3.org/2000/svg" '
                                         'xmlns:xlink="http://www.w3.org/1999/xlink"', 1)
