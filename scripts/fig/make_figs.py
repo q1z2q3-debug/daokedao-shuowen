@@ -64,6 +64,24 @@ def grass(im, x, y, n=5, a=90):
                fill=(88, 84, 78) + (a,), width=int(1.2 * SS))
 
 
+def blade(d, x, ybase, h, lean, w=2.4, col=(52, 48, 44), alpha=215):
+    """一片草叶：自根向上外弯，起笔粗、叶尖细。"""
+    pts = []
+    for i in range(9):
+        t = i / 8.0
+        pts.append((x + lean * (t ** 1.6), ybase - h * t))
+    ink(d, pts, w=w, col=col, alpha=alpha, head=False)
+
+
+def clump(d, x, ybase, n=None, h=None, lean_amp=1.0):
+    rnd = random.Random(int(x * 13 + ybase))
+    n = n or rnd.randint(4, 7)
+    h = h or rnd.randint(42, 74)
+    for i in range(n):
+        blade(d, x + rnd.randint(-18, 18), ybase - rnd.randint(0, 4), h * rnd.uniform(0.5, 0.95),
+              rnd.randint(-14, 14) * lean_amp, w=rnd.uniform(1.9, 2.6))
+
+
 def paper(n):
     img = Image.new("RGB", (W * SS, H * SS), PAPER)
     d = ImageDraw.Draw(img)
@@ -206,7 +224,95 @@ def s006(im):
     caption(im, ["石之美", "有五德"])
 
 
-SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006}
+def s007(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx in (300, 460):
+        d.rounded_rectangle([(cx-54)*SS, 140*SS, (cx+54)*SS, 300*SS], 22*SS, outline=INK+(232,), width=int(2.2*SS))
+        d.rounded_rectangle([(cx-52)*SS, 142*SS, (cx+52)*SS, 298*SS], 20*SS, fill=(198,208,200,52))
+        ink(d, [(cx, 132), (cx, 308)], w=3.0, jitter=0.3)
+    ink(d, [(380, 150), (380, 292)], w=1.4, col=FAINT, alpha=150, head=False)
+    caption(im, ["二玉相合", "為一玨"])
+
+
+def s008(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ys = ((150, 640), (168, 540), (186, 440))
+    for y, ln in ys:
+        ink(d, [(120, y), (120 + ln, y - 4)], w=4.0, jitter=0.5)
+        ink(d, [(120 + ln, y - 4), (120 + ln + 22, y - 16)], w=2.4, head=False)
+    for i, x in enumerate((240, 520)):
+        arc = [((x + 10 * math.sin(t / 12.0)) * SS, (352 - t * 3) * SS) for t in range(0, 46, 2)]
+        d.line(arc, fill=RED + (70,), width=int(1.4 * SS), joint="curve")
+    caption(im, ["雲气也", "象形"])
+
+
+def s009(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(150, 150), (620, 148)], w=5.0, jitter=0.4)
+    ink(d, [(390, 152), (390, 320)], w=4.6, jitter=0.3)
+    ink(d, [(300, 262), (480, 261)], w=1.2, col=RED, alpha=110, head=False)
+    caption(im, ["推十合一", "為士"])
+
+
+def s010(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(380, -10), (380, H + 10)], w=4.4, jitter=0.2)
+    for x in (352, 408):
+        ink(d, [(x, 60), (x, 350)], w=1.2, col=RED, alpha=95, head=False)
+    caption(im, ["上下通也"])
+
+
+def s011(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    gy = 286
+    ink(d, [(380, gy), (380, 132)], w=3.6, jitter=0.3)
+    blade(d, 378, 236, 54, -26, w=3.4)
+    blade(d, 382, 214, 72, 30, w=3.2)
+    clump(d, 300, gy, 3, 26)
+    clump(d, 470, gy, 3, 30)
+    for k in range(6):
+        d.point(((380 + (k - 3) * 9) * SS, (gy + 4 + abs(k - 3) * 2) * SS), fill=RED + (150,))
+    caption(im, ["艸木初生也"])
+
+
+def s012(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    gy = 284
+    ink(d, [(60, gy), (620, gy)], w=2.2, col=FAINT, alpha=150, jitter=0.4)
+    rnd = random.Random(12)
+    for i in range(10):
+        clump(d, 82 + i * 56 + rnd.randint(-10, 10), gy, h=rnd.randint(38, 78))
+    caption(im, ["百芔也"])
+
+
+def s013(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    gy = 282
+    for i in range(7):
+        x0 = 120 + i * 60
+        d.line([(x0 * SS, (gy - 6 - i % 3 * 6) * SS), ((x0 + 54) * SS, (gy - 12 - i % 3 * 5) * SS)],
+               fill=(78, 74, 68) + (170,), width=int(2.6 * SS))
+    for x in (170, 240, 320, 400, 470, 540):
+        ink(d, [(x, gy - 2), (x + 3, gy - 34)], w=1.6, col=(96, 92, 84), alpha=200)
+    for i in range(9):
+        d.line([((430 + i * 13) * SS, 210 * SS), ((430 + i * 13) * SS, 300 * SS)], fill=RED + (60,), width=1)
+    caption(im, ["陳艸復生也"])
+
+
+def s014(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    gy = 288
+    for cx in (150, 280, 470, 610):
+        clump(d, cx, gy, n=8, h=86, lean_amp=1.2)
+    caption(im, ["眾艸也"])
+
+SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
+          7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014}
+CN = "〇一二三四五六七八九"
+
+
+def cn_no(n):
+    return CN[n // 100] + CN[(n // 10) % 10] + CN[n % 10]
 
 # ---------- 图二：义理 SVG ----------
 
@@ -251,6 +357,30 @@ FIG2 = {
     6: dict(key="玉", py="yù", xiang="三玉一线", jie="美而有度",
             tong="璧 · 琮 · 圭 · 璋", note="硬而不伤，润而守形，是玉与刀之别",
             concl="玉不以其贵，以其不忮"),
+    7: dict(key="玨", py="jué", xiang="二玉并列", jie="合",
+            tong="班 · 珏", note="同质同制，才配得上，配不上只是并置",
+            concl="合者，相配之谓"),
+    8: dict(key="气", py="qì", xiang="三横云气", jie="无形而有状",
+            tong="氛", note="无质而能推物、能成象、能生变",
+            concl="气者，未成形之物"),
+    9: dict(key="士", py="shì", xiang="一横一竖", jie="总持",
+            tong="壻 · 壯", note="十事散在，能见其同归一处者",
+            concl="士者，能十归一"),
+    10: dict(key="丨", py="gǔn", xiang="一竖出画", jie="通",
+             tong="中", note="不为阻、不为隔，不因经过而改其直",
+             concl="丨者，通之至简"),
+    11: dict(key="屮", py="chè", xiang="一茎二枝", jie="始生",
+             tong="屯 · 每 · 毒", note="芽要出，须先破土；生之初必带艰难",
+             concl="生之初，无不屯"),
+    12: dict(key="艸", py="cǎo", xiang="二屮并立", jie="众",
+             tong="艽 · 芣 · 葛 · 藍", note="不可一一立名，却可为一类",
+             concl="类之宽者，辨其所同"),
+    13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
+             tong="薅", note="生是从无到有，复是从有回到有",
+             concl="复生即在陈处"),
+    14: dict(key="茻", py="mǎng", xiang="四屮相向", jie="极众",
+             tong="莽 · 葬", note="厚到能藏、能埋、能没人迹",
+             concl="始一终众，其序不乱"),
 }
 
 
@@ -265,7 +395,7 @@ def build(n):
     img.save(os.path.join(F1, "%03da-tu1.jpg" % n), quality=92, optimize=True)
     os.makedirs(F2, exist_ok=True)
     open(os.path.join(F2, "%03d.svg" % n), "w", encoding="utf-8").write(
-        SVG.format(no="一二三四五六"[n - 1] if n <= 6 else str(n), **FIG2[n]))
+        SVG.format(no=cn_no(n), **FIG2[n]))
 
 
 if __name__ == "__main__":
