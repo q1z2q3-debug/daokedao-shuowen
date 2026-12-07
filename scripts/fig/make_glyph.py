@@ -38,6 +38,11 @@ def build():
     build_shu2()
     build_xue()
     build_guai()
+    build_yi5()
+    build_duo2()
+    build_chui3()
+    build_yi6()
+    build_yi7()
     build_mo()
     build_pan2()
     build_you2()
@@ -71,6 +76,13 @@ def build():
     build_zhi3()
     build_shui2()
     build_ya4()
+    build_yi4()
+    build_guai()
+    build_yi5()
+    build_duo2()
+    build_chui3()
+    build_yi6()
+    build_yi7()
 
 
 def build_kuo():
@@ -803,6 +815,128 @@ def build_ya4():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "ya4.png"), optimize=True)
     print("glyph ya4.png saved")
+
+
+
+
+def build_yi4():
+    """𦣞：颐之古文——上唇一横，下为颊弧，楷宋俱缺故造。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(96 * k, 120 * k), (304 * k, 120 * k)], fill=INK, width=int(14 * k))
+    d.line([(96 * k, 120 * k), (104 * k, 268 * k)], fill=INK, width=int(13 * k))
+    d.line([(304 * k, 120 * k), (296 * k, 268 * k)], fill=INK, width=int(13 * k))
+    d.line([(104 * k, 268 * k), (200 * k, 316 * k)], fill=INK, width=int(13 * k))
+    d.line([(296 * k, 268 * k), (200 * k, 316 * k)], fill=INK, width=int(13 * k))
+    d.line([(140 * k, 186 * k), (260 * k, 186 * k)], fill=INK, width=int(11 * k))
+    d.line([(140 * k, 238 * k), (260 * k, 238 * k)], fill=INK, width=int(11 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "yi4.png"), optimize=True)
+    print("glyph yi4.png saved")
+
+
+def build_guai():
+    """𠦬：背吕——中一直为脊，旁出者为胁肋，楷宋俱缺故造。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(200 * k, 60 * k), (200 * k, 348 * k)], fill=INK, width=int(15 * k))
+    for y in (150, 210):
+        d.line([(120 * k, y * k), (280 * k, y * k)], fill=INK, width=int(11 * k))
+    for y in (150, 210):
+        d.line([(120 * k, (y + 40) * k), (182 * k, (y + 52) * k)], fill=INK, width=int(10 * k))
+        d.line([(280 * k, (y + 40) * k), (218 * k, (y + 52) * k)], fill=INK, width=int(10 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "guai.png"), optimize=True)
+    print("glyph guai.png saved")
+
+
+
+
+def build_yi5():
+    """𩔞：頤之或体——頁旁加頤形，篆意定形。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(84 * k, 118 * k), (236 * k, 118 * k)], fill=INK, width=int(12 * k))
+    d.line([(84 * k, 118 * k), (90 * k, 240 * k)], fill=INK, width=int(12 * k))
+    d.line([(236 * k, 118 * k), (230 * k, 240 * k)], fill=INK, width=int(12 * k))
+    d.line([(90 * k, 240 * k), (162 * k, 282 * k)], fill=INK, width=int(12 * k))
+    d.line([(230 * k, 240 * k), (162 * k, 282 * k)], fill=INK, width=int(12 * k))
+    d.line([(118 * k, 170 * k), (206 * k, 170 * k)], fill=INK, width=int(10 * k))
+    d.line([(250 * k, 96 * k), (318 * k, 96 * k)], fill=INK, width=int(12 * k))
+    d.line([(284 * k, 96 * k), (284 * k, 180 * k)], fill=INK, width=int(12 * k))
+    d.line([(250 * k, 214 * k), (318 * k, 214 * k)], fill=INK, width=int(12 * k))
+    d.line([(284 * k, 180 * k), (284 * k, 300 * k)], fill=INK, width=int(12 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "yi5.png"), optimize=True)
+    print("glyph yi5.png saved")
+
+
+def build_duo2():
+    """𡐦：阜旁从墮——土石下坠之形，篆意定形。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    for i in range(3):
+        y = (110 + i * 52) * k
+        d.line([(92 * k, y), (92 * k, y + 40 * k)], fill=INK, width=int(12 * k))
+        d.line([(92 * k, y), (120 * k, y)], fill=INK, width=int(11 * k))
+    d.line([(160 * k, 96 * k), (300 * k, 96 * k)], fill=INK, width=int(11 * k))
+    d.line([(196 * k, 132 * k), (282 * k, 132 * k)], fill=INK, width=int(11 * k))
+    d.line([(272 * k, 132 * k), (272 * k, 300 * k)], fill=INK, width=int(12 * k))
+    d.line([(272 * k, 300 * k), (206 * k, 300 * k)], fill=INK, width=int(12 * k))
+    d.line([(206 * k, 300 * k), (206 * k, 210 * k)], fill=INK, width=int(11 * k))
+    d.line([(206 * k, 210 * k), (240 * k, 210 * k)], fill=INK, width=int(10 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "duo2.png"), optimize=True)
+    print("glyph duo2.png saved")
+
+
+def build_chui3():
+    """𠄒：垂之古文——中竖贯二横，末垂三歧，篆意定形。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(200 * k, 80 * k), (200 * k, 240 * k)], fill=INK, width=int(14 * k))
+    d.line([(120 * k, 140 * k), (280 * k, 140 * k)], fill=INK, width=int(11 * k))
+    d.line([(140 * k, 210 * k), (260 * k, 210 * k)], fill=INK, width=int(11 * k))
+    d.line([(200 * k, 240 * k), (150 * k, 320 * k)], fill=INK, width=int(11 * k))
+    d.line([(200 * k, 240 * k), (200 * k, 328 * k)], fill=INK, width=int(11 * k))
+    d.line([(200 * k, 240 * k), (250 * k, 320 * k)], fill=INK, width=int(11 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "chui3.png"), optimize=True)
+    print("glyph chui3.png saved")
+
+
+
+
+def build_yi6():
+    """𠂆：折木衺銳而挂物——字体误作「厂」，故造定形。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(150 * k, 70 * k), (258 * k, 300 * k)], fill=INK, width=int(16 * k))
+    d.line([(258 * k, 300 * k), (150 * k, 336 * k)], fill=INK, width=int(14 * k))
+    d.line([(150 * k, 336 * k), (132 * k, 292 * k)], fill=INK, width=int(12 * k))
+    d.line([(258 * k, 300 * k), (300 * k, 246 * k)], fill=INK, width=int(11 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "yi6.png"), optimize=True)
+    print("glyph yi6.png saved")
+
+
+def build_yi7():
+    """乁：反𠂆为流——一笔顺下，篆意定形。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(286 * k, 72 * k), (206 * k, 198 * k)], fill=INK, width=int(16 * k))
+    d.line([(206 * k, 198 * k), (128 * k, 322 * k)], fill=INK, width=int(15 * k))
+    d.line([(128 * k, 322 * k), (172 * k, 336 * k)], fill=INK, width=int(13 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "yi7.png"), optimize=True)
+    print("glyph yi7.png saved")
 
 
 

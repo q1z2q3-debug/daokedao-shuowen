@@ -4703,6 +4703,177 @@ def s437(im):
     caption(im, ["護也 半門曰戶 象形"])
 
 
+def s438(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 二扇门
+    for x0, x1 in ((348, 384), (384, 420)):
+        ink(d, [(x0, 214), (x1, 214)], w=1.7, alpha=176, head=False)
+        ink(d, [(x0, 214), (x0, 330)], w=1.6, alpha=170, head=False)
+        ink(d, [(x0, 268), (x1, 268)], w=1.5, alpha=164, head=False)
+    ink(d, [(384, 214), (384, 330)], w=1.8, alpha=180, head=False)
+    ink(d, [(330, 336), (438, 336)], w=1.5, alpha=152, head=False)
+    caption(im, ["聞也 从二戶 象形"])
+
+def s439(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 耳轮（外）
+    ink(d, bez((390, 210), (352, 232), (350, 286)), w=1.9, alpha=182, head=False)
+    ink(d, bez((350, 286), (352, 330), (386, 334)), w=1.9, alpha=182, head=False)
+    ink(d, bez((386, 334), (418, 326), (420, 288)), w=1.9, alpha=182, head=False)
+    ink(d, bez((420, 288), (418, 232), (390, 210)), w=1.9, alpha=182, head=False)
+    # 耳中之软骨
+    ink(d, bez((374, 238), (362, 276), (378, 300)), w=1.5, alpha=164, head=False)
+    ink(d, [(376, 258), (404, 258)], w=1.4, alpha=156, head=False)
+    caption(im, ["主聽也 象形"])
+
+
+def s440(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 颐：上唇一横，下为颊弧
+    ink(d, [(348, 238), (420, 238)], w=1.7, alpha=170, head=False)
+    ink(d, bez((348, 238), (350, 300), (384, 320)), w=1.9, alpha=182, head=False)
+    ink(d, bez((420, 238), (418, 300), (384, 320)), w=1.9, alpha=182, head=False)
+    ink(d, [(366, 268), (402, 268)], w=1.5, alpha=162, head=False)
+    ink(d, [(366, 292), (402, 292)], w=1.4, alpha=154, head=False)
+    caption(im, ["𩔞也 象形"])
+
+
+def s441(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 掌
+    ink(d, [(352, 288), (416, 288)], w=1.8, alpha=178, head=False)
+    ink(d, bez((352, 288), (350, 306), (360, 316)), w=1.6, alpha=168, head=False)
+    ink(d, bez((416, 288), (418, 306), (408, 316)), w=1.6, alpha=168, head=False)
+    ink(d, [(360, 316), (408, 316)], w=1.5, alpha=162, head=False)
+    # 五指
+    for i, x in enumerate((358, 374, 390, 406)):
+        ink(d, [(x, 286), (x, 240 - (i % 2) * 8)], w=1.6, alpha=180 - i * 3, head=False)
+    ink(d, [(422, 296), (446, 274)], w=1.6, alpha=170, head=False)
+    caption(im, ["拳也 象形"])
+
+
+def s442(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 206), (384, 330)], w=2.0, alpha=184, head=False)
+    ink(d, [(360, 240), (414, 240)], w=1.5, alpha=160, head=False)
+    for i in range(2):
+        y = 252 + i * 26
+        ink(d, bez((384, y), (362, y + 4), (348, y + 12)), w=1.5, alpha=164, head=False)
+        ink(d, bez((384, y), (406, y + 4), (420, y + 12)), w=1.5, alpha=164, head=False)
+    caption(im, ["背呂也 象脅肋形"])
+
+def s443(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 妇人：跪坐敛手
+    ell(d, 384, 216, 9, 9, w=1.6, alpha=176)
+    ink(d, [(384, 226), (384, 276)], w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 240), (364, 262), (372, 284)), w=1.6, alpha=174, head=False)
+    ink(d, bez((384, 240), (404, 262), (396, 284)), w=1.6, alpha=174, head=False)
+    ink(d, bez((384, 276), (356, 300), (348, 322)), w=1.7, alpha=172, head=False)
+    ink(d, bez((384, 276), (412, 300), (420, 322)), w=1.7, alpha=172, head=False)
+    ink(d, [(336, 328), (432, 328)], w=1.4, alpha=150, head=False)
+    caption(im, ["婦人也 象形"])
+
+def s444(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 384, 216, 9, 9, w=1.6, alpha=176)
+    ink(d, [(384, 226), (384, 276)], w=1.9, alpha=182, head=False)
+    ink(d, bez((384, 240), (364, 262), (372, 284)), w=1.6, alpha=174, head=False)
+    ink(d, bez((384, 240), (404, 262), (396, 284)), w=1.6, alpha=174, head=False)
+    ink(d, bez((384, 276), (356, 300), (348, 322)), w=1.7, alpha=172, head=False)
+    ink(d, bez((384, 276), (412, 300), (420, 322)), w=1.7, alpha=172, head=False)
+    # 一横止之
+    ink(d, [(336, 300), (432, 300)], w=1.9, alpha=184, head=False)
+    caption(im, ["止之也 从女有奸之者"])
+
+def s445(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 目形，旁有刃
+    ink(d, bez((360, 250), (360, 296), (386, 306)), w=1.7, alpha=176, head=False)
+    ink(d, bez((412, 250), (412, 296), (386, 306)), w=1.7, alpha=176, head=False)
+    ink(d, [(354, 244), (418, 244)], w=1.6, alpha=168, head=False)
+    ell(d, 386, 274, 5, 5, w=1.4, alpha=160)
+    ink(d, [(430, 216), (446, 296)], w=1.7, alpha=172, head=False)
+    ink(d, [(430, 216), (420, 210)], w=1.4, alpha=156, head=False)
+    ink(d, [(340, 312), (452, 312)], w=1.4, alpha=150, head=False)
+    caption(im, ["眾萌也 从古文之象"])
+
+def s446(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((356, 210), (372, 270), (424, 330)), w=2.4, alpha=186, head=False)
+    ink(d, [(336, 340), (444, 340)], w=1.4, alpha=148, head=False)
+    caption(im, ["右戾也 象形"])
+
+def s447(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(356, 216), (398, 320)], w=2.2, alpha=182, head=False)
+    ink(d, bez((398, 320), (370, 332), (344, 322)), w=1.8, alpha=172, head=False)
+    ink(d, [(344, 322), (338, 306)], w=1.6, alpha=160, head=False)
+    ink(d, [(336, 338), (448, 338)], w=1.4, alpha=148, head=False)
+    caption(im, ["曳也 象折木衺銳者形"])
+
+def s448(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((424, 210), (408, 270), (356, 330)), w=2.4, alpha=186, head=False)
+    ink(d, [(336, 340), (444, 340)], w=1.4, alpha=148, head=False)
+    caption(im, ["流也 从反厂"])
+
+def s449(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 山岸旁箸欲落之石
+    ink(d, bez((330, 330), (344, 262), (384, 236)), w=1.7, alpha=166, head=False)
+    ink(d, bez((384, 236), (424, 264), (440, 330)), w=1.7, alpha=166, head=False)
+    ink(d, bez((366, 300), (382, 276), (404, 292)), w=1.6, alpha=176, head=False)
+    ink(d, bez((404, 292), (392, 318), (370, 318)), w=1.5, alpha=166, head=False)
+    caption(im, ["巴蜀名山岸脅之旁箸欲落者曰氏"])
+
+def s450(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 氏形之石（上）
+    ink(d, bez((350, 268), (382, 244), (416, 272)), w=1.7, alpha=172, head=False)
+    ink(d, bez((416, 272), (396, 300), (356, 300)), w=1.6, alpha=166, head=False)
+    # 下一横为地
+    ink(d, [(330, 318), (438, 318)], w=2.0, alpha=186, head=False)
+    caption(im, ["至也 从氏下箸一 一 地也"])
+
+
+def s451(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 戈：横刃＋长柄
+    ink(d, [(340, 226), (424, 226)], w=2.0, alpha=184, head=False)
+    ink(d, [(340, 226), (330, 210)], w=1.6, alpha=168, head=False)
+    ink(d, [(400, 232), (412, 330)], w=1.8, alpha=176, head=False)
+    ink(d, [(412, 330), (398, 336)], w=1.5, alpha=158, head=False)
+    ink(d, [(392, 258), (414, 288)], w=1.4, alpha=158, head=False)
+    caption(im, ["平頭戟也 一橫之 象形"])
+
+def s452(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 大斧：广刃＋柄
+    ink(d, bez((330, 230), (384, 214), (420, 250)), w=2.0, alpha=182, head=False)
+    ink(d, bez((420, 250), (382, 268), (334, 252)), w=1.9, alpha=174, head=False)
+    ink(d, [(404, 264), (424, 336)], w=1.8, alpha=172, head=False)
+    ink(d, [(384, 220), (392, 258)], w=1.5, alpha=160, head=False)
+    caption(im, ["大斧也 从戈𠄌聲"])
+
+def s453(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 我：戈在手，自谓
+    ink(d, [(342, 232), (420, 232)], w=1.9, alpha=180, head=False)
+    ink(d, [(342, 232), (332, 216)], w=1.5, alpha=166, head=False)
+    ink(d, [(400, 238), (416, 330)], w=1.8, alpha=174, head=False)
+    ink(d, [(386, 262), (408, 292)], w=1.4, alpha=158, head=False)
+    ink(d, [(352, 300), (352, 240)], w=1.6, alpha=168, head=False)
+    ink(d, [(352, 300), (388, 316)], w=1.4, alpha=154, head=False)
+    caption(im, ["施身自謂也 从戈"])
+
+def s454(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((356, 216), (392, 300), (368, 330)), w=2.2, alpha=184, head=False)
+    ink(d, [(340, 338), (444, 338)], w=1.4, alpha=148, head=False)
+    caption(im, ["鉤識也"])
+
+
 SCENES = {
 
 
@@ -4779,8 +4950,11 @@ SCENES = {
           416: s416, 417: s417, 418: s418, 419: s419, 420: s420,
           421: s421, 422: s422, 423: s423, 424: s424, 425: s425, 426: s426,
           427: s427, 428: s428, 429: s429, 430: s430, 431: s431, 432: s432,
-          433: s433, 434: s434, 435: s435, 436: s436, 437: s437}
-GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
+          433: s433, 434: s434, 435: s435, 436: s436, 437: s437,
+          438: s438, 439: s439, 440: s440, 441: s441, 442: s442, 443: s443,
+          444: s444, 445: s445, 446: s446, 447: s447, 448: s448, 449: s449,
+          450: s450, 451: s451, 452: s452, 453: s453, 454: s454}
+GLYPH_IMG = {"𩔞": "yi5.png", "𡐦": "duo2.png", "𠄒": "chui3.png","𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
 
@@ -5869,6 +6043,43 @@ FIG2.update({
           note="咸也，古者宿沙初作煮海盐：盐之字从卤，盐之事从煮——一物之成，必有其人", concl="鹽者，非鹹之謂，乃煮鹵而成"),
 437: dict(key="戶", py="hù", xiang="半门", jie="護", tong="扉 · 扇 · 房",
           note="护也，半门曰户：一扇为户，两扇为门——户之德在「护」，不在「闭」", concl="戶者，非門之謂，乃半門而護"),
+})
+
+FIG2.update({
+438: dict(key="門", py="mén", xiang="二户相合", jie="聞", tong="閭 · 闔 · 閱",
+          note="闻也：门何以训「闻」？门开则外内相闻——门之用，在通其声", concl="門者，非閉之謂，乃聞"),
+439: dict(key="耳", py="ěr", xiang="耳之形", jie="聽", tong="（部屬眾，見後課）",
+          note="主听也：耳之职唯在「受」，不选不听，故曰主听", concl="耳者，非形之謂，乃主聽"),
+440: dict(key="𦣞", py="yí", xiang="颐之形", jie="養", tong="（不列屬字）",
+          note="𩔞也，古文颐：颐者养也，口车动而上，以嚼物养人——一「养」字，尽颐之职", concl="𦣞者，非頰之謂，乃頤而養"),
+441: dict(key="手", py="shǒu", xiang="五指之形", jie="拳", tong="（部屬眾，見後課）",
+          note="拳也：手之常状为拳，非张——握而后能持，此手之本", concl="手者，非掌之謂，乃拳"),
+442: dict(key="𠦬", py="guāi", xiang="背脊与胁肋", jie="背", tong="（不列屬字）",
+          note="背吕也，象胁肋形：中一直为脊，旁出者为肋——一身之柱，隐而不见", concl="𠦬者，非背之謂，乃背呂象脅肋"),
+443: dict(key="女", py="nǚ", xiang="敛手跪坐", jie="婦", tong="（部屬眾，見後課）",
+          note="妇人也：象敛手跪坐之形——静而后能受，此古之女教，亦古之女相", concl="女者，非性之謂，乃婦人"),
+444: dict(key="毋", py="wú", xiang="女而加一横", jie="止", tong="（不列屬字）",
+          note="止之也，从女有奸之者：一横截之，故毋为「禁」——禁非空言，是一道划下的线", concl="毋者，非無之謂，乃止之"),
+445: dict(key="民", py="mín", xiang="目旁有刃", jie="萌", tong="氓",
+          note="众萌也：萌者懵懵无知——古人以「未开之识」释民，非贬，是「可教」", concl="民者，非眾之謂，乃眾萌"),
+446: dict(key="丿", py="piě", xiang="右戾一笔", jie="戾", tong="（不列屬字）",
+          note="右戾也：一撇之所以为一字，因其走向——笔画之向，即是义", concl="丿者，非筆之謂，乃右戾"),
+447: dict(key="𠂆", py="yì", xiang="折木衺銳", jie="曳", tong="（不列屬字）",
+          note="曳也，象折木衺锐者形：折木之锐，用以曳物——器之形生于其用", concl="𠂆者，非木之謂，乃曳"),
+448: dict(key="乁", py="yí", xiang="反丿而流", jie="流", tong="也",
+          note="流也，从反厂：反其向则顺，顺则为流——一字之反，戾转为流", concl="乁者，非反之謂，乃流"),
+449: dict(key="氏", py="shì", xiang="山岸欲落之石", jie="崩", tong="（不列屬字）",
+          note="巴蜀名山岸胁之旁箸欲落者曰氏：一族之号，取自一块将坠之石——危而后有辨", concl="氏者，非姓之謂，乃岸石欲落"),
+450: dict(key="氐", py="dǐ", xiang="氏下加一", jie="至", tong="（不列屬字）",
+          note="至也，从氏下箸一，一，地也：石落至地，故氐为「到底」——底字从此", concl="氐者，非低之謂，乃至"),
+451: dict(key="戈", py="gē", xiang="平头戟", jie="擊", tong="（部屬眾，見後課）",
+          note="平头戟也：戈之横刃平而不上翘，故为「平」之兵——兵之形，即其用", concl="戈者，非兵之謂，乃平頭戟"),
+452: dict(key="戉", py="yuè", xiang="大斧", jie="斫", tong="（不列屬字）",
+          note="大斧也：斧所以斫；戉大于戈，故其用为「断」不为「刺」", concl="戉者，非戈之謂，乃大斧"),
+453: dict(key="我", py="wǒ", xiang="戈在手", jie="自", tong="（不列屬字）",
+          note="施身自谓也：我之字从戈——自称之词，原是一手持兵之形。此一字，可见上古之「我」为何物", concl="我者，非身之謂，乃施身自謂"),
+454: dict(key="亅", py="jué", xiang="一钩", jie="鉤", tong="（不列屬字）",
+          note="钩识也：一钩为记，故亅为「识」——最简之记号，亦是最古之字", concl="亅者，非畫之謂，乃鉤識"),
 })
 
 
