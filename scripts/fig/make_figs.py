@@ -494,12 +494,65 @@ def s028(im):
     caption(im, ["足剌癶"])
 
 
+
+def foot(d, cx, base, up=True, h=44, w=3.4):
+    """一足形：掌一横，上（或下）三趾。"""
+    sgn = -1 if up else 1
+    ink(d, [(cx - 26, base), (cx + 26, base)], w=4.0, head=False)
+    for i, dx in enumerate((-17, 0, 17)):
+        ln = h + (4 if i == 1 else 0)
+        tip = cx + dx + (7 * (1 if dx < 0 else (-1 if dx > 0 else 0)))
+        ink(d, [(cx + dx, base + sgn * 2), (tip, base + sgn * ln)], w=w, head=False)
+
+
+def s029(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    foot(d, 306, 246, up=False, h=38)
+    foot(d, 378, 230, up=True, h=42)
+    foot(d, 452, 214, up=False, h=38)
+    for cx in (306, 452):
+        ink(d, [(cx - 34, 258), (cx + 34, 258)], w=1.2, alpha=80, head=False)
+    caption(im, ["行也"])
+
+
+def s030(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    foot(d, 350, 296, up=True, h=44)
+    ink(d, [(282, 300), (420, 300)], w=1.3, alpha=85, head=False)
+    ink(d, [(470, 208), (470, 296)], w=3.4, head=False)
+    ink(d, [(470, 208), (452, 232)], w=2.6, head=False)
+    ink(d, [(470, 208), (488, 236)], w=1.8, alpha=150, head=False)
+    caption(im, ["止也"])
+
+
+def s031(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    foot(d, 380, 306, up=True, h=68)
+    ink(d, [(320, 202), (440, 202)], w=4.4, head=False)
+    ink(d, [(300, 314), (460, 314)], w=1.3, alpha=80, head=False)
+    caption(im, ["一以止"])
+
+
+def s032(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    cx, cy, r = 380, 210, 54
+    pts = [(cx + r * math.cos(2 * math.pi * i / 40), cy + r * 0.86 * math.sin(2 * math.pi * i / 40)) for i in range(41)]
+    ink(d, pts, w=4.6, head=False)
+    ink(d, [(cx, cy - 48), (cx, cy + 48)], w=4.2, head=False)
+    ink(d, [(cx, cy + 48), (cx, cy + 112)], w=4.2, head=False)
+    ink(d, [(cx - 22, cy + 112), (cx + 22, cy + 112)], w=3.4, head=False)
+    for dx in (-12, 0, 12):
+        ink(d, [(cx + dx, 320), (cx + dx + (6 if dx < 0 else (-6 if dx > 0 else 0)), 306)], w=2.2, alpha=140, head=False)
+    caption(im, ["直也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
           17: s017, 18: s018, 19: s019, 20: s020,
           21: s021, 22: s022, 23: s023, 24: s024,
-          25: s025, 26: s026, 27: s027, 28: s028}
+          25: s025, 26: s026, 27: s027, 28: s028,
+          29: s029, 30: s030, 31: s031, 32: s032}
 CN = "〇一二三四五六七八九"
 
 
@@ -574,6 +627,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    29: dict(key="步", py="bù", xiang="两足相背", jie="行",
+            tong="歲", note="立时两足并，行时两足分；步是重心之移",
+            concl="步者，非足之动，乃重心之移"),
+    30: dict(key="此", py="cǐ", xiang="足止匕比", jie="近指",
+            tong="些", note="不凭空说「此」，说「此」时必已站在某处",
+            concl="此者，非言之指，乃足之所止"),
+    31: dict(key="正", py="zhèng", xiang="止上一横", jie="界",
+            tong="乏", note="不动不算正，动而合界才算；反正为乏",
+            concl="正者，非不动之谓，乃动而有所止之谓"),
+    32: dict(key="是", py="shì", xiang="日正影短", jie="直",
+            tong="韪", note="直可以量：看影长短，是就有准",
+            concl="是者，非口舌之胜，乃影之可验"),
     25: dict(key="哭", py="kū", xiang="二口出聲", jie="哀",
             tong="（单文部，无属文）", note="一口是惊，两口以上才是哀；声自狱来",
             concl="哭者，非一声之谓，乃众口同哀之谓"),
