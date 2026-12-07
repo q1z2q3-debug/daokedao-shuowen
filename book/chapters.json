@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 2,
- "count": 20,
+ "count": 24,
  "chapters": [
   {
    "no": 1,
@@ -162,6 +162,38 @@
    "pian": 2,
    "title": "犛",
    "file": "k/020.md"
+  },
+  {
+   "no": 21,
+   "key": "告",
+   "py": "gào",
+   "pian": 2,
+   "title": "告",
+   "file": "k/021.md"
+  },
+  {
+   "no": 22,
+   "key": "口",
+   "py": "kǒu",
+   "pian": 2,
+   "title": "口",
+   "file": "k/022.md"
+  },
+  {
+   "no": 23,
+   "key": "凵",
+   "py": "kǎn",
+   "pian": 2,
+   "title": "凵",
+   "file": "k/023.md"
+  },
+  {
+   "no": 24,
+   "key": "吅",
+   "py": "xuān",
+   "pian": 2,
+   "title": "吅",
+   "file": "k/024.md"
   }
  ]
 }

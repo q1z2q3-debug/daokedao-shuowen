@@ -396,10 +396,58 @@ def s020(im):
     caption(im, ["牛名"])
 
 
+
+def s021(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    cx = 380
+    ink(d, [(59, 200)] if False else [(cx - 116, 200), (cx + 116, 200)], w=5.4, head=False)
+    ink(d, bez((cx - 36, 244), (cx - 66, 214), (cx - 84, 198)), w=4.2, head=False)
+    ink(d, bez((cx + 36, 244), (cx + 66, 214), (cx + 84, 198)), w=4.2, head=False)
+    ink(d, [(cx - 38, 244), (cx + 38, 244)], w=3.6, head=False)
+    ink(d, [(cx - 34, 246), (cx - 30, 274)], w=2.8, head=False)
+    ink(d, [(cx + 34, 246), (cx + 30, 274)], w=2.8, head=False)
+    ink(d, [(cx - 30, 274), (cx + 30, 274)], w=2.8, head=False)
+    ink(d, [(cx, 274), (cx, 296)], w=1.4, alpha=110, head=False)
+    ink(d, [(cx - 30, 302), (cx + 30, 302), (cx + 30, 344), (cx - 30, 344), (cx - 30, 302)], w=3.0, head=False)
+    caption(im, ["角箸橫木"])
+
+
+def s022(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    hw, hh, cy = 60, 46, 216
+    L_, R_, T_, B_ = 380 - hw, 380 + hw, cy - hh, cy + hh
+    g = 9
+    ink(d, [(L_ + g, T_), (R_ - g, T_)], w=5.2, head=False)
+    ink(d, [(R_, T_ + g), (R_, B_ - g)], w=5.2, head=False)
+    ink(d, [(R_ - g, B_), (L_ + g, B_)], w=5.2, head=False)
+    ink(d, [(L_, B_ - g), (L_, T_ + g)], w=5.2, head=False)
+    caption(im, ["人所以", "言食也"])
+
+
+def s023(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    w, h, top = 66, 96, 178
+    ink(d, [(380 - w, top), (380 - w, top + h), (380 + w, top + h), (380 + w, top)], w=5.2, head=False)
+    ink(d, [(380 - w - 46, top - 2), (380 + w + 46, top - 2)], w=1.4, alpha=80, head=False)
+    ink(d, [(380 - w + 20, top + h - 16), (380 + w - 20, top + h - 16)], w=1.2, alpha=70, head=False)
+    caption(im, ["張口也"])
+
+
+def s024(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for k in (-1, 1):
+        cx = 380 + k * 38
+        ink(d, [(cx - 30, 186), (cx + 30, 186), (cx + 30, 250), (cx - 30, 250), (cx - 30, 186)], w=4.2, head=False)
+        for i in range(3):
+            ink(d, bez((cx - 12 + i * 12, 178), (cx - 14 + i * 12, 162), (cx - 22 + i * 12, 148)), w=1.4, alpha=95, head=False)
+    caption(im, ["驚呼也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
-          17: s017, 18: s018, 19: s019, 20: s020}
+          17: s017, 18: s018, 19: s019, 20: s020,
+          21: s021, 22: s022, 23: s023, 24: s024}
 CN = "〇一二三四五六七八九"
 
 
@@ -474,6 +522,18 @@ FIG2 = {
     13: dict(key="蓐", py="rù", xiang="艸下辱声", jie="复",
              tong="薅", note="生是从无到有，复是从有回到有",
              concl="复生即在陈处"),
+    21: dict(key="告", py="gào", xiang="角间横木", jie="示",
+            tong="（单文部，无属文）", note="横木是人所加，非牛本形；告即摆出一个样子",
+            concl="告者，非言之谓，乃使之自见之谓"),
+    22: dict(key="口", py="kǒu", xiang="一周中空", jie="出纳",
+            tong="喙 · 吻 · 吞 · 哺 · 嘅", note="言与食同出一器，哺咀与咆哮并置",
+            concl="口之用，不在其边，在其虚"),
+    23: dict(key="凵", py="kǎn", xiang="三边一缺", jie="开",
+            tong="（单文部，无属文）", note="开非无，是三边仍在、一边让开",
+            concl="开者，非无之谓，乃一边之让"),
+    24: dict(key="吅", py="xuān", xiang="二口并列", jie="齐",
+            tong="單 · 喿", note="一口只是叫，两口声齐才成喧",
+            concl="喧者，非声之大，乃声之齐"),
     17: dict(key="釆", py="biàn", xiang="一爪四趾", jie="辨",
             tong="番 · 悉 · 釋 · 審", note="辨不在物，在迹；有迹才有着力处",
             concl="辨者，非心之能，乃迹之所示"),
