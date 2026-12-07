@@ -6,7 +6,7 @@
       docs/assets/fig2/NNN.svg
 """
 import math
-import os, sys, math, random
+import os, sys, math, io, random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -2734,7 +2734,7 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           243: s243, 244: s244, 245: s245, 246: s246, 247: s247, 248: s248,
           249: s249, 250: s250}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
-              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png"}
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -3425,7 +3425,18 @@ def build(n):
     if FIG2[n]["key"] in GLYPH_IMG:
         import base64
         gp = os.path.join(ROOT, "docs/assets/glyph", GLYPH_IMG[FIG2[n]["key"]])
-        b64 = base64.b64encode(open(gp, "rb").read()).decode()
+        gi = Image.open(gp).convert("RGBA")
+        bb = gi.getbbox()
+        if bb:
+            gi = gi.crop(bb)
+            pad = int(max(gi.size) * 0.10)
+            canvas = Image.new("RGBA", (gi.width + pad * 2, gi.height + pad * 2), (0, 0, 0, 0))
+            canvas.paste(gi, (pad, pad), gi)
+            gi = canvas
+        gi.thumbnail((160, 160), Image.LANCZOS)
+        buf = io.BytesIO()
+        gi.save(buf, format="PNG", optimize=True)
+        b64 = base64.b64encode(buf.getvalue()).decode()
         uri = "data:image/png;base64," + b64
         lines = svg.split("\n")
         py = FIG2[n]["py"]

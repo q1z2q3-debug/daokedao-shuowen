@@ -123,6 +123,17 @@ def main():
             "𢎘": "../assets/glyph/han.png",
             "𣐺": "../assets/glyph/han2.png",
             "𠧪": "../assets/glyph/tiao.png",
+            "𠀠": "../assets/glyph/ji.png",
+            "𠂹": "../assets/glyph/chui.png",
+            "𠌶": "../assets/glyph/hua.png",
+            "𠙴": "../assets/glyph/xu2.png",
+            "𡕒": "../assets/glyph/kua.png",
+            "𣆪": "../assets/glyph/hou.png",
+            "𣎵": "../assets/glyph/bie.png",
+            "𣥂": "../assets/glyph/bo3.png",
+            "𥝌": "../assets/glyph/qu3.png",
+            "𨛜": "../assets/glyph/xiang.png",
+            "𩫏": "../assets/glyph/guo.png",
         }
         for k_, v_ in GLYPH_INLINE.items():
             body = body.replace(k_, '<img src="%s" alt="%s" '

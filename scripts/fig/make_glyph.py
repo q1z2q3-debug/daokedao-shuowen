@@ -49,6 +49,17 @@ def build():
     build_han()
     build_han2()
     build_tiao()
+    build_ji()
+    build_chui()
+    build_hua()
+    build_xu2()
+    build_kua()
+    build_hou()
+    build_bie()
+    build_bo3()
+    build_qu3()
+    build_xiang()
+    build_guo()
 
 
 def build_kuo():
@@ -418,6 +429,171 @@ def build_tiao():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "tiao.png"), optimize=True)
     print("glyph tiao.png saved")
+
+
+def build_ji():
+    """𠀠：箕之器身——口开于前，壁斜而腹浅，前出舌。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(104 * k, 116 * k), (300 * k, 116 * k)], fill=INK, width=int(12 * k))
+    stroke(d, bezpts((104, 116), (96, 220), (150, 300)), 11, 8, k)
+    stroke(d, bezpts((300, 116), (300, 220), (250, 300)), 11, 8, k)
+    stroke(d, bezpts((150, 300), (200, 312), (250, 300)), 10, 6, k)
+    d.line([(300 * k, 116 * k), (346 * k, 92 * k)], fill=INK, width=int(10 * k))
+    for x in (172, 200, 228):
+        d.line([(x * k, 150 * k), (x * k, 262 * k)], fill=INK, width=int(5 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "ji.png"), optimize=True)
+    print("glyph ji.png saved")
+
+
+def build_chui():
+    """𠂹：華葉下垂——横枝一，枝端三五葉向下。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(86 * k, 120 * k), (300 * k, 112 * k)], fill=INK, width=int(11 * k))
+    for x, dx in ((176, -10), (216, 0), (256, 8), (292, 14)):
+        stroke(d, bezpts((x, 118), (x + dx, 200), (x + dx * 1.6, 296)), 9, 3, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "chui.png"), optimize=True)
+    print("glyph chui.png saved")
+
+
+def build_hua():
+    """𠌶：華葉上出——与𠂹同形而反向，葉末上挑。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(86 * k, 288 * k), (300 * k, 296 * k)], fill=INK, width=int(11 * k))
+    for x, dx in ((176, -10), (216, 0), (256, 8), (292, 14)):
+        stroke(d, bezpts((x, 290), (x + dx, 208), (x + dx * 1.6, 112)), 9, 3, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "hua.png"), optimize=True)
+    print("glyph hua.png saved")
+
+
+def build_xu2():
+    """𠙴：器之虛——口開而腹圓，下無所承。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(122 * k, 96 * k), (122 * k, 150 * k)], fill=INK, width=int(10 * k))
+    d.line([(278 * k, 96 * k), (278 * k, 150 * k)], fill=INK, width=int(10 * k))
+    stroke(d, bezpts((122, 150), (100, 240), (170, 300)), 11, 8, k)
+    stroke(d, bezpts((278, 150), (300, 240), (230, 300)), 11, 8, k)
+    stroke(d, bezpts((170, 300), (200, 314), (230, 300)), 10, 7, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "xu2.png"), optimize=True)
+    print("glyph xu2.png saved")
+
+
+def build_kua():
+    """𡕒：跨步之反——一足外張而向左，與夊相背。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(302 * k, 88 * k), (288 * k, 158 * k)], fill=INK, width=int(12 * k))
+    stroke(d, bezpts((288, 158), (250, 210), (208, 252)), 11, 7, k)
+    stroke(d, bezpts((208, 252), (150, 280), (84, 300)), 9, 6, k)
+    d.line([(84 * k, 300 * k), (52 * k, 306 * k)], fill=INK, width=int(9 * k))
+    d.line([(56 * k, 304 * k), (40 * k, 336 * k)], fill=INK, width=int(7 * k))
+    d.line([(72 * k, 302 * k), (66 * k, 332 * k)], fill=INK, width=int(7 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "kua.png"), optimize=True)
+    print("glyph kua.png saved")
+
+
+def build_hou():
+    """𣆪：反亯——亯倒置，腹在上，口在下。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(150 * k, 84 * k), (250 * k, 84 * k)], fill=INK, width=int(10 * k))
+    stroke(d, bezpts((150, 84), (140, 150), (176, 196)), 10, 7, k)
+    stroke(d, bezpts((250, 84), (260, 150), (224, 196)), 10, 7, k)
+    stroke(d, bezpts((176, 196), (200, 206), (224, 196)), 9, 6, k)
+    d.line([(140 * k, 246 * k), (260 * k, 246 * k)], fill=INK, width=int(11 * k))
+    d.line([(140 * k, 246 * k), (152 * k, 300 * k)], fill=INK, width=int(9 * k))
+    d.line([(260 * k, 246 * k), (248 * k, 300 * k)], fill=INK, width=int(9 * k))
+    d.line([(152 * k, 300 * k), (248 * k, 300 * k)], fill=INK, width=int(9 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "hou.png"), optimize=True)
+    print("glyph hou.png saved")
+
+
+def build_bie():
+    """𣎵：木之别生——一干直立，其旁另出一枝。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(170 * k, 76 * k), (170 * k, 340 * k)], fill=INK, width=int(12 * k))
+    stroke(d, bezpts((206, 232), (266, 196), (326, 230)), 11, 4, k)
+    stroke(d, bezpts((206, 300), (256, 282), (300, 300)), 9, 3, k)
+    d.line([(170 * k, 340 * k), (150 * k, 366 * k)], fill=INK, width=int(8 * k))
+    d.line([(170 * k, 340 * k), (190 * k, 366 * k)], fill=INK, width=int(8 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "bie.png"), optimize=True)
+    print("glyph bie.png saved")
+
+
+def build_bo3():
+    """𣥂：止之反——一足趾向左，与止相背。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(272 * k, 84 * k), (272 * k, 272 * k)], fill=INK, width=int(12 * k))
+    d.line([(196 * k, 272 * k), (334 * k, 272 * k)], fill=INK, width=int(10 * k))
+    d.line([(196 * k, 272 * k), (178 * k, 232 * k)], fill=INK, width=int(8 * k))
+    d.line([(216 * k, 272 * k), (204 * k, 234 * k)], fill=INK, width=int(7 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "bo3.png"), optimize=True)
+    print("glyph bo3.png saved")
+
+
+def build_qu3():
+    """𥝌：木之曲頭——干長至頂，其頭曲而下垂。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(170 * k, 344 * k), (170 * k, 130 * k)], fill=INK, width=int(12 * k))
+    stroke(d, bezpts((170, 130), (196, 84), (270, 104)), 11, 5, k)
+    stroke(d, bezpts((270, 104), (296, 152), (274, 208)), 9, 3, k)
+    d.line([(170 * k, 344 * k), (150 * k, 368 * k)], fill=INK, width=int(8 * k))
+    d.line([(170 * k, 344 * k), (190 * k, 368 * k)], fill=INK, width=int(8 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "qu3.png"), optimize=True)
+    print("glyph qu3.png saved")
+
+
+def build_xiang():
+    """𨛜：鄰道——二邑相并，中一道為路。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    for x0 in (70, 232):
+        d.rectangle([(x0) * k, 186 * k, (x0 + 76) * k, 300 * k], outline=INK, width=int(9 * k))
+        d.line([((x0 + 76) * k, 96 * k), ((x0 + 60) * k, 120 * k)], fill=INK, width=int(8 * k))
+        stroke(d, bezpts((x0 + 76, 96), (x0 + 66, 140), (x0 + 72, 186)), 8, 6, k)
+    d.line([(196 * k, 120 * k), (196 * k, 340 * k)], fill=INK, width=int(6 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "xiang.png"), optimize=True)
+    print("glyph xiang.png saved")
+
+
+def build_guo():
+    """𩫏：城郭之重——外回內回，上兩亭相對。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.rectangle([68 * k, 160 * k, 332 * k, 340 * k], outline=INK, width=int(11 * k))
+    d.rectangle([136 * k, 218 * k, 264 * k, 340 * k], outline=INK, width=int(9 * k))
+    for x in (72, 264):
+        d.rectangle([x * k, 108 * k, (x + 56) * k, 160 * k], outline=INK, width=int(8 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "guo.png"), optimize=True)
+    print("glyph guo.png saved")
 
 
 if __name__ == "__main__":
