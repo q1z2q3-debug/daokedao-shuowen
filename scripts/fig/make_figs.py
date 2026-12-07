@@ -2032,6 +2032,182 @@ def s182(im):
     caption(im, ["合也"])
 
 
+def s183(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((382, 186), (340, 218), (326, 222)), w=2.4, head=False)
+    ink(d, bez((382, 186), (424, 218), (438, 222)), w=2.4, head=False)
+    ink(d, [(320, 228), (444, 228)], w=2.4, head=False)
+    ink(d, [(342, 238), (342, 300), (422, 300), (422, 238)], w=2.4, head=False)
+    for y in (258, 278):
+        ink(d, [(364, y), (400, y)], w=2.0, alpha=190, head=False)
+    caption(im, ["穀藏也"])
+
+
+def s184(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(400, 190), (358, 294)], w=3.0, head=False)
+    ink(d, [(400, 190), (424, 282)], w=2.6, head=False)
+    caption(im, ["內也"])
+
+
+def s185(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((366, 206), (382, 194), (398, 206)), w=2.2, head=False)
+    ink(d, [(354, 212), (410, 212)], w=2.4, head=False)
+    ink(d, bez((354, 214), (338, 250), (350, 288)), w=2.4, head=False)
+    ink(d, bez((410, 214), (426, 250), (414, 288)), w=2.4, head=False)
+    ink(d, [(352, 290), (412, 290)], w=2.2, head=False)
+    for y in (244, 268):
+        ink(d, [(358, y), (406, y)], w=1.6, alpha=160, head=False)
+    caption(im, ["瓦器"])
+
+
+def s186(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 296), (430, 196)], w=2.6, head=False)
+    ink(d, [(430, 196), (446, 210)], w=2.4, head=False)
+    ink(d, [(330, 296), (318, 286)], w=2.2, head=False)
+    ink(d, [(344, 288), (328, 300)], w=1.8, alpha=180, head=False)
+    ink(d, [(336, 290), (326, 280)], w=1.8, alpha=180, head=False)
+    caption(im, ["弓弩矢也"])
+
+
+def s187(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(326, 232), (438, 232)], w=2.2, head=False)
+    ink(d, [(326, 232), (340, 246), (424, 246), (438, 232)], w=1.8, alpha=180, head=False)
+    ink(d, [(340, 250), (340, 306), (424, 306), (424, 250)], w=2.4, head=False)
+    ink(d, [(362, 270), (362, 292), (402, 292), (402, 270)], w=1.8, alpha=170, head=False)
+    ink(d, [(330, 300), (434, 300)], w=2.4, head=False)
+    ink(d, [(330, 306), (322, 320)], w=2.0, head=False)
+    ink(d, [(434, 306), (442, 320)], w=2.0, head=False)
+    caption(im, ["崇也"])
+
+
+def s188(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(330, 226), (434, 226)], w=2.6, head=False)
+    ink(d, [(330, 226), (330, 302)], w=2.6, head=False)
+    ink(d, [(434, 226), (434, 302)], w=2.6, head=False)
+    caption(im, ["象遠界也"])
+
+
+def s189(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(320, 236), (444, 236), (444, 306), (320, 306), (320, 236)], w=2.4, head=False)
+    ink(d, [(348, 264), (416, 264), (416, 306)], w=2.0, head=False)
+    ink(d, [(348, 264), (348, 306)], w=2.0, head=False)
+    for x in (344, 416):
+        ink(d, [(x, 232), (x, 214)], w=1.8, head=False)
+        ink(d, [(x - 10, 212), (x + 12, 212)], w=2.0, head=False)
+    caption(im, ["民所度居"])
+
+
+def s190(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(328, 314), (446, 314)], w=2.6, head=False)
+    ink(d, bez((356, 312), (374, 292), (388, 286)), w=2.2, head=False)
+    ink(d, bez((418, 312), (400, 292), (386, 286)), w=2.2, head=False)
+    ink(d, [(352, 288), (352, 252), (416, 252), (416, 288)], w=2.4, head=False)
+    ink(d, [(352, 288), (416, 288)], w=2.2, head=False)
+    ink(d, [(344, 246), (428, 246)], w=2.4, head=False)
+    ink(d, [(382, 246), (382, 224)], w=2.6, head=False)
+    caption(im, ["人所為絕高丘"])
+
+
+def s191(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 216), (428, 216)], w=2.2, head=False)
+    ink(d, [(346, 222), (346, 250), (416, 250), (416, 222)], w=2.2, head=False)
+    ink(d, [(352, 262), (352, 296), (412, 296), (412, 262), (352, 262)], w=2.4, head=False)
+    ink(d, [(368, 280), (396, 280)], w=2.0, alpha=185, head=False)
+    caption(im, ["獻也"])
+
+
+def s192(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 214), (352, 248), (412, 248), (412, 214), (352, 214)], w=2.4, head=False)
+    ink(d, [(368, 232), (396, 232)], w=2.0, alpha=185, head=False)
+    ink(d, [(346, 258), (346, 286), (416, 286), (416, 258)], w=2.2, head=False)
+    ink(d, [(336, 292), (428, 292)], w=2.2, head=False)
+    caption(im, ["厚也"])
+
+
+def s193(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 206), (428, 206)], w=2.2, head=False)
+    ink(d, [(346, 212), (346, 238), (416, 238), (416, 212)], w=2.2, head=False)
+    for i, y in enumerate((250, 266, 282, 298)):
+        ink(d, [(352 - i * 3, y), (412 + i * 3, y)], w=2.0, alpha=200 - i * 22, head=False)
+    caption(im, ["滿也"])
+
+
+def s194(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((382, 190), (346, 216), (334, 220)), w=2.2, head=False)
+    ink(d, bez((382, 190), (418, 216), (430, 220)), w=2.2, head=False)
+    ink(d, [(330, 226), (434, 226)], w=2.2, head=False)
+    ink(d, [(342, 232), (342, 294), (422, 294), (422, 232)], w=2.2, head=False)
+    ink(d, [(366, 250), (366, 274), (398, 274), (398, 250)], w=1.8, alpha=180, head=False)
+    ink(d, [(382, 300), (382, 312)], w=2.0, head=False)
+    caption(im, ["穀所振入"])
+
+
+def s195(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 168), (382, 216)], w=2.2, head=False)
+    ink(d, [(382, 176), (360, 196)], w=1.8, alpha=190, head=False)
+    ink(d, [(382, 176), (404, 196)], w=1.8, alpha=190, head=False)
+    ink(d, [(358, 172), (354, 184)], w=1.6, alpha=170, head=False)
+    ink(d, [(406, 172), (410, 184)], w=1.6, alpha=170, head=False)
+    ink(d, [(334, 230), (430, 230)], w=2.2, head=False)
+    ink(d, [(342, 236), (342, 300), (422, 300), (422, 236)], w=2.2, head=False)
+    ink(d, [(366, 256), (366, 280), (398, 280), (398, 256)], w=1.6, alpha=170, head=False)
+    caption(im, ["愛瀒也"])
+
+
+def s196(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 200), (382, 300)], w=2.6, head=False)
+    ink(d, [(382, 214), (356, 236)], w=2.2, head=False)
+    ink(d, [(382, 214), (408, 236)], w=2.2, head=False)
+    ink(d, [(354, 234), (348, 248)], w=1.7, alpha=180, head=False)
+    ink(d, [(410, 234), (416, 248)], w=1.7, alpha=180, head=False)
+    ink(d, [(366, 300), (382, 314)], w=1.8, head=False)
+    ink(d, [(398, 300), (382, 314)], w=1.8, head=False)
+    caption(im, ["周所受瑞麥"])
+
+
+def s197(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 176), (382, 262)], w=2.4, head=False)
+    ink(d, [(382, 190), (358, 210)], w=2.0, head=False)
+    ink(d, [(382, 190), (406, 210)], w=2.0, head=False)
+    ink(d, [(356, 208), (350, 220)], w=1.6, alpha=180, head=False)
+    ink(d, [(408, 208), (414, 220)], w=1.6, alpha=180, head=False)
+    ink(d, [(382, 264), (362, 306)], w=2.2, head=False)
+    ink(d, [(382, 264), (402, 306)], w=2.2, head=False)
+    caption(im, ["芒穀"])
+
+
+def s198(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 206), (360, 300)], w=2.8, head=False)
+    ink(d, [(396, 206), (412, 296)], w=2.8, head=False)
+    ink(d, [(360, 300), (372, 300)], w=1.8, alpha=170, head=False)
+    ink(d, [(412, 296), (402, 300)], w=1.8, alpha=170, head=False)
+    caption(im, ["行遲曳夊夊"])
+
+
+def s199(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(382, 204), (348, 300)], w=2.8, head=False)
+    ink(d, [(382, 204), (418, 300)], w=2.8, head=False)
+    ink(d, [(348, 300), (338, 296)], w=1.8, alpha=170, head=False)
+    ink(d, [(418, 300), (428, 296)], w=1.8, alpha=170, head=False)
+    caption(im, ["對臥也"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -2058,7 +2234,9 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           154: s154, 155: s155, 156: s156, 157: s157, 158: s158, 159: s159,
           160: s160, 161: s161, 162: s162, 163: s163, 164: s164, 165: s165, 166: s166, 167: s167, 168: s168, 169: s169, 170: s170,
           171: s171, 172: s172, 173: s173, 174: s174, 175: s175, 176: s176,
-          177: s177, 178: s178, 179: s179, 180: s180, 181: s181, 182: s182}
+          177: s177, 178: s178, 179: s179, 180: s180, 181: s181, 182: s182, 183: s183, 184: s184, 185: s185, 186: s186, 187: s187,
+          188: s188, 189: s189, 190: s190, 191: s191, 192: s192, 193: s193,
+          194: s194, 195: s195, 196: s196, 197: s197, 198: s198, 199: s199}
 GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png"}
 CN = "〇一二三四五六七八九"
@@ -2581,6 +2759,44 @@ FIG2.update({
           note="三方來會，若無一處可收則散；共可並行，合須收斂", concl="亼者，非合之謂，乃三合"),
 182: dict(key="會", py="huì", xiang="亼上層累", jie="益", tong="（會計 · 會盟 · 會面）",
           note="合不是相加，是生出新東西；人齊而事未增，只是聚", concl="會者，非聚之謂，乃合而有增益"),
+})
+
+
+FIG2.update({
+183: dict(key="倉", py="cāng", xiang="屋覆而下有倉口", jie="藏", tong="槍 · 蒼",
+          note="穀熟不待，風雨一至則盡；藏者不是從容之事，是搶在壞掉之前", concl="倉者，非藏之謂，乃取而藏之"),
+184: dict(key="入", py="rù", xiang="自上分下", jie="下", tong="內 · 全",
+          note="入必有口：必有一處可墜，才成入；門未越，猶在門外", concl="入者，非進之謂，乃自上俱下"),
+185: dict(key="缶", py="fǒu", xiang="瓦器有蓋", jie="瓦", tong="缸 · 罌 · 罄 · 缺",
+          note="瓦器之貴在其賤：不貴而能入歌；擊瓮叩缶，本是秦聲", concl="缶者，非瓦之謂，乃盛漿而能鳴"),
+186: dict(key="矢", py="shǐ", xiang="鏑杆羽三段", jie="直", tong="矯 · 短 · 知",
+          note="直不是形，是行；只有一直在飛的東西，才配作直的證據", concl="矢者，非射之謂，乃入而後直"),
+187: dict(key="高", py="gāo", xiang="臺觀三層", jie="望", tong="亭 · 亳",
+          note="高不是長度，是位置；有基則安，無基則危", concl="高者，非長之謂，乃可望之"),
+188: dict(key="冂", py="jiōng", xiang="一框不封", jie="遠", tong="市",
+          note="邑、郊、野、林、冂五重而止：至冂已無實物可指，只餘一道線", concl="冂者，非界之謂，乃遠界之謂"),
+189: dict(key="𩫏", py="guō", xiang="重圍兩亭", jie="度", tong="郭",
+          note="有亭則成郭，無亭則成牢；古人畫城必畫亭，是「可通」為城之命脈", concl="𩫏者，非城之謂，乃人所度居"),
+190: dict(key="京", py="jīng", xiang="丘上疊臺", jie="為", tong="就",
+          note="山是天給的，京是人造的：人可以造出比山更高的東西", concl="京者，非大之謂，乃絕高之丘"),
+191: dict(key="亯", py="xiǎng", xiang="高省加曰", jie="獻", tong="孰 · 𣆪",
+          note="生肉不可獻，生穀不可獻；火之功是把自然之物變成可獻之物", concl="亯者，非祭之謂，乃進孰而通神"),
+192: dict(key="𣆪", py="hòu", xiang="倒亯", jie="反", tong="（後世併入厚）",
+          note="高者向上取勢，厚者向下取積；厚道不在人前顯高，在人後積德", concl="𣆪者，非厚之謂，乃反亯之厚"),
+193: dict(key="畗", py="fú", xiang="高省疊層", jie="滿", tong="富 · 福",
+          note="不高而厚只成堆，高而不厚只成片；高而且厚，才算滿", concl="畗者，非滿之謂，乃高厚之滿"),
+194: dict(key="㐭", py="lǐn", xiang="屋中有戶牖", jie="振", tong="嗇 · 亶",
+          note="不設門窗則入而不取、藏而不省；藏而不記，等於棄", concl="㐭者，非倉之謂，乃振入之穀"),
+195: dict(key="嗇", py="sè", xiang="來入於㐭", jie="愛", tong="牆",
+          note="吝不是小氣，是知道來之不易；未曾耕過的人難懂此字", concl="嗇者，非吝之謂，乃愛其所入"),
+196: dict(key="來", py="lái", xiang="一莖二穗", jie="天所來", tong="麥",
+          note="「來」這個動詞是從一粒麥借來的：往主動，來被動", concl="來者，非行之謂，乃天所來"),
+197: dict(key="麥", py="mài", xiang="穗上足下", jie="芒", tong="麰 · 麪 · 麩",
+          note="無芒者為草，有芒者為谷；上來下夊，天與人各居一半", concl="麥者，非穀之謂，乃來而有芒"),
+198: dict(key="夊", py="suī", xiang="兩脛下垂", jie="曳", tong="复 · 夌 · 夔",
+          note="慢不是無力，是有物牽之；往復之行，本就帶着舊路的重量", concl="夊者，非遲之謂，乃曳而後行"),
+199: dict(key="舛", py="chuǎn", xiang="二脛相背", jie="背", tong="舞 · 桀 · 韋",
+          note="相背仍在同一席上；舞者之步兩足常相反，正因相反才成節奏", concl="舛者，非背之謂，乃相背而相成"),
 })
 
 
