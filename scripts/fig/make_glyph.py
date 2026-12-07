@@ -39,6 +39,11 @@ def build():
     build_xue()
     build_guai()
     build_mo()
+    build_pan2()
+    build_you2()
+    build_piao()
+    build_can2()
+    build_zhuan()
 
 
 def build_kuo():
@@ -259,6 +264,83 @@ def build_mo():
     im = im.resize((S, S), Image.LANCZOS)
     im.save(os.path.join(OUT, "mo.png"), optimize=True)
     print("glyph mo.png saved")
+
+
+def build_pan2():
+    """𠦒：箕属——上口开，腹浅，下二足，前出舌。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(52 * k, 156 * k), (300 * k, 156 * k)], fill=INK, width=int(12 * k))
+    stroke(d, bezpts((52, 156), (60, 236), (110, 288)), 11, 9, k)
+    stroke(d, bezpts((300, 156), (296, 236), (250, 288)), 11, 9, k)
+    d.line([(110 * k, 288 * k), (250 * k, 288 * k)], fill=INK, width=int(10 * k))
+    d.line([(300 * k, 156 * k), (356 * k, 178 * k)], fill=INK, width=int(9 * k))
+    d.line([(128 * k, 288 * k), (122 * k, 350 * k)], fill=INK, width=int(9 * k))
+    d.line([(232 * k, 288 * k), (238 * k, 350 * k)], fill=INK, width=int(9 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "pan2.png"), optimize=True)
+    print("glyph pan2.png saved")
+
+
+def build_you2():
+    """𢆶：微也——两笔回曲相并。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    stroke(d, bezpts((150, 74), (74, 170), (150, 250)) + bezpts((150, 250), (226, 320), (150, 386)),
+           12, 6, k)
+    stroke(d, bezpts((252, 74), (176, 170), (252, 250)) + bezpts((252, 250), (328, 320), (252, 386)),
+           12, 6, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "you2.png"), optimize=True)
+    print("glyph you2.png saved")
+
+
+def build_piao():
+    """𠬪：上下相付——上手张而下垂，下手承而上接。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    hand(d, 200, 96, 1.0, 1, k)          # 上手（腕在下，指上出）→ 旋作下垂之感，取张势
+    d.line([(200 * k, 128 * k), (200 * k, 236 * k)], fill=INK, width=int(8 * k))
+    hand(d, 200, 386, 1.05, 1, k)        # 下手承之
+    d.line([(130 * k, 250 * k), (270 * k, 250 * k)], fill=INK, width=int(11 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "piao.png"), optimize=True)
+    print("glyph piao.png saved")
+
+
+def build_can2():
+    """𣦼：残穿——残骨有缺，手自缺处穿出。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    d.line([(70 * k, 120 * k), (250 * k, 120 * k)], fill=INK, width=int(11 * k))
+    d.line([(70 * k, 120 * k), (70 * k, 290 * k)], fill=INK, width=int(11 * k))
+    d.line([(70 * k, 290 * k), (250 * k, 290 * k)], fill=INK, width=int(11 * k))
+    d.line([(250 * k, 120 * k), (250 * k, 180 * k)], fill=INK, width=int(11 * k))
+    d.line([(250 * k, 240 * k), (250 * k, 290 * k)], fill=INK, width=int(11 * k))
+    hand(d, 300, 240, 0.9, -1, k)
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "can2.png"), optimize=True)
+    print("glyph can2.png saved")
+
+
+def build_zhuan():
+    """叀：小谨——草叶二三道，细丝自草根出而只露其端。"""
+    im = Image.new("RGBA", (S4, S4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    k = S4 / 400.0
+    stroke(d, bezpts((196, 380), (150, 300), (110, 210)), 12, 5, k)
+    stroke(d, bezpts((204, 380), (250, 300), (292, 210)), 12, 5, k)
+    stroke(d, bezpts((200, 380), (200, 300), (200, 236)), 10, 5, k)
+    d.line([(96 * k, 140 * k), (168 * k, 140 * k)], fill=INK, width=int(10 * k))
+    stroke(d, bezpts((168, 140), (200, 168), (232, 140)), 9, 7, k)
+    d.line([(232 * k, 140 * k), (304 * k, 140 * k)], fill=INK, width=int(10 * k))
+    im = im.resize((S, S), Image.LANCZOS)
+    im.save(os.path.join(OUT, "zhuan.png"), optimize=True)
+    print("glyph zhuan.png saved")
 
 
 if __name__ == "__main__":

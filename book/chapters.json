@@ -1,7 +1,7 @@
 {
  "version": "0.1.0",
  "total_pian": 4,
- "count": 114,
+ "count": 131,
  "chapters": [
   {
    "no": 1,
@@ -914,6 +914,142 @@
    "pian": 4,
    "title": "羊",
    "file": "k/114.md"
+  },
+  {
+   "no": 115,
+   "key": "羴",
+   "py": "shān",
+   "pian": 4,
+   "title": "羴",
+   "file": "k/115.md"
+  },
+  {
+   "no": 116,
+   "key": "瞿",
+   "py": "jù",
+   "pian": 4,
+   "title": "瞿",
+   "file": "k/116.md"
+  },
+  {
+   "no": 117,
+   "key": "雔",
+   "py": "chóu",
+   "pian": 4,
+   "title": "雔",
+   "file": "k/117.md"
+  },
+  {
+   "no": 118,
+   "key": "雥",
+   "py": "zá",
+   "pian": 4,
+   "title": "雥",
+   "file": "k/118.md"
+  },
+  {
+   "no": 119,
+   "key": "鳥",
+   "py": "niǎo",
+   "pian": 4,
+   "title": "鳥",
+   "file": "k/119.md"
+  },
+  {
+   "no": 120,
+   "key": "烏",
+   "py": "wū",
+   "pian": 4,
+   "title": "烏",
+   "file": "k/120.md"
+  },
+  {
+   "no": 121,
+   "key": "𠦒",
+   "py": "pān",
+   "pian": 4,
+   "title": "𠦒",
+   "file": "k/121.md"
+  },
+  {
+   "no": 122,
+   "key": "冓",
+   "py": "gòu",
+   "pian": 4,
+   "title": "冓",
+   "file": "k/122.md"
+  },
+  {
+   "no": 123,
+   "key": "幺",
+   "py": "yāo",
+   "pian": 4,
+   "title": "幺",
+   "file": "k/123.md"
+  },
+  {
+   "no": 124,
+   "key": "𢆶",
+   "py": "yōu",
+   "pian": 4,
+   "title": "𢆶",
+   "file": "k/124.md"
+  },
+  {
+   "no": 125,
+   "key": "叀",
+   "py": "zhuān",
+   "pian": 4,
+   "title": "叀",
+   "file": "k/125.md"
+  },
+  {
+   "no": 126,
+   "key": "玄",
+   "py": "xuán",
+   "pian": 4,
+   "title": "玄",
+   "file": "k/126.md"
+  },
+  {
+   "no": 127,
+   "key": "予",
+   "py": "yǔ",
+   "pian": 4,
+   "title": "予",
+   "file": "k/127.md"
+  },
+  {
+   "no": 128,
+   "key": "放",
+   "py": "fàng",
+   "pian": 4,
+   "title": "放",
+   "file": "k/128.md"
+  },
+  {
+   "no": 129,
+   "key": "𠬪",
+   "py": "piǎo",
+   "pian": 4,
+   "title": "𠬪",
+   "file": "k/129.md"
+  },
+  {
+   "no": 130,
+   "key": "𣦼",
+   "py": "cán",
+   "pian": 4,
+   "title": "𣦼",
+   "file": "k/130.md"
+  },
+  {
+   "no": 131,
+   "key": "歹",
+   "py": "è",
+   "pian": 4,
+   "title": "歹",
+   "file": "k/131.md"
   }
  ]
 }

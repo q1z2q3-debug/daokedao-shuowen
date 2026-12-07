@@ -1422,6 +1422,135 @@ def s114(im):
     caption(im, ["祥也"])
 
 
+def s115(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for i, cx in enumerate((312, 380, 448)):
+        h = 250 - i * 14
+        ink(d, bez((cx, h + 46), (cx - 26, h + 6), (cx - 46, h - 30)), w=2.6, head=False)
+        ink(d, bez((cx, h + 46), (cx + 26, h + 6), (cx + 46, h - 30)), w=2.6, head=False)
+    caption(im, ["羊臭也"])
+
+
+def s116(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    bird(d, 396, 194, 1.24)
+    eye(d, 380, 274, 76, 30, pupils=(-7, 7))
+    caption(im, ["鷹隼之視"])
+
+
+def s117(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    bird(d, 330, 236, 1.0)
+    bird(d, 448, 246, 1.0)
+    caption(im, ["雙鳥也"])
+
+
+def s118(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    bird(d, 306, 228, 0.86)
+    bird(d, 390, 252, 0.9)
+    bird(d, 470, 226, 0.86)
+    caption(im, ["羣鳥也"])
+
+
+def s119(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    bird(d, 384, 214, 1.4)
+    ell(d, 384 + 34 * 1.4, 214 - 18 * 1.4, 5, 5, w=1.8, n=10)
+    ink(d, [(384 - 40, 214), (384 - 74, 224), (384 - 92, 244)], w=2.4, alpha=200, head=False)
+    caption(im, ["長尾禽總名"])
+
+
+def s120(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    bird(d, 384, 216, 1.4)
+    caption(im, ["孝鳥也"])
+
+
+def s121(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(322, 200), (438, 200)], w=2.6, head=False)
+    ink(d, [(322, 200), (338, 258), (404, 258), (438, 200)], w=2.6, head=False)
+    ink(d, [(438, 200), (458, 214)], w=2.2, head=False)
+    ink(d, [(356, 258), (352, 282)], w=2.2, head=False)
+    ink(d, [(404, 258), (408, 282)], w=2.2, head=False)
+    caption(im, ["箕屬"])
+
+
+def s122(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 182), (340, 274)], w=3.0, head=False)
+    ink(d, [(306, 226), (458, 226)], w=3.0, head=False)
+    ink(d, [(362, 262), (416, 190)], w=2.4, alpha=200, head=False)
+    caption(im, ["交積材也"])
+
+
+def s123(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((392, 180), (338, 244), (396, 288)), w=3.0, head=False)
+    caption(im, ["小也"])
+
+
+def s124(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((352, 184), (314, 240), (354, 286)), w=2.6, head=False)
+    ink(d, bez((416, 184), (378, 240), (418, 286)), w=2.6, head=False)
+    caption(im, ["微也"])
+
+
+def s125(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx in (330, 380, 430):
+        ink(d, bez((cx, 286), (cx - 22, 244), (cx - 34, 200)), w=2.4, alpha=200, head=False)
+    ink(d, bez((380, 286), (392, 262), (380, 236)), w=2.0, head=False)
+    caption(im, ["小謹也"])
+
+
+def s126(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(338, 190), (422, 190)], w=2.8, head=False)
+    ink(d, bez((416, 196), (452, 240), (398, 284)), w=3.0, head=False)
+    caption(im, ["幽遠也"])
+
+
+def s127(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand3(d, 330, 268, 1, 0.92)
+    _hand3(d, 434, 268, -1, 0.92)
+    ink(d, [(374, 228), (398, 228)], w=2.2, head=False)
+    caption(im, ["推予也"])
+
+
+def s128(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(344, 214), (406, 214), (406, 262), (344, 262), (344, 214)], w=2.6, head=False)
+    ink(d, [(452, 176), (424, 250)], w=2.8, head=False)
+    caption(im, ["逐也"])
+
+
+def s129(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    _hand_down(d, 380, 168, 0.95, 1, spread=10)
+    _hand3(d, 380, 276, 1, 0.92)
+    ink(d, [(358, 232), (402, 232)], w=2.2, head=False)
+    caption(im, ["上下相付"])
+
+
+def s130(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 196), (336, 272), (392, 272)], w=2.8, head=False)
+    ink(d, [(336, 196), (392, 196), (392, 226)], w=2.2, alpha=190, head=False)
+    _hand3(d, 410, 272, -1, 0.9)
+    caption(im, ["殘穿也"])
+
+
+def s131(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(356, 192), (356, 268), (420, 268)], w=3.0, head=False)
+    ink(d, [(356, 192), (400, 192)], w=2.4, alpha=200, head=False)
+    caption(im, ["列骨之殘"])
+
+
 SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           7: s007, 8: s008, 9: s009, 10: s010, 11: s011, 12: s012, 13: s013, 14: s014,
           15: s015, 16: s016,
@@ -1440,8 +1569,11 @@ SCENES = {1: s001, 2: s002, 3: s003, 4: s004, 5: s005, 6: s006,
           65: s065, 66: s066, 67: s067, 68: s068,
           69: s069, 70: s070, 71: s071, 72: s072,
           73: s073, 74: s074, 75: s075, 76: s076,
-          77: s077, 78: s078, 79: s079, 80: s080, 81: s081, 82: s082, 83: s083, 84: s084, 85: s085, 86: s086, 87: s087, 88: s088, 89: s089, 90: s090, 91: s091, 92: s092, 93: s093, 94: s094, 95: s095, 96: s096, 97: s097, 98: s098, 99: s099, 100: s100, 101: s101, 102: s102, 103: s103, 104: s104, 105: s105, 106: s106, 107: s107, 108: s108, 109: s109, 110: s110, 111: s111, 112: s112, 113: s113, 114: s114}
-GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png"}
+          77: s077, 78: s078, 79: s079, 80: s080, 81: s081, 82: s082, 83: s083, 84: s084, 85: s085, 86: s086, 87: s087, 88: s088, 89: s089, 90: s090, 91: s091, 92: s092, 93: s093, 94: s094, 95: s095, 96: s096, 97: s097, 98: s098, 99: s099, 100: s100, 101: s101, 102: s102, 103: s103, 104: s104, 105: s105, 106: s106, 107: s107, 108: s108, 109: s109, 110: s110, 111: s111, 112: s112, 113: s113, 114: s114, 115: s115, 116: s116, 117: s117, 118: s118, 119: s119, 120: s120,
+          121: s121, 122: s122, 123: s123, 124: s124, 125: s125, 126: s126, 127: s127,
+          128: s128, 129: s129, 130: s130, 131: s131}
+GLYPH_IMG = {"𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
+              "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png"}
 CN = "〇一二三四五六七八九"
 
 
@@ -1810,6 +1942,44 @@ FIG2.update({
           note="盲是無所見，眇是見不全，𥄕是見而無力", concl="𥄕者，非盲之謂，乃目少精之謂"),
 114: dict(key="羊", py="yáng", xiang="頭角足尾", jie="祥", tong="羔 · 美 · 善 · 群",
           note="美與善皆從羊：字的來歷，常在生活之下", concl="羊者，非畜之謂，乃祥之謂"),
+})
+
+
+FIG2.update({
+115: dict(key="羴", py="shān", xiang="三羊之角成陣", jie="聚", tong="羼",
+          note="一羊在野無羴，三羊同欄而氣不可掩", concl="羴者，非臭之謂，乃三羊相聚之氣"),
+116: dict(key="瞿", py="jù", xiang="隹下二目各張", jie="遽視", tong="矍",
+          note="一目之視有限，兩目各視則四面俱到；極視生驚", concl="瞿者，非視之謂，乃視而遽之謂"),
+117: dict(key="雔", py="chóu", xiang="二鳥並立", jie="耦", tong="讎",
+          note="勢均者，和則成侶，爭則成仇——同構而兩質", concl="雔者，非二鳥之謂，乃兩鳥相耦之謂"),
+118: dict(key="雥", py="zá", xiang="三鳥成陣", jie="群", tong="集",
+          note="耦講關係，群講秩序；集者，眾至而有歸處", concl="雥者，非多鳥之謂，乃群而有序之謂"),
+119: dict(key="鳥", py="niǎo", xiang="長尾全形", jie="長尾", tong="鳳 · 鶴 · 鳴",
+          note="界粗而用廣：只取尾之長短，餘處留與後人細分", concl="鳥者，非禽之謂，乃以其形總之"),
+120: dict(key="烏", py="wū", xiang="鳥而少一目", jie="黑", tong="焉 · 舄",
+          note="目與羽一色，故省目；看不見不等於沒有", concl="烏者，非黑之謂，乃取其助氣"),
+121: dict(key="𠦒", py="pān", xiang="箕形有舌", jie="棄", tong="（形近箕，義通棄）",
+          note="箕能揚谷亦能棄穢：棄不是丟，是分而後舍", concl="𠦒者，非箕之謂，乃推而棄之"),
+122: dict(key="冓", py="gòu", xiang="二材對交", jie="構", tong="遘 · 媾 · 構",
+          note="並置者各存其形，合作者各讓一分；交者受力", concl="冓者，非交之謂，乃材相構之謂"),
+123: dict(key="幺", py="yāo", xiang="一筆回曲", jie="初生", tong="幼 · 幽 · 幾",
+          note="回曲者留生長之餘地；動之微，常自最細處起", concl="幺者，非小之謂，乃始生之謂"),
+124: dict(key="𢆶", py="yōu", xiang="二幺相並", jie="微", tong="幽 · 幾",
+          note="微非量，是可見度；察微者不修目，先修其光", concl="𢆶者，非微之謂，乃微而又微"),
+125: dict(key="叀", py="zhuān", xiang="絲藏草間", jie="謹", tong="專 · 惠",
+          note="謹是收小自己，不是做小事；收其九而露其一", concl="叀者，非專之謂，乃小謹之謂"),
+126: dict(key="玄", py="xuán", xiang="覆而下曲", jie="幽", tong="茲 · 率",
+          note="純黑者死，帶赤者活；深與暗不同，深者有所藏", concl="玄者，非黑之謂，乃黑而有赤"),
+127: dict(key="予", py="yǔ", xiang="兩手相推", jie="推", tong="舒 · 序",
+          note="與不是給，是推到對方面前；一推一承，與乃完整", concl="予者，非與之謂，乃推而與之"),
+128: dict(key="放", py="fàng", xiang="杖指一方", jie="逐", tong="敖 · 斁",
+          note="放必有方向；無所往而縱之，不名為放，名為失", concl="放者，非逐之謂，乃逐而去之"),
+129: dict(key="𠬪", py="piǎo", xiang="上下二手相付", jie="付", tong="爰 · 受",
+          note="落不是失，是交接；崩壞多在下者之不承", concl="𠬪者，非落之謂，乃上下相付之謂"),
+130: dict(key="𣦼", py="cán", xiang="殘骨有缺而手穿", jie="穿", tong="叡",
+          note="通是把隔斷打通；破壞留缺口，洞穿有彼端", concl="𣦼者，非殘之謂，乃殘而穿之"),
+131: dict(key="歹", py="è", xiang="半冎之骨", jie="殘", tong="死 · 殂 · 殤 · 殯",
+          note="死是「餘下」的狀態，不是「離去」的動作", concl="歹者，非死之謂，乃骨之殘"),
 })
 
 
