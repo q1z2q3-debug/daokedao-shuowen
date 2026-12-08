@@ -218,7 +218,9 @@ def main():
                  '已落 %d 部 · 尚待 %d 部（总五百四十部）</p><hr>%s'
                  % (540 - len(pend), len(pend), lst))
     else:
-        dbody = '<h1>全部落齐</h1><p style="text-align:center;color:#7C6D5C">弟一篇十四部已全部落盘</p>'
+        dbody = ('<h1>全部落齐</h1><p style="text-align:center;color:#7C6D5C">五百四十部已全部落盘 · 始一终亥</p>'
+                 '<p style="text-align:center;color:#7C6D5C;font-size:13px">亥而生子，复从一起</p>')
+
     open(os.path.join(DOCS, "daihu.html"), "w", encoding="utf-8").write(
         SHELL.format(title="待补 · 说文解字", desc="待补之课", canonical=SITE + "/daihu.html",
                      css=CSS, body=dbody, foot="润泽说 道可道之说文解字 · v" + VER))

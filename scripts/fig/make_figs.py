@@ -5592,6 +5592,191 @@ def s522(im):
     caption(im, ["辠之兩辠也 从二辛"])
 
 
+def s523(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 象人褢任：侧人腹前抱持，下承胫
+    ink(d, [(336, 320), (344, 250), (378, 226)], w=1.9, alpha=176, head=False)
+    ink(d, bez((378, 226), (404, 254), (398, 318)), w=1.8, alpha=170, head=False)
+    ell(d, 372, 216, 14, 12, w=1.6, alpha=166)
+    ell(d, 372, 288, 15, 14, w=1.5, alpha=160)
+    ink(d, [(350, 268), (372, 288)], w=1.4, alpha=152, head=False)
+    ink(d, [(392, 272), (372, 288)], w=1.4, alpha=152, head=False)
+    ink(d, [(340, 320), (340, 338)], w=1.5, alpha=150, head=False)
+    ink(d, [(398, 318), (398, 338)], w=1.5, alpha=150, head=False)
+    caption(im, ["位北方也 陰極陽生 象人褢任之形 壬承辛 象人脛"])
+
+def s524(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 384, 292, 20, 16, w=1.7, alpha=170)
+    for sx, sy, ex, ey in ((330, 226, 366, 282), (438, 226, 402, 282), (330, 320, 366, 302), (438, 320, 402, 302)):
+        ink(d, bez((sx, sy), ((sx + ex) / 2 + (6 if sx < 384 else -6), (sy + ey) / 2), (ex, ey)), w=1.6, alpha=160, head=False)
+    ink(d, [(318, 334), (450, 334)], w=1.4, alpha=146, head=False)
+    caption(im, ["冬時水土平 可揆度也 象水從四方流入地中之形 癸承壬 象人足"])
+
+def s525(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 384, 240, 22, 20, w=1.8, alpha=174)
+    ink(d, bez((384, 262), (376, 296), (364, 316)), w=1.6, alpha=160, head=False)
+    ink(d, [(364, 232), (338, 214)], w=1.6, alpha=162, head=False)
+    ink(d, [(404, 232), (430, 214)], w=1.6, alpha=162, head=False)
+    ink(d, [(300, 330), (468, 330)], w=1.4, alpha=146, head=False)
+    caption(im, ["十一月 陽气動 萬物滋 人以為偁 象形"])
+
+def s526(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ell(d, 384, 248, 19, 17, w=1.8, alpha=174)
+    ink(d, bez((384, 266), (378, 300), (396, 320)), w=1.7, alpha=166, head=False)
+    ink(d, [(300, 330), (468, 330)], w=1.4, alpha=146, head=False)
+    caption(im, ["尦也 从子無臂 象形"])
+
+def s527(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx in (318, 384, 450):
+        ell(d, cx, 262, 15, 14, w=1.6, alpha=168)
+        ink(d, bez((cx, 276), (cx - 6, 300), (cx - 2, 318)), w=1.4, alpha=156, head=False)
+        ink(d, [(cx - 14, 254), (cx - 26, 244)], w=1.3, alpha=152, head=False)
+        ink(d, [(cx + 14, 254), (cx + 26, 244)], w=1.3, alpha=152, head=False)
+    ink(d, [(286, 330), (482, 330)], w=1.4, alpha=144, head=False)
+    caption(im, ["謹也 从三子"])
+
+def s528(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 到子：倒子，头朝下
+    ell(d, 384, 310, 20, 18, w=1.8, alpha=174)
+    ink(d, bez((384, 292), (378, 262), (390, 240)), w=1.7, alpha=166, head=False)
+    ink(d, [(352, 248), (366, 232)], w=1.5, alpha=158, head=False)
+    ink(d, [(416, 248), (402, 232)], w=1.5, alpha=158, head=False)
+    caption(im, ["不順忽出也 从到子 易曰突如其來如"])
+
+def s529(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 象手之形
+    ink(d, [(360, 316), (408, 316)], w=1.8, alpha=174, head=False)
+    ink(d, [(360, 316), (354, 286)], w=1.6, alpha=162, head=False)
+    for i, dx in enumerate((-14, 0, 14)):
+        ink(d, [(384 + dx, 316), (374 + dx, 268 + i * 4)], w=1.5, alpha=158, head=False)
+    ink(d, [(408, 316), (424, 292)], w=1.5, alpha=156, head=False)
+    ink(d, [(330, 332), (440, 332)], w=1.4, alpha=146, head=False)
+    caption(im, ["紐也 十二月 萬物動 用事 象手之形"])
+
+def s530(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 宀不达：屋覆其上，阳气在下欲上出
+    ink(d, [(324, 250), (384, 220)], w=1.9, alpha=176, head=False)
+    ink(d, [(384, 220), (444, 250)], w=1.9, alpha=176, head=False)
+    ink(d, [(324, 250), (324, 272)], w=1.5, alpha=156, head=False)
+    ink(d, [(444, 250), (444, 272)], w=1.5, alpha=156, head=False)
+    for dx, a in ((-26, 172), (0, 176), (26, 168)):
+        ink(d, bez((384 + dx, 318), (378 + dx, 288), (394 + dx, 268)), w=1.6, alpha=a, head=False)
+    ink(d, [(320, 326), (448, 326)], w=1.4, alpha=146, head=False)
+    caption(im, ["髕也 正月 陽气動 去黃泉 欲上出 陰尚彊 象宀不達"])
+
+def s531(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 象开门之形
+    ink(d, [(340, 232), (340, 322)], w=1.8, alpha=174, head=False)
+    ink(d, [(428, 232), (428, 322)], w=1.8, alpha=174, head=False)
+    ink(d, [(340, 232), (358, 246)], w=1.5, alpha=158, head=False)
+    ink(d, [(340, 322), (358, 308)], w=1.5, alpha=158, head=False)
+    ink(d, [(428, 232), (410, 246)], w=1.5, alpha=158, head=False)
+    ink(d, [(428, 322), (410, 308)], w=1.5, alpha=158, head=False)
+    ink(d, [(330, 330), (438, 330)], w=1.4, alpha=146, head=False)
+    caption(im, ["冒也 二月 萬物冒地而出 象開門之形 故二月為天門"])
+
+def s532(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(316, 320), (452, 320)], w=1.5, alpha=150, head=False)
+    ink(d, [(384, 320), (384, 250)], w=1.7, alpha=164, head=False)
+    for dx, dy in ((-26, 256), (0, 240), (26, 256)):
+        ink(d, bez((384, 300), (384 + dx, 300 + dy - 300 + 30), (384 + dx * 1.4, 300 + dy - 300)), w=1.5, alpha=156, head=False)
+    ink(d, [(368, 282), (384, 268)], w=1.4, alpha=152, head=False)
+    ink(d, [(400, 282), (384, 268)], w=1.4, alpha=152, head=False)
+    caption(im, ["震也 三月 陽气動 靁電振 民農時也 从乙匕象芒達"])
+
+def s533(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((344, 246), (336, 300), (384, 318)), w=1.8, alpha=172, head=False)
+    ink(d, bez((384, 318), (428, 306), (424, 262)), w=1.8, alpha=168, head=False)
+    ink(d, bez((424, 262), (400, 244), (372, 250)), w=1.6, alpha=160, head=False)
+    ink(d, [(372, 250), (356, 262)], w=1.4, alpha=152, head=False)
+    ell(d, 366, 256, 4, 4, w=1.3, alpha=150)
+    caption(im, ["巳也 四月 陽气巳出 陰气巳藏 萬物見 成文章 故巳為它 象形"])
+
+def s534(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 246), (432, 246)], w=1.8, alpha=172, head=False)
+    ink(d, [(384, 232), (384, 322)], w=1.9, alpha=176, head=False)
+    ink(d, [(356, 256), (412, 302)], w=1.5, alpha=158, head=False)
+    ink(d, [(412, 256), (356, 302)], w=1.5, alpha=158, head=False)
+    caption(im, ["啎也 五月 陰气啎逆陽 冒地而出 象形"])
+
+def s535(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 320), (384, 226)], w=1.8, alpha=172, head=False)
+    ink(d, [(384, 226), (356, 246)], w=1.6, alpha=162, head=False)
+    ink(d, [(384, 226), (412, 246)], w=1.6, alpha=162, head=False)
+    ink(d, [(384, 262), (350, 282)], w=1.6, alpha=162, head=False)
+    ink(d, [(384, 262), (418, 282)], w=1.6, alpha=162, head=False)
+    ink(d, [(384, 292), (352, 310)], w=1.5, alpha=156, head=False)
+    ink(d, [(384, 292), (416, 310)], w=1.5, alpha=156, head=False)
+    ink(d, [(318, 328), (450, 328)], w=1.4, alpha=146, head=False)
+    caption(im, ["味也 六月 滋味也 五行 木老於未 象木重枝葉也"])
+
+def s536(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 232), (384, 320)], w=1.9, alpha=176, head=False)
+    ink(d, [(352, 252), (416, 252)], w=1.6, alpha=162, head=False)
+    ink(d, [(346, 252), (346, 286)], w=1.5, alpha=156, head=False)
+    ink(d, [(422, 252), (422, 286)], w=1.5, alpha=156, head=False)
+    ink(d, [(346, 286), (422, 286)], w=1.5, alpha=156, head=False)
+    ink(d, [(368, 286), (360, 310)], w=1.4, alpha=150, head=False)
+    ink(d, [(400, 286), (408, 310)], w=1.4, alpha=150, head=False)
+    caption(im, ["神也 七月 陰气成 體自申束 从臼 自持也"])
+
+def s537(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 240), (416, 240)], w=1.7, alpha=170, head=False)
+    ink(d, [(364, 240), (364, 256)], w=1.4, alpha=154, head=False)
+    ink(d, [(404, 240), (404, 256)], w=1.4, alpha=154, head=False)
+    ink(d, bez((364, 256), (352, 300), (384, 320)), w=1.7, alpha=166, head=False)
+    ink(d, bez((404, 256), (416, 300), (384, 320)), w=1.7, alpha=166, head=False)
+    ink(d, [(368, 284), (400, 284)], w=1.3, alpha=148, head=False)
+    caption(im, ["就也 八月 黍成 可為酌酒 象古文酉之形"])
+
+def s538(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(352, 236), (416, 236)], w=1.7, alpha=170, head=False)
+    for dx in (-22, 0, 22):
+        ell(d, 384 + dx, 224, 6, 4, w=1.4, alpha=156)
+    ink(d, bez((364, 252), (350, 300), (384, 322)), w=1.7, alpha=166, head=False)
+    ink(d, bez((404, 252), (418, 300), (384, 322)), w=1.7, alpha=166, head=False)
+    ink(d, [(364, 252), (404, 252)], w=1.5, alpha=158, head=False)
+    caption(im, ["繹酒也 从酉 水半見於上 禮有大酋 掌酒官也"])
+
+def s539(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(356, 244), (412, 300)], w=1.7, alpha=168, head=False)
+    ink(d, [(412, 244), (356, 300)], w=1.7, alpha=168, head=False)
+    ink(d, [(384, 232), (384, 318)], w=1.6, alpha=160, head=False)
+    ink(d, bez((340, 270), (384, 258), (428, 270)), w=1.5, alpha=152, head=False)
+    ink(d, [(364, 300), (404, 300)], w=1.5, alpha=154, head=False)
+    caption(im, ["滅也 九月 陽气微 萬物畢成 陽下入地也 从戊含一"])
+
+def s540(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 226), (432, 226)], w=1.7, alpha=168, head=False)
+    ink(d, [(344, 248), (424, 248)], w=1.6, alpha=162, head=False)
+    # 一人男，一人女
+    for cx, s in ((348, 1.0), (420, 0.88)):
+        ell(d, cx, 276, int(12 * s), int(11 * s), w=1.5, alpha=158)
+        ink(d, [(cx, 288), (cx, 314)], w=1.5, alpha=154, head=False)
+        ink(d, [(cx, 296), (cx - 12 * s, 306)], w=1.3, alpha=148, head=False)
+        ink(d, [(cx, 296), (cx + 12 * s, 306)], w=1.3, alpha=148, head=False)
+    ink(d, bez((384, 318), (398, 326), (416, 318)), w=1.5, alpha=152, head=False)
+    capcaption = 0
+    caption(im, ["荄也 十月 微陽起 接盛陰 从二 一人男 一人女 象褢子咳咳之形"])
+
+
 SCENES = {
 
 
@@ -5683,7 +5868,10 @@ SCENES = {
           501: s501, 502: s502, 503: s503, 504: s504, 505: s505,
           506: s506, 507: s507, 508: s508, 509: s509, 510: s510, 511: s511,
           512: s512, 513: s513, 514: s514, 515: s515, 516: s516, 517: s517,
-          518: s518, 519: s519, 520: s520, 521: s521, 522: s522}
+          518: s518, 519: s519, 520: s520, 521: s521, 522: s522,
+          523: s523, 524: s524, 525: s525, 526: s526, 527: s527, 528: s528,
+          529: s529, 530: s530, 531: s531, 532: s532, 533: s533, 534: s534,
+          535: s535, 536: s536, 537: s537, 538: s538, 539: s539, 540: s540}
 GLYPH_IMG = {"𨺅": "fu5.png","䖵": "kun2.png","𩔞": "yi5.png", "𡐦": "duo2.png", "𠄒": "chui3.png","𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
@@ -6983,6 +7171,45 @@ FIG2.update({
           note="秋时物成而孰；金刚，味辛；从一从䇂，䇂者罪也；辛承庚，象人股——以「罪」为辛之形", concl="辛者，非味之謂，乃辠"),
 522: dict(key="辡", py="biǎn", xiang="二辛并列", jie="訟", tong="（部屬二）",
           note="罪人相与讼也，从二辛：二辛相对，是二人对讼之形——今「辩」「辨」皆从此，讼而后有辩", concl="辡者，非二辛之謂，乃辠人相與訟"),
+})
+
+FIG2.update({
+523: dict(key="壬", py="rén", xiang="褢任之形", jie="陰極陽生", tong="（部屬一）",
+          note="位北方也，阴极阳生；象人褢任之形（褢任即怀妊）；壬承辛，象人胫——胫者任体，负一身之重", concl="壬者，非任之謂，乃褢任之形"),
+524: dict(key="癸", py="guǐ", xiang="四方流入地中", jie="揆度", tong="（部屬一）",
+          note="冬时水土平，可揆度也；象水从四方流入地中之形；癸承壬，象人足——十干象身至此而足，一具人形完", concl="癸者，非水之謂，乃可揆度"),
+525: dict(key="子", py="zǐ", xiang="萬物滋", jie="滋", tong="（部屬二：孨）",
+          note="十一月，阳气动，万物滋，人以为偁；象形——子为孳生之象，其形画一婴儿：首大、二臂上举", concl="子者，非兒之謂，乃萬物之滋"),
+526: dict(key="了", py="liǎo", xiang="無臂之子", jie="尦", tong="（部屬一）",
+          note="尦也；从子无臂，象形——尦者曲胫也：子而无臂，其体一曲，是「了结」之了", concl="了者，非終之謂，乃尦"),
+527: dict(key="孨", py="zhuǎn", xiang="三子并列", jie="謹", tong="（部屬一）",
+          note="谨也，从三子：三子相并，是「谨」——众子相处，须谨。此部仅一，其设专为「孨」族", concl="孨者，非多之謂，乃謹"),
+528: dict(key="𠫓", py="tū", xiang="到子", jie="不順忽出", tong="（部屬一）",
+          note="不顺忽出也，从到子（到即倒）；《易》曰「突如其来如」——不孝之子突出，不容于内，故其形倒", concl="𠫓者，非倒之謂，乃不順忽出"),
+529: dict(key="丑", py="chǒu", xiang="手之形", jie="紐", tong="（部屬一）",
+          note="纽也，十二月，万物动，用事；象手之形；时加丑，亦举手时也——十二月农事将起，举手待作", concl="丑者，非醜之謂，乃紐"),
+530: dict(key="寅", py="yín", xiang="宀不達", jie="髕", tong="（部屬一）",
+          note="髕也（段注谓「髕」为「濥」之误，当作水行地中濥濥）；正月阳气动，去黄泉欲上出，阴尚强，如宀覆其上而不达", concl="寅者，非敬之謂，乃陽欲上出"),
+531: dict(key="卯", py="mǎo", xiang="開門之形", jie="冒", tong="（部屬一）",
+          note="冒也，二月，万物冒地而出；象开门之形，故二月为天门——门开而后物出，是「卯」为天之门", concl="卯者，非門之謂，乃冒地而出"),
+532: dict(key="辰", py="chén", xiang="从乙匕象芒達", jie="震", tong="（部屬一）",
+          note="震也，三月，阳气动，雷电振，民农时也，物皆生；从乙、匕，象芒达——芒者草之尖，达者破土", concl="辰者，非時之謂，乃震"),
+533: dict(key="巳", py="sì", xiang="它之形", jie="萬物見", tong="（部屬一）",
+          note="巳也，四月，阳气巳出，阴气巳藏，万物见，成文章；故巳为它，象形——「它」即蛇，蛇出而物见", concl="巳者，非止之謂，乃萬物之見"),
+534: dict(key="午", py="wǔ", xiang="阴啎逆阳", jie="啎", tong="（部屬一）",
+          note="啎也，五月，阴气啎逆阳，冒地而出——啎者相逆：阴不肯退，阳不肯止，二者相抵", concl="午者，非時之謂，乃啎"),
+535: dict(key="未", py="wèi", xiang="木重枝葉", jie="味", tong="（部屬一）",
+          note="味也，六月，滋味也；五行，木老于未；象木重枝叶也——木至六月而老，枝叶重叠，是「味」之时", concl="未者，非未然之謂，乃味"),
+536: dict(key="申", py="shēn", xiang="从臼自持", jie="神", tong="（部屬一）",
+          note="神也，七月，阴气成，体自申束；从臼，自持也——申者伸也，阴气成形而自约束，是「神」之训", concl="申者，非伸之謂，乃神"),
+537: dict(key="酉", py="yǒu", xiang="酒器之形", jie="就", tong="（部屬二：酋）",
+          note="就也，八月，黍成，可为酌酒；象古文酉之形——黍熟则酿，酿成曰就：物之成就，取酒为象", concl="酉者，非酒之謂，乃就"),
+538: dict(key="酋", py="qiú", xiang="酉上水半見", jie="繹酒", tong="（部屬一）",
+          note="绎酒也，从酉，水半见于上；《礼》有大酋，掌酒官也——绎者陈而抽之，酒之精者上浮", concl="酋者，非長之謂，乃繹酒"),
+539: dict(key="戌", py="xū", xiang="从戊含一", jie="滅", tong="（部屬一）",
+          note="灭也，九月，阳气微，万物毕成，阳下入地也；五行，土生于戊，盛于戌；从戊含一——一者阳，入于戊中即「灭」", concl="戌者，非時之謂，乃滅"),
+540: dict(key="亥", py="hài", xiang="二首六身", jie="荄", tong="（部屬一）",
+          note="荄也，十月，微阳起，接盛阴；从二，二为古文上；一人男，一人女，从乙象褢子咳咳之形——《春秋传》曰「亥有二首六身」", concl="亥者，非終之謂，乃荄"),
 })
 
 
