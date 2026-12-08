@@ -1,0 +1,60 @@
+{
+  "slug": "shuowen",
+  "out": "daokedao-shuowen",
+  "package": "com.runze.daokedaoshuowen",
+  "app_name": "道可道之说文解字",
+  "version_code": 1000,
+  "version_name": "0.1.0",
+  "docs": "docs",
+  "entry": "index.html",
+  "copy_files": [
+    "index.html",
+    "intro.html",
+    "mulu.html",
+    "daihu.html"
+  ],
+  "copy_dirs": [
+    [
+      "k",
+      [
+        "_shots",
+        "_history"
+      ]
+    ],
+    [
+      "assets",
+      []
+    ]
+  ],
+  "site_prefixes": [
+    "https://q1z2q3-debug.github.io/daokedao-shuowen/",
+    "https://q1z2q3-debug.github.io/daokedao-shuowen",
+    "/daokedao-shuowen/"
+  ],
+  "bare_index_fix": true,
+  "strip_blocks": [
+    [
+      "<!-- apk-dl:start -->",
+      "<!-- apk-dl:end -->"
+    ]
+  ],
+  "strip_hrefs": [
+    "sitemap.xml"
+  ],
+  "strip_link_regex": [
+    "fonts/css2"
+  ],
+  "font": {
+    "family": "Noto Serif SC",
+    "weights": {
+      "400": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+        2
+      ],
+      "700": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+        2
+      ]
+    }
+  }
+}

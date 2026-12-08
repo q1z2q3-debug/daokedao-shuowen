@@ -1,3 +1,10 @@
 docs/**/_shots/
 __pycache__/
 *.apk
+!docs/dl/*.apk
+dist/apk-*/app/src/main/assets/
+dist/apk-*/build/
+dist/apk-*/app/build/
+dist/apk-*/.gradle/
+dist/apk-*/.debug.keystore
+dist/apk-*/.kotlin/

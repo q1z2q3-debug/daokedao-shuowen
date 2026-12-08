@@ -9,6 +9,7 @@
 - 五百四十部总目：https://q1z2q3-debug.github.io/daokedao-shuowen/mulu.html
 - 第一部：https://q1z2q3-debug.github.io/daokedao-shuowen/k/001.html
 - 仓库：https://github.com/q1z2q3-debug/daokedao-shuowen
+- 安卓版（v0.1.0，44.2 MB，离线可读 · 零权限）：https://q1z2q3-debug.github.io/daokedao-shuowen/dl/daokedao-shuowen-v0.1.0.apk
 
 ## 底本与参证
 

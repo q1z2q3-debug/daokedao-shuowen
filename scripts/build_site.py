@@ -233,12 +233,24 @@ def main():
             '润泽说 · 五百四十部 · 始一终亥 · v%s</div>'
             '<p style="text-align:center;font-size:14px"><a href="intro.html">前言</a> · '
             '<a href="mulu.html">五百四十部总目</a> · <a href="daihu.html">待补</a> · '
-            '已落 <em>%d</em> 课</p><hr><div class="toc">%s</div>') % (VER, built, recent)
+            '已落 <em>%d</em> 课</p>%s<hr><div class="toc">%s</div>') % (VER, built, apk_block(VER), recent)
     open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8").write(
         SHELL.format(title="润泽说 道可道之说文解字", desc="五百四十部逐部读：字形、说解、字群、义理",
                      canonical=SITE + "/", css=CSS, body=body,
                      foot="润泽说 道可道之说文解字 · v%s · CC BY-NC-SA 4.0" % VER))
     print("built %d ke; version %s" % (built, VER))
+
+
+def apk_block(ver):
+    """首页下载块：包在才出块（<!-- apk-dl:start --> 包住，灌 APK 资产时剥除）。"""
+    name = "daokedao-shuowen-v%s.apk" % ver
+    path = os.path.join(DOCS, "dl", name)
+    if not os.path.exists(path):
+        return ""
+    size = "%.1f MB" % (os.path.getsize(path) / 1048576.0)
+    return ('<!-- apk-dl:start --><p style="text-align:center;font-size:14px;margin:10px 0">'
+            '安卓版：<a href="dl/%s">下载 APK（%s，离线可读 · 零权限）</a></p><!-- apk-dl:end -->'
+            % (name, size))
 
 
 if __name__ == "__main__":
