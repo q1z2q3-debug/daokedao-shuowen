@@ -5425,6 +5425,173 @@ def s505(im):
     caption(im, ["綴聯也 象形"])
 
 
+def s506(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 局背之人：侧影，背弓而首俯
+    ink(d, bez((328, 322), (346, 252), (392, 224)), w=1.9, alpha=176, head=False)
+    ink(d, bez((392, 224), (424, 258), (416, 316)), w=1.9, alpha=172, head=False)
+    ell(d, 396, 214, 15, 13, w=1.7, alpha=168)
+    ink(d, [(352, 262), (372, 286)], w=1.4, alpha=156, head=False)
+    ink(d, [(328, 322), (312, 334)], w=1.4, alpha=148, head=False)
+    ink(d, [(416, 316), (432, 330)], w=1.4, alpha=148, head=False)
+    ink(d, [(316, 336), (440, 336)], w=1.4, alpha=144, head=False)
+    caption(im, ["醜也 象人局背之形 賈侍中說以為次弟也"])
+
+def s507(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 240), (432, 240)], w=1.9, alpha=178, head=False)
+    ink(d, [(340, 320), (428, 320)], w=1.9, alpha=176, head=False)
+    ink(d, [(356, 252), (412, 308)], w=1.7, alpha=164, head=False)
+    ink(d, [(412, 252), (356, 308)], w=1.7, alpha=164, head=False)
+    caption(im, ["五行也 从二 陰陽在天地閒交午也"])
+
+def s508(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(384, 232), (356, 274)], w=1.7, alpha=170, head=False)
+    ink(d, [(384, 232), (412, 274)], w=1.7, alpha=170, head=False)
+    ink(d, [(384, 236), (384, 272)], w=1.5, alpha=158, head=False)
+    ink(d, [(360, 288), (384, 320)], w=1.7, alpha=166, head=False)
+    ink(d, [(408, 288), (384, 320)], w=1.7, alpha=166, head=False)
+    caption(im, ["易之數 陰變於六 正於八 从入从八"])
+
+def s509(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(336, 262), (432, 262)], w=1.9, alpha=176, head=False)
+    ink(d, [(384, 262), (378, 320)], w=1.7, alpha=166, head=False)
+    ink(d, [(378, 320), (392, 330)], w=1.5, alpha=156, head=False)
+    caption(im, ["陽之正也 从一 微陰从中衺出也"])
+
+def s510(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((344, 232), (352, 296), (396, 322)), w=1.9, alpha=176, head=False)
+    ink(d, bez((396, 322), (424, 314), (428, 286)), w=1.8, alpha=170, head=False)
+    ink(d, [(428, 286), (414, 258)], w=1.6, alpha=160, head=False)
+    caption(im, ["陽之變也 象其屈曲究盡之形"])
+
+def s511(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 兽足印：掌与四趾
+    ell(d, 384, 296, 26, 20, w=1.8, alpha=174)
+    for dx, dy in ((-30, -14), (-10, -22), (12, -22), (30, -12)):
+        ell(d, 384 + dx, 296 + dy, 7, 7, w=1.5, alpha=160)
+    ink(d, [(300, 336), (466, 336)], w=1.4, alpha=146, head=False)
+    caption(im, ["獸足蹂地也 象形 九聲"])
+
+def s512(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, bez((330, 250), (384, 232), (438, 250)), w=1.8, alpha=172, head=False)
+    ell(d, 344, 240, 9, 13, w=1.5, alpha=162)
+    ell(d, 424, 240, 9, 13, w=1.5, alpha=162)
+    ink(d, [(384, 250), (384, 300)], w=1.6, alpha=160, head=False)
+    for dx in (-40, -14, 14, 40):
+        ink(d, [(384 + dx, 300), (384 + dx, 330)], w=1.5, alpha=154, head=False)
+    ink(d, [(300, 334), (468, 334)], w=1.4, alpha=144, head=False)
+    caption(im, ["㹌也 象耳頭足蹂地之形"])
+
+def s513(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(320, 314), (448, 314)], w=1.5, alpha=150, head=False)
+    ink(d, [(384, 314), (384, 262)], w=1.7, alpha=164, head=False)
+    ink(d, bez((384, 262), (362, 240), (348, 248)), w=1.5, alpha=158, head=False)
+    ink(d, bez((384, 262), (406, 240), (420, 248)), w=1.5, alpha=158, head=False)
+    ink(d, [(352, 262), (416, 262)], w=1.9, alpha=176, head=False)
+    ink(d, [(352, 262), (364, 244)], w=1.5, alpha=158, head=False)
+    ink(d, [(416, 262), (404, 244)], w=1.5, alpha=158, head=False)
+    caption(im, ["東方之孟 陽气萌動 从木戴孚甲之象"])
+
+def s514(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(324, 320), (444, 320)], w=1.5, alpha=148, head=False)
+    ink(d, bez((368, 320), (356, 262), (392, 232)), w=1.9, alpha=176, head=False)
+    ink(d, bez((392, 232), (418, 258), (406, 286)), w=1.8, alpha=168, head=False)
+    caption(im, ["象春艸木冤曲而出 陰气尚彊 其出乙乙也"])
+
+def s515(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 一入冂：象人肩
+    ink(d, [(338, 244), (430, 244)], w=1.8, alpha=174, head=False)
+    ink(d, [(350, 252), (350, 316)], w=1.7, alpha=166, head=False)
+    ink(d, [(418, 252), (418, 316)], w=1.7, alpha=166, head=False)
+    ink(d, [(350, 316), (418, 316)], w=1.5, alpha=156, head=False)
+    ink(d, [(384, 244), (384, 274)], w=1.5, alpha=156, head=False)
+    caption(im, ["位南方 萬物成 炳然 从一入冂 丙承乙 象人肩"])
+
+def s516(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(340, 246), (428, 246)], w=1.9, alpha=176, head=False)
+    ink(d, [(384, 246), (384, 320)], w=1.9, alpha=172, head=False)
+    ink(d, [(370, 320), (398, 320)], w=1.5, alpha=154, head=False)
+    caption(im, ["夏時萬物皆丁實 象形 丁承丙 象人心"])
+
+def s517(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 六甲五龙相拘绞：交绞之纹
+    ink(d, [(356, 240), (412, 300)], w=1.8, alpha=172, head=False)
+    ink(d, [(412, 240), (356, 300)], w=1.8, alpha=172, head=False)
+    ink(d, [(384, 226), (384, 316)], w=1.6, alpha=160, head=False)
+    ink(d, bez((340, 268), (384, 254), (428, 268)), w=1.5, alpha=152, head=False)
+    ink(d, bez((340, 296), (384, 310), (428, 296)), w=1.5, alpha=152, head=False)
+    caption(im, ["中宮也 象六甲五龍相拘絞 戊承丁 象人脅"])
+
+def s518(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 万物辟藏诎形：回曲藏形
+    ink(d, bez((348, 240), (336, 300), (384, 314)), w=1.9, alpha=176, head=False)
+    ink(d, bez((384, 314), (424, 300), (412, 262)), w=1.8, alpha=170, head=False)
+    ink(d, bez((412, 262), (398, 236), (372, 240)), w=1.6, alpha=160, head=False)
+    ink(d, [(372, 240), (384, 252)], w=1.4, alpha=152, head=False)
+    caption(im, ["中宮也 象萬物辟藏詘形 己承戊 象人腹"])
+
+def s519(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    ink(d, [(334, 272), (352, 300), (410, 300)], w=1.9, alpha=174, head=False)
+    ink(d, bez((334, 272), (350, 240), (398, 248)), w=1.8, alpha=168, head=False)
+    ink(d, [(398, 248), (418, 240)], w=1.6, alpha=160, head=False)
+    ink(d, [(418, 240), (408, 254)], w=1.4, alpha=152, head=False)
+    ink(d, bez((410, 300), (438, 292), (444, 268)), w=1.6, alpha=156, head=False)
+    ell(d, 404, 252, 4, 4, w=1.3, alpha=154)
+    caption(im, ["蟲也 或曰食象蛇 象形"])
+
+def s520(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 庚庚有实：穗垂实，中象人脐
+    ink(d, [(384, 222), (384, 300)], w=1.7, alpha=168, head=False)
+    for i, (dx, y0) in enumerate(((-30, 236), (-16, 240), (16, 240), (30, 236))):
+        ink(d, bez((384, y0), (384 + dx, y0 + 20), (384 + dx, y0 + 46)), w=1.5, alpha=156, head=False)
+        ell(d, 384 + dx, y0 + 50, 4, 6, w=1.3, alpha=150)
+    ink(d, [(368, 306), (400, 306)], w=1.5, alpha=154, head=False)
+    ink(d, [(360, 326), (408, 326)], w=1.6, alpha=158, head=False)
+    caption(im, ["位西方 象秋時萬物庚庚有實也 庚承己 象人臍"])
+
+def s521(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    # 从一从䇂：一为阳，䇂为罪——“辛”之形，载罪之刃
+    ink(d, [(338, 232), (430, 232)], w=1.6, alpha=158, head=False)
+    ink(d, [(384, 232), (384, 244)], w=1.6, alpha=158, head=False)
+    ink(d, [(356, 250), (412, 250)], w=1.8, alpha=172, head=False)
+    ink(d, [(368, 250), (368, 262)], w=1.4, alpha=154, head=False)
+    ink(d, [(400, 250), (400, 262)], w=1.4, alpha=154, head=False)
+    ink(d, [(384, 262), (384, 326)], w=1.9, alpha=176, head=False)
+    ink(d, [(352, 296), (416, 296)], w=1.6, alpha=162, head=False)
+    ink(d, [(352, 326), (416, 326)], w=1.5, alpha=156, head=False)
+    caption(im, ["秋時萬物成而孰 金剛 味辛 辛痛即泣出 从一从䇂 䇂辠也"])
+
+
+def s522(im):
+    d = ImageDraw.Draw(im, "RGBA")
+    for cx in (344, 424):
+        k = 0.86
+        ink(d, [(cx - 34 * k, 240), (cx + 34 * k, 240)], w=1.6, alpha=168, head=False)
+        ink(d, [(cx, 240), (cx, 252)], w=1.4, alpha=152, head=False)
+        ink(d, [(cx - 22 * k, 258), (cx + 22 * k, 258)], w=1.6, alpha=166, head=False)
+        ink(d, [(cx - 12 * k, 258), (cx - 12 * k, 270)], w=1.3, alpha=150, head=False)
+        ink(d, [(cx + 12 * k, 258), (cx + 12 * k, 270)], w=1.3, alpha=150, head=False)
+        ink(d, [(cx, 270), (cx, 322)], w=1.7, alpha=172, head=False)
+        ink(d, [(cx - 24 * k, 300), (cx + 24 * k, 300)], w=1.5, alpha=160, head=False)
+        ink(d, [(cx - 24 * k, 322), (cx + 24 * k, 322)], w=1.4, alpha=154, head=False)
+    caption(im, ["辠之兩辠也 从二辛"])
+
+
 SCENES = {
 
 
@@ -5513,7 +5680,10 @@ SCENES = {
           484: s484, 485: s485, 486: s486, 487: s487, 488: s488,
           489: s489, 490: s490, 491: s491, 492: s492, 493: s493, 494: s494,
           495: s495, 496: s496, 497: s497, 498: s498, 499: s499, 500: s500,
-          501: s501, 502: s502, 503: s503, 504: s504, 505: s505}
+          501: s501, 502: s502, 503: s503, 504: s504, 505: s505,
+          506: s506, 507: s507, 508: s508, 509: s509, 510: s510, 511: s511,
+          512: s512, 513: s513, 514: s514, 515: s515, 516: s516, 517: s517,
+          518: s518, 519: s519, 520: s520, 521: s521, 522: s522}
 GLYPH_IMG = {"𨺅": "fu5.png","䖵": "kun2.png","𩔞": "yi5.png", "𡐦": "duo2.png", "𠄒": "chui3.png","𠘧": "shu2.png", "𥄎": "xue.png", "𦫳": "guai.png", "𥄕": "mo.png", "𠦒": "pan2.png", "𢆶": "you2.png",
               "𠬪": "piao.png", "𣦼": "can2.png", "叀": "zhuan.png", "㓞": "qia.png", "㫃": "yan.png", "𢎘": "han.png", "𣐺": "han2.png", "𠧪": "tiao.png", "𠙴": "xu2.png", "𣆪": "hou.png", "𣎵": "bie.png", "𠂹": "chui.png", "𠌶": "hua.png", "𥝌": "qu3.png", "𨛜": "xiang.png", "𩫏": "guo.png", "𣎳": "pin.png", "𠔼": "mao2.png", "𠀠": "ji.png", "𣥂": "bo3.png", "𡕒": "kua.png", "𠑹": "gu2.png", "𦣻": "shou2.png", "𥄉": "jiao2.png", "𠨍": "qing.png", "𤉡": "si2.png", "㣇": "yi3.png", "𢊁": "zhi3.png"}
 CN = "〇一二三四五六七八九"
@@ -6776,6 +6946,43 @@ FIG2.update({
           note="辨积物也，象形：宁为贮物之所，辨者分也——积而能辨，是「贮藏」之要；今「贮」字从此", concl="宁者，非安之謂，乃辨積物"),
 505: dict(key="叕", py="zhuó", xiang="四线连缀", jie="綴聯", tong="（部屬二：綴）",
           note="缀联也，象形：四线相连而不相属，是「缀」之初形——今「缀」「辍」「掇」皆从此", concl="叕者，非又之謂，乃綴聯"),
+})
+
+FIG2.update({
+506: dict(key="亞", py="yà", xiang="局背之形", jie="醜", tong="（部屬二）",
+          note="丑也，象人局背之形；贾侍中以为次弟——一字而二训，许慎并录，不择一以废一", concl="亞者，非醜之謂，乃局背之形"),
+507: dict(key="五", py="wǔ", xiang="天地交午", jie="五行", tong="（部屬一）",
+          note="五行也，从二，阴阳在天地间交午也：二为天地，交午为「五」——五不是计数之四，而是天地交错之象", concl="五者，非數之謂，乃天地交午"),
+508: dict(key="六", py="liù", xiang="从入从八", jie="陰變", tong="（部屬一）",
+          note="易之数，阴变于六，正于八：六为阴之变，八为阴之正——数与卦同体，数字之义从「阴阳之变」立", concl="六者，非數之謂，乃陰之變"),
+509: dict(key="七", py="qī", xiang="微陰衺出", jie="陽正", tong="（部屬一）",
+          note="阳之正也，从一，微阴从中衺出也：一为阳之正，其下垂者微阴之萌——七的形里藏着一个「渐」字", concl="七者，非數之謂，乃陽之正"),
+510: dict(key="九", py="jiǔ", xiang="屈曲究盡", jie="陽變", tong="（部屬二）",
+          note="阳之变也，象其屈曲究尽之形：曲而至于尽，是「九」——数字之极不以「多」表，以「曲尽」表", concl="九者，非數之謂，乃陽之變"),
+511: dict(key="禸", py="róu", xiang="獸足印地", jie="蹂地", tong="（部屬七：禽、萬、禹）",
+          note="兽足蹂地也，象形，九声；《尔雅》曰「其足蹯，其迹禸」——此部之设，为「禽」「萬」「禹」「禼」诸虫兽立迹", concl="禸者，非足之謂，乃獸足蹂地"),
+512: dict(key="嘼", py="xù", xiang="耳頭足蹂地", jie="㹌", tong="（部屬二：獸）",
+          note="㹌也（段注疑当作「嘼牲也」）；象耳、头、足蹂地之形——象形之注写「足蹂地」，把动态也画进去", concl="嘼者，非畜之謂，乃牲"),
+513: dict(key="甲", py="jiǎ", xiang="木戴孚甲", jie="萌動", tong="（部屬一）",
+          note="东方之孟，阳气萌动，从木戴孚甲之象；又曰「甲象人头」——一字而兼「种子破壳」与「人之首」，是天干象身之始", concl="甲者，非木之謂，乃戴孚甲"),
+514: dict(key="乙", py="yǐ", xiang="冤曲而出", jie="乙乙", tong="（部屬一）",
+          note="象春草木冤曲而出，阴气尚强，其出乙乙也；又曰「乙承甲，象人颈」——草木屈曲出地之难，正是「乙乙」", concl="乙者，非次之謂，乃艸木冤曲而出"),
+515: dict(key="丙", py="bǐng", xiang="从一入冂", jie="炳然", tong="（部屬一）",
+          note="位南方，万物成，炳然；从一入冂，一者阳也；又曰「丙承乙，象人肩」——炳然者，火之明", concl="丙者，非位之謂，乃炳然"),
+516: dict(key="丁", py="dīng", xiang="丁實之形", jie="丁實", tong="（部屬一）",
+          note="夏时万物皆丁实，象形；又曰「丁承丙，象人心」——丁者当也，万物至夏而结实当当然", concl="丁者，非釘之謂，乃萬物丁實"),
+517: dict(key="戊", py="wù", xiang="拘絞之紋", jie="中宮", tong="（部屬一）",
+          note="中宫也，象六甲五龙相拘绞也；又曰「戊承丁，象人胁」——以「龙相拘绞」写中央之土，汉代术数之影极重", concl="戊者，非干之謂，乃六甲五龍相拘絞"),
+518: dict(key="己", py="jǐ", xiang="辟藏詘形", jie="中宮", tong="（部屬一）",
+          note="中宫也，象万物辟藏诎形也；又曰「己承戊，象人腹」——诎者屈也，万物至土而藏，故其形屈", concl="己者，非己身之謂，乃萬物辟藏詘形"),
+519: dict(key="巴", py="bā", xiang="食象之蛇", jie="蟲", tong="（部屬一）",
+          note="虫也，或曰食象蛇，象形——「巴蛇吞象」之说，许慎以「或曰」存之，不以为定", concl="巴者，非地之謂，乃食象之蛇"),
+520: dict(key="庚", py="gēng", xiang="穗垂有實", jie="庚庚", tong="（部屬一）",
+          note="位西方，象秋时万物庚庚有实也；又曰「庚承己，象人脐」——庚庚者，成实之貌，段注引服虔「横貌」并存二说", concl="庚者，非更之謂，乃庚庚有實"),
+521: dict(key="辛", py="xīn", xiang="从一从䇂", jie="辠", tong="（部屬二：辡）",
+          note="秋时物成而孰；金刚，味辛；从一从䇂，䇂者罪也；辛承庚，象人股——以「罪」为辛之形", concl="辛者，非味之謂，乃辠"),
+522: dict(key="辡", py="biǎn", xiang="二辛并列", jie="訟", tong="（部屬二）",
+          note="罪人相与讼也，从二辛：二辛相对，是二人对讼之形——今「辩」「辨」皆从此，讼而后有辩", concl="辡者，非二辛之謂，乃辠人相與訟"),
 })
 
 
